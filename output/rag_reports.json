@@ -1,19 +1,19 @@
 {
  "engine": "template(降级)",
- "n_clusters": 54,
+ "n_clusters": 53,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.2,
+ "elapsed": 5.0,
  "reports": [
   {
-   "key": "59a09ebb113e0532",
+   "key": "a0d1c311a8230b10",
    "label": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨",
    "cached": false,
    "sections": {
-    "事件概述": "「大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨」由 36 篇报道聚合而成，覆盖 4 家媒体，热度 0.953（爆点），所属板块类目：金融市场。",
-    "关键信息": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%；近160只ETF，涨停！；A股午评：大科技“奇迹日”，超4600只个股上涨",
+    "事件概述": "「大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨」由 22 篇报道聚合而成，覆盖 3 家媒体，热度 0.827（爆点），所属板块类目：金融市场。",
+    "关键信息": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%；近160只ETF，涨停！；科创50指数大涨超10%，成分股中仅4股下跌，华丰科技、中科飞测涨停，源杰科技、",
     "市场影响": "关联板块代码：BK0433、BK0479。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -32,83 +32,83 @@
      "title": "近160只ETF，涨停！",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/roll/2026-11-27/doc-inkaewtz3065159.shtml",
-     "rrf": 0.032,
+     "rrf": 0.03226,
      "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "A股午评：大科技“奇迹日”，超4600只个股上涨",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738642.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
      "vec_rank": 2
     },
     {
-     "n": 4,
+     "n": 3,
      "title": "科创50指数大涨超10%，成分股中仅4股下跌，华丰科技、中科飞测涨停，源杰科技、",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3206777",
-     "rrf": 0.03102,
+     "rrf": 0.03126,
      "bm25_rank": 3,
-     "vec_rank": 6
+     "vec_rank": 5
     },
     {
-     "n": 5,
+     "n": 4,
      "title": "“20cm”涨停刷屏！网友：“今天涨得让我热泪盈眶”",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-27/doc-inkaencz1075099.shtml",
-     "rrf": 0.03012,
-     "bm25_rank": 9,
-     "vec_rank": 4
+     "rrf": 0.03058,
+     "bm25_rank": 8,
+     "vec_rank": 3
     },
     {
-     "n": 6,
+     "n": 5,
      "title": "苹果微软等终端巨头上调产品售价，科创芯片设计ETF天弘大涨超3.5%，成交额超1亿元为同标的第一",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202611273941565276.html",
-     "rrf": 0.02942,
-     "bm25_rank": 7,
-     "vec_rank": 9
+     "rrf": 0.03009,
+     "bm25_rank": 5,
+     "vec_rank": 8
     },
     {
-     "n": 7,
+     "n": 6,
      "title": "创业板指涨逾6% 科创50涨超8%",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202611273941568012.html",
-     "rrf": 0.02924,
-     "bm25_rank": 6,
-     "vec_rank": 11
+     "rrf": 0.02991,
+     "bm25_rank": 4,
+     "vec_rank": 10
     },
     {
-     "n": 8,
+     "n": 7,
      "title": "网络股指数ETF涨2%，在美股盘初领跑行业ETF，半导体ETF涨约1.9%，全球",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3207166",
-     "rrf": 0.02804,
-     "bm25_rank": 19,
-     "vec_rank": 5
+     "rrf": 0.02896,
+     "bm25_rank": 15,
+     "vec_rank": 4
+    },
+    {
+     "n": 8,
+     "title": "AI交易回暖 美股纳指高1.5% 存储、光通信、新云服务商等走强",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611273942038425.html",
+     "rrf": 0.02819,
+     "bm25_rank": 9,
+     "vec_rank": 13
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
-    "neither_topk": 0
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "512d0e634ac7aca8",
+   "key": "61927dca3c6c2134",
    "label": "国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能",
    "cached": false,
    "sections": {
-    "事件概述": "「国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能」由 16 篇报道聚合而成，覆盖 3 家媒体，热度 0.777（爆点），所属板块类目：综合。",
+    "事件概述": "「国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能」由 16 篇报道聚合而成，覆盖 3 家媒体，热度 0.762（爆点），所属板块类目：综合。",
     "关键信息": "国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能；监管部门：将全力维护资本市场平稳运行；\"国家队\"入市护盘过程中 各类机构均表现为净买入",
-    "市场影响": "关联板块代码：BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
@@ -196,13 +196,13 @@
    "elapsed": 0.0
   },
   {
-   "key": "6f2b27ff05a94c31",
+   "key": "a6e6b200975653b6",
    "label": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C",
    "cached": false,
    "sections": {
-    "事件概述": "「国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.69（爆点），所属板块类目：国际市场。",
+    "事件概述": "「国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C」由 10 篇报道聚合而成，覆盖 4 家媒体，热度 0.694（爆点），所属板块类目：国际市场。",
     "关键信息": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C；重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年；国际金价周五涨超2.4%，本周现货白银涨6.3%",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "市场影响": "关联板块代码：BK0732、BK0547。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
@@ -229,153 +229,59 @@
      "title": "国际金价周五涨超2.4%，本周现货白银涨6.3%",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3207280",
-     "rrf": 0.03151,
-     "bm25_rank": 5,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "现货黄金站上3600美元/盎司，日内涨0.97%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3206721",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "金价大涨，伦敦现货黄金最高触及3666.71美元/盎司",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkaefwk5521690.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 4,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "黄金配置为何仍要看“周期”？",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739170.shtml",
-     "rrf": 0.03033,
-     "bm25_rank": 8,
-     "vec_rank": 4
-    },
-    {
-     "n": 7,
-     "title": "现货黄金日内涨2%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273941565892.html",
-     "rrf": 0.02901,
-     "bm25_rank": 11,
-     "vec_rank": 7
-    },
-    {
-     "n": 8,
-     "title": "金银遭遇深度回调",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkacksq7916291.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 9,
-     "vec_rank": 9
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C",
-    "bm25_only": 0,
-    "vec_only": 1,
-    "both": 6,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "85147d1c4d0f7ad2",
-   "label": "国家统计局：1—10月份规模以上工业企业利润保持较快增长，电子行业对利润增长支撑作用明显",
-   "cached": false,
-   "sections": {
-    "事件概述": "「国家统计局：1—10月份规模以上工业企业利润保持较快增长，电子行业对利润增长支撑作用明显」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.629（爆点），所属板块类目：宏观政策。",
-    "关键信息": "国家统计局：1—10月份规模以上工业企业利润保持较快增长，电子行业对利润增长支撑；国家统计局：1-10月份规模以上工业企业利润保持较快增长；国家统计局：1-10月份全国规模以上工业企业利润增长16.0%",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "国家统计局：1—10月份规模以上工业企业利润保持较快增长，电子行业对利润增长支撑作用明显",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3206699",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "国家统计局：1-10月份规模以上工业企业利润保持较快增长",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738543.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "国家统计局：1-10月份全国规模以上工业企业利润增长16.0%",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738531.shtml",
      "rrf": 0.03175,
      "bm25_rank": 4,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "支撑明显、引领凸显，增长16%！“数”读前10月规上工业企业利润",
+     "title": "金价大涨，伦敦现货黄金最高触及3666.71美元/盎司",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaewtz3093165.shtml",
-     "rrf": 0.0315,
+     "url": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkaefwk5521690.shtml",
+     "rrf": 0.03126,
      "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "前10月规上工业企业利润同比增长16%——工业经济新动能快速成长",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahepf0600183.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
      "vec_rank": 5
     },
     {
+     "n": 5,
+     "title": "黄金配置为何仍要看“周期”？",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739170.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 7,
+     "vec_rank": 4
+    },
+    {
      "n": 6,
-     "title": "1-10月云浮经济运行保持向好态势 规上工业增加值同比增长19.1%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-11-27/doc-inkacvhp3325893.shtml",
-     "rrf": 0.02881,
-     "bm25_rank": 12,
-     "vec_rank": 7
+     "title": "现货黄金日内涨2%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611273941565892.html",
+     "rrf": 0.02964,
+     "bm25_rank": 9,
+     "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "老百姓花钱逻辑变了，内需潜力没变",
+     "title": "银价跌破40美元关口后反弹 上行弹性尚待工业需求驱动",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaefwe7883698.shtml",
-     "rrf": 0.02857,
-     "bm25_rank": 10,
-     "vec_rank": 10
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkaftxr2805667.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 8,
+     "vec_rank": 9
     },
     {
      "n": 8,
-     "title": "英国10月汽车产量同比增长4.8%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-27/doc-inkacqym1065845.shtml",
-     "rrf": 0.02791,
-     "bm25_rank": 7,
-     "vec_rank": 17
+     "title": "富时中国A50指数期货涨幅扩大至2%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611273941570137.html",
+     "rrf": 0.02798,
+     "bm25_rank": 10,
+     "vec_rank": 13
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "国家统计局：1—10月份规模以上工业企业利润保持较快增长，电子行业对利润增长支撑",
+    "query": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C",
     "bm25_only": 1,
     "vec_only": 1,
     "both": 5,
@@ -384,92 +290,186 @@
    "elapsed": 0.0
   },
   {
-   "key": "13bf0a97fa21f992",
-   "label": "周四（11月26日）欧市尾盘，法国10年期国债收益率跌1个基点，刷新日低至4.7",
+   "key": "f998cb521b1594ca",
+   "label": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11",
    "cached": false,
    "sections": {
-    "事件概述": "「周四（11月26日）欧市尾盘，法国10年期国债收益率跌1个基点，刷新日低至4.7」由 4 篇报道聚合而成，覆盖 2 家媒体，热度 0.533（爆点），所属板块类目：宏观政策。",
-    "关键信息": "周四（11月26日）欧市尾盘，法国10年期国债收益率跌1个基点，刷新日低至4.7；英国长端国债收益率本周跌约6个基点；欧洲债市：股市上涨之际英国和德国国债下跌 英债表现落后",
+    "事件概述": "「港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11」由 7 篇报道聚合而成，覆盖 4 家媒体，热度 0.622（爆点），所属板块类目：金融市场。",
+    "关键信息": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MIN；港股拉升！恒生科技指数涨超6%，恒生指数涨超2%；A股、港股全线飙升，科创50大涨15%！",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "周四（11月26日）欧市尾盘，法国10年期国债收益率跌1个基点，刷新日低至4.7",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3206572",
+     "title": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaczqh7815268.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "英国长端国债收益率本周跌约6个基点",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207216",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "欧洲债市：股市上涨之际英国和德国国债下跌 英债表现落后",
+     "title": "港股拉升！恒生科技指数涨超6%，恒生指数涨超2%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-27/doc-inkaayau8008567.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "美国国债收益率继续攀升 10年期收益率升至当日高点4.93%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611283942112081.html",
-     "rrf": 0.03054,
-     "bm25_rank": 5,
-     "vec_rank": 6
-    },
-    {
-     "n": 5,
-     "title": "欧洲债市：风险情绪提振意大利和法国国债表现 英债及德债走低",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafazt0939638.shtml",
-     "rrf": 0.03037,
-     "bm25_rank": 9,
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaczqh7904673.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
      "vec_rank": 3
     },
     {
-     "n": 6,
-     "title": "美国10年期国债收益率涨至4.93%，刷新日高；标普涨1.5%，刷新日高。 费城",
+     "n": 3,
+     "title": "A股、港股全线飙升，科创50大涨15%！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-27/doc-inkaencz1069022.shtml",
+     "rrf": 0.03062,
+     "bm25_rank": 2,
+     "vec_rank": 9
+    },
+    {
+     "n": 4,
+     "title": "恒生科技指数涨幅扩大至5%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611273941570344.html",
+     "rrf": 0.03021,
+     "bm25_rank": 11,
+     "vec_rank": 2
+    },
+    {
+     "n": 5,
+     "title": "早间要闻汇总",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207214",
-     "rrf": 0.03016,
-     "bm25_rank": 3,
-     "vec_rank": 10
+     "url": "https://wallstreetcn.com/livenews/3206762",
+     "rrf": 0.02964,
+     "bm25_rank": 9,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "恒生科技指数涨4%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611273941567779.html",
+     "rrf": 0.02699,
+     "bm25_rank": 28,
+     "vec_rank": 4
     },
     {
      "n": 7,
-     "title": "国债期货早盘收盘，30年期主力合约跌0.33%，10年期主力合约跌0.06%，5",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3206745",
-     "rrf": 0.02967,
-     "bm25_rank": 10,
-     "vec_rank": 5
+     "title": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨超15%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/fund/etf/2026-11-27/doc-inkaesmx1009261.shtml",
+     "rrf": 0.0269,
+     "bm25_rank": 22,
+     "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "美国国债下跌 股市上涨削弱避险需求",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafpru5186287.shtml",
-     "rrf": 0.02942,
-     "bm25_rank": 7,
-     "vec_rank": 9
+     "title": "港股上行 恒生科技指数领跑大市",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739070.shtml",
+     "rrf": 0.0265,
+     "bm25_rank": 30,
+     "vec_rank": 5
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "周四（11月26日）欧市尾盘，法国10年期国债收益率跌1个基点，刷新日低至4.7",
+    "query": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MIN",
+    "bm25_only": 1,
+    "vec_only": 5,
+    "both": 2,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "9b467227336ecb6d",
+   "label": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体涨6.27% B",
+   "cached": false,
+   "sections": {
+    "事件概述": "「11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体涨6.27% B」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.527（爆点），所属板块类目：半导体。",
+    "关键信息": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体；费城半导体指数涨4% 报9130.25点；美股开盘：纳斯达克100指数涨1.5%，中概指数涨3%",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体涨6.27% BOSS直聘涨6.28%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafiis7637440.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "费城半导体指数涨4% 报9130.25点",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611283942112496.html",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "美股开盘：纳斯达克100指数涨1.5%，中概指数涨3%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207164",
+     "rrf": 0.03175,
+     "bm25_rank": 2,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "纳斯达克100指数涨幅扩大至1.8%，刷新日高，标普涨1.1%，道指涨0.9%，",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207191",
+     "rrf": 0.03102,
+     "bm25_rank": 6,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "Anthropic涨幅扩大至10%，刷新日高。标普目前涨1.3%，道指涨1.1%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207218",
+     "rrf": 0.02862,
+     "bm25_rank": 7,
+     "vec_rank": 13
+    },
+    {
+     "n": 6,
+     "title": "欧洲三大股指集体收涨 德国DAX指数涨近1%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611283942109333.html",
+     "rrf": 0.02797,
+     "bm25_rank": 4,
+     "vec_rank": 21
+    },
+    {
+     "n": 7,
+     "title": "网络股指数ETF涨2%，在美股盘初领跑行业ETF，半导体ETF涨约1.9%，全球",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207166",
+     "rrf": 0.02721,
+     "bm25_rank": 20,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaczqh7815268.shtml",
+     "rrf": 0.02675,
+     "bm25_rank": 28,
+     "vec_rank": 5
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体",
     "bm25_only": 2,
     "vec_only": 2,
     "both": 4,
