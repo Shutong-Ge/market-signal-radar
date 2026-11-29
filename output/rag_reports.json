@@ -1,193 +1,193 @@
 {
  "engine": "template(降级)",
- "n_clusters": 53,
+ "n_clusters": 44,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.0,
+ "elapsed": 5.4,
  "reports": [
   {
-   "key": "a0d1c311a8230b10",
-   "label": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨",
+   "key": "6e42b67ac57df0f8",
+   "label": "10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了",
    "cached": false,
    "sections": {
-    "事件概述": "「大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨」由 22 篇报道聚合而成，覆盖 3 家媒体，热度 0.827（爆点），所属板块类目：金融市场。",
-    "关键信息": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%；近160只ETF，涨停！；科创50指数大涨超10%，成分股中仅4股下跌，华丰科技、中科飞测涨停，源杰科技、",
-    "市场影响": "关联板块代码：BK0433、BK0479。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.858（爆点），所属板块类目：宏观政策。",
+    "关键信息": "10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了；大额存单新规来了！起存门槛降到10万；央行连发两文！大额存单门槛下调，贷款罚息规则生变",
+    "市场影响": "关联板块代码：BK1283。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨超15%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/fund/etf/2026-11-27/doc-inkaesmx1009261.shtml",
+     "title": "10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611283942409570.html",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "近160只ETF，涨停！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-11-27/doc-inkaewtz3065159.shtml",
+     "title": "大额存单新规来了！起存门槛降到10万",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739557.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "科创50指数大涨超10%，成分股中仅4股下跌，华丰科技、中科飞测涨停，源杰科技、",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3206777",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "“20cm”涨停刷屏！网友：“今天涨得让我热泪盈眶”",
+     "title": "央行连发两文！大额存单门槛下调，贷款罚息规则生变",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-27/doc-inkaencz1075099.shtml",
-     "rrf": 0.03058,
-     "bm25_rank": 8,
+     "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-28/doc-inkaftxn7508286.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
      "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "苹果微软等终端巨头上调产品售价，科创芯片设计ETF天弘大涨超3.5%，成交额超1亿元为同标的第一",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273941565276.html",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
-     "vec_rank": 8
-    },
-    {
-     "n": 6,
-     "title": "创业板指涨逾6% 科创50涨超8%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273941568012.html",
-     "rrf": 0.02991,
-     "bm25_rank": 4,
-     "vec_rank": 10
-    },
-    {
-     "n": 7,
-     "title": "网络股指数ETF涨2%，在美股盘初领跑行业ETF，半导体ETF涨约1.9%，全球",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207166",
-     "rrf": 0.02896,
-     "bm25_rank": 15,
+     "n": 4,
+     "title": "央行：预计逾期罚息利率总体下行",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahrcf2534593.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
      "vec_rank": 4
     },
     {
-     "n": 8,
-     "title": "AI交易回暖 美股纳指高1.5% 存储、光通信、新云服务商等走强",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273942038425.html",
-     "rrf": 0.02819,
-     "bm25_rank": 9,
-     "vec_rank": 13
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "61927dca3c6c2134",
-   "label": "国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能",
-   "cached": false,
-   "sections": {
-    "事件概述": "「国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能」由 16 篇报道聚合而成，覆盖 3 家媒体，热度 0.762（爆点），所属板块类目：综合。",
-    "关键信息": "国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能；监管部门：将全力维护资本市场平稳运行；\"国家队\"入市护盘过程中 各类机构均表现为净买入",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273941563340.html",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "监管部门：将全力维护资本市场平稳运行",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaefwk5510021.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "\"国家队\"入市护盘过程中 各类机构均表现为净买入",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkaczqf1139752.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 3,
-     "vec_rank": 6
-    },
-    {
-     "n": 4,
-     "title": "刚刚！国常会重磅定调！加力发挥“国家队”稳市作用",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-27/doc-inkaczqh7848698.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
-     "vec_rank": 3
-    },
-    {
      "n": 5,
-     "title": "如何理解国常会对资本市场的最新定调？ 专家解读来了",
+     "title": "银行理财大面积回撤",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-11-27/doc-inkaefwk5509100.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 5,
-     "vec_rank": 7
+     "url": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkamkxy3954640.shtml",
+     "rrf": 0.02837,
+     "bm25_rank": 17,
+     "vec_rank": 5
     },
     {
      "n": 6,
      "title": "视频解读丨国常会首提“国家队”，如何影响你我他？",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-28/doc-inkaheph7450188.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
-     "vec_rank": 5
+     "rrf": 0.02729,
+     "bm25_rank": 5,
+     "vec_rank": 24
     },
     {
      "n": 7,
-     "title": "重量级定调！国常会首提“国家队”，释放重要信号",
+     "title": "明日起 两融账户融资空间多出25% 投资者该如何用好“稳市组合拳”？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvme4837616.shtml",
-     "rrf": 0.02991,
+     "url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkamesa4071762.shtml",
+     "rrf": 0.02694,
      "bm25_rank": 10,
-     "vec_rank": 4
+     "vec_rank": 19
     },
     {
      "n": 8,
-     "title": "稳市合力增强 “国家队”护盘过程中各类机构均为净买入",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaefwc1029737.shtml",
-     "rrf": 0.02879,
-     "bm25_rank": 11,
-     "vec_rank": 8
+     "title": "“文创科技50”榜单发布 专家解读AI如何赋能文创应用",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739349.shtml",
+     "rrf": 0.01562,
+     "bm25_rank": 4,
+     "vec_rank": null
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能",
+    "query": "10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 4,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "7373893fc1e65dc7",
+   "label": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。",
+   "cached": false,
+   "sections": {
+    "事件概述": "「伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.85（爆点），所属板块类目：综合。",
+    "关键信息": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。；伊朗称两艘油轮在霍尔木兹海峡发生爆炸；伊朗革命卫队：两艘油轮周日在霍尔木兹海峡起火",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207279",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "伊朗称两艘油轮在霍尔木兹海峡发生爆炸",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207291",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "伊朗革命卫队：两艘油轮周日在霍尔木兹海峡起火",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611293942490147.html",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "伊朗：三艘油轮关闭导航闯入禁区 其中一艘在霍尔木兹海峡以东触雷起火",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkaiwwn6894444.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "霍尔木兹海峡，突传大消息！伊朗：击落！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakine9969850.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "伊朗称美国周日在霍尔木兹海峡附近袭击一艘渔船",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakuap0602009.shtml",
+     "rrf": 0.02964,
+     "bm25_rank": 9,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "伊朗海军：霍尔木兹海峡将继续保持关闭状态",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207434",
+     "rrf": 0.02963,
+     "bm25_rank": 7,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "伊朗：在霍尔木兹海峡上空击落一架侦察无人机",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-11-28/doc-inkaifyu7132385.shtml",
+     "rrf": 0.02862,
+     "bm25_rank": 13,
+     "vec_rank": 7
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。",
     "bm25_only": 0,
     "vec_only": 2,
     "both": 6,
@@ -196,283 +196,283 @@
    "elapsed": 0.0
   },
   {
-   "key": "a6e6b200975653b6",
-   "label": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C",
+   "key": "fbed9117fd27b709",
+   "label": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
    "cached": false,
    "sections": {
-    "事件概述": "「国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C」由 10 篇报道聚合而成，覆盖 4 家媒体，热度 0.694（爆点），所属板块类目：国际市场。",
-    "关键信息": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C；重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年；国际金价周五涨超2.4%，本周现货白银涨6.3%",
-    "市场影响": "关联板块代码：BK0732、BK0547。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.824（爆点），所属板块类目：金融市场。",
+    "关键信息": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！；美联储，加息大消息！重大节点，即将来袭！；A股重要调整，明起实施",
+    "市场影响": "关联板块代码：BK0596。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207195",
+     "title": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkamesi0487990.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年",
+     "title": "美联储，加息大消息！重大节点，即将来袭！",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvky7241315.shtml",
+     "url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkamesa4076183.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "A股重要调整，明起实施",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611293942433097.html",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
+     "vec_rank": 6
+    },
+    {
+     "n": 4,
+     "title": "A股利好来了：重要调整明起实施 近4000亿增量资金即将进场",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611293942426082.html",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "增量资金来了！A股重要调整，明起实施",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkakceq8828566.shtml",
+     "rrf": 0.03058,
+     "bm25_rank": 8,
+     "vec_rank": 3
+    },
+    {
+     "n": 6,
+     "title": "周末影响市场重要资讯回顾：事关资本市场，国务院、央行、证监会最新部署来了",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakykm0524062.shtml",
+     "rrf": 0.03037,
+     "bm25_rank": 3,
+     "vec_rank": 9
+    },
+    {
+     "n": 7,
+     "title": "中信建投：国常会1个月内两提资本市场 政策底信号再强化",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkakyki3719678.shtml",
+     "rrf": 0.02707,
+     "bm25_rank": 17,
+     "vec_rank": 11
+    },
+    {
+     "n": 8,
+     "title": "中信证券策略报告：本轮创业板回撤49.1% 创2000年以来最快下跌斜率",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/estate/integration/2026-11-29/doc-inkamesa8507862.shtml",
+     "rrf": 0.02601,
+     "bm25_rank": 14,
+     "vec_rank": 20
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
+    "bm25_only": 1,
+    "vec_only": 0,
+    "both": 5,
+    "neither_topk": 2
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "be2e273e92b10c6e",
+   "label": "韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基",
+   "cached": false,
+   "sections": {
+    "事件概述": "「韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.824（爆点），所属板块类目：综合。",
+    "关键信息": "韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基；韩国稳市基金，传来大消息；韩国金融业拟启动10.76万亿韩元股市稳定基金",
+    "市场影响": "关联板块代码：BK000199。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207429",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "韩国稳市基金，传来大消息",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkamkxy3949629.shtml",
      "rrf": 0.032,
      "bm25_rank": 2,
      "vec_rank": 3
     },
     {
      "n": 3,
-     "title": "国际金价周五涨超2.4%，本周现货白银涨6.3%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207280",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
+     "title": "韩国金融业拟启动10.76万亿韩元股市稳定基金",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611293942492457.html",
+     "rrf": 0.032,
+     "bm25_rank": 3,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "金价大涨，伦敦现货黄金最高触及3666.71美元/盎司",
+     "title": "韩国金融机构周日磋商股市稳定基金细则 规模有望扩至20万亿韩元",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkaefwk5521690.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6873749.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "韩国金融机构周日磋商股市稳定基金细则",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611293942432096.html",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
      "vec_rank": 5
     },
     {
-     "n": 5,
-     "title": "黄金配置为何仍要看“周期”？",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739170.shtml",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
-     "vec_rank": 4
-    },
-    {
      "n": 6,
-     "title": "现货黄金日内涨2%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273941565892.html",
-     "rrf": 0.02964,
-     "bm25_rank": 9,
+     "title": "韩国总统李在明：改善市场基本面至关重要",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakyki3726293.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
      "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "银价跌破40美元关口后反弹 上行弹性尚待工业需求驱动",
+     "title": "年内涨幅曾达116% 韩国综指暴涨暴跌令基金经理选择观望",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkaftxr2805667.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 8,
-     "vec_rank": 9
-    },
-    {
-     "n": 8,
-     "title": "富时中国A50指数期货涨幅扩大至2%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273941570137.html",
-     "rrf": 0.02798,
-     "bm25_rank": 10,
-     "vec_rank": 13
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "f998cb521b1594ca",
-   "label": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11",
-   "cached": false,
-   "sections": {
-    "事件概述": "「港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11」由 7 篇报道聚合而成，覆盖 4 家媒体，热度 0.622（爆点），所属板块类目：金融市场。",
-    "关键信息": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MIN；港股拉升！恒生科技指数涨超6%，恒生指数涨超2%；A股、港股全线飙升，科创50大涨15%！",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaczqh7815268.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "港股拉升！恒生科技指数涨超6%，恒生指数涨超2%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaczqh7904673.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "A股、港股全线飙升，科创50大涨15%！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-27/doc-inkaencz1069022.shtml",
-     "rrf": 0.03062,
-     "bm25_rank": 2,
-     "vec_rank": 9
-    },
-    {
-     "n": 4,
-     "title": "恒生科技指数涨幅扩大至5%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273941570344.html",
-     "rrf": 0.03021,
-     "bm25_rank": 11,
-     "vec_rank": 2
-    },
-    {
-     "n": 5,
-     "title": "早间要闻汇总",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3206762",
-     "rrf": 0.02964,
-     "bm25_rank": 9,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "恒生科技指数涨4%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611273941567779.html",
-     "rrf": 0.02699,
-     "bm25_rank": 28,
-     "vec_rank": 4
-    },
-    {
-     "n": 7,
-     "title": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨超15%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/fund/etf/2026-11-27/doc-inkaesmx1009261.shtml",
-     "rrf": 0.0269,
-     "bm25_rank": 22,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6828263.shtml",
+     "rrf": 0.02859,
+     "bm25_rank": 12,
      "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "港股上行 恒生科技指数领跑大市",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739070.shtml",
-     "rrf": 0.0265,
-     "bm25_rank": 30,
-     "vec_rank": 5
+     "title": "韩总统李在明：将打造亚洲最大的AI基础设施",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/world/2026-11-28/doc-inkahkvk4952096.shtml",
+     "rrf": 0.01493,
+     "bm25_rank": 7,
+     "vec_rank": null
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MIN",
+    "query": "韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基",
     "bm25_only": 1,
-    "vec_only": 5,
-    "both": 2,
+    "vec_only": 1,
+    "both": 6,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "9b467227336ecb6d",
-   "label": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体涨6.27% B",
+   "key": "fd653fecbd99b9a1",
+   "label": "稳中有进、持续向优，今年前10个月物流业总收入12.3万亿元",
    "cached": false,
    "sections": {
-    "事件概述": "「11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体涨6.27% B」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.527（爆点），所属板块类目：半导体。",
-    "关键信息": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体；费城半导体指数涨4% 报9130.25点；美股开盘：纳斯达克100指数涨1.5%，中概指数涨3%",
+    "事件概述": "「稳中有进、持续向优，今年前10个月物流业总收入12.3万亿元」由 3 篇报道聚合而成，覆盖 3 家媒体，热度 0.784（高热），所属板块类目：交运物流。",
+    "关键信息": "稳中有进、持续向优，今年前10个月物流业总收入12.3万亿元；前十个月物流需求向新 新动能支撑明显；总额平稳增长 需求向新升级——1至10月我国物流运行分析",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体涨6.27% BOSS直聘涨6.28%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkafiis7637440.shtml",
+     "title": "稳中有进、持续向优，今年前10个月物流业总收入12.3万亿元",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207303",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "费城半导体指数涨4% 报9130.25点",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611283942112496.html",
+     "title": "前十个月物流需求向新 新动能支撑明显",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739499.shtml",
      "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "美股开盘：纳斯达克100指数涨1.5%，中概指数涨3%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207164",
-     "rrf": 0.03175,
      "bm25_rank": 2,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "纳斯达克100指数涨幅扩大至1.8%，刷新日高，标普涨1.1%，道指涨0.9%，",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207191",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
      "vec_rank": 3
     },
     {
+     "n": 3,
+     "title": "总额平稳增长 需求向新升级——1至10月我国物流运行分析",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahepf0599735.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 6,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "今年前十月江苏经济保持向新向优向好发展态势",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-11-29/doc-inkamkyc3626003.shtml",
+     "rrf": 0.03012,
+     "bm25_rank": 9,
+     "vec_rank": 4
+    },
+    {
      "n": 5,
-     "title": "Anthropic涨幅扩大至10%，刷新日高。标普目前涨1.3%，道指涨1.1%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207218",
-     "rrf": 0.02862,
-     "bm25_rank": 7,
-     "vec_rank": 13
+     "title": "西藏特色产业量质齐升",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkaheph7376534.shtml",
+     "rrf": 0.02947,
+     "bm25_rank": 5,
+     "vec_rank": 11
     },
     {
      "n": 6,
-     "title": "欧洲三大股指集体收涨 德国DAX指数涨近1%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611283942109333.html",
-     "rrf": 0.02797,
-     "bm25_rank": 4,
-     "vec_rank": 21
+     "title": "央企专业化整合取得积极进展，项目超1100个",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207215",
+     "rrf": 0.02629,
+     "bm25_rank": 7,
+     "vec_rank": 28
     },
     {
      "n": 7,
-     "title": "网络股指数ETF涨2%，在美股盘初领跑行业ETF，半导体ETF涨约1.9%，全球",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207166",
-     "rrf": 0.02721,
-     "bm25_rank": 20,
-     "vec_rank": 8
+     "title": "西部证券的“多事之秋”：净利骤降，合规风险尚未出清",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/china/2026-11-29/doc-inkakyke8541221.shtml",
+     "rrf": 0.01587,
+     "bm25_rank": 3,
+     "vec_rank": null
     },
     {
      "n": 8,
-     "title": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaczqh7815268.shtml",
-     "rrf": 0.02675,
-     "bm25_rank": 28,
-     "vec_rank": 5
+     "title": "超强厄尔尼诺影响预计持续至明年",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611283942390771.html",
+     "rrf": 0.01562,
+     "bm25_rank": 4,
+     "vec_rank": null
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
+    "query": "稳中有进、持续向优，今年前10个月物流业总收入12.3万亿元",
+    "bm25_only": 4,
+    "vec_only": 1,
+    "both": 3,
     "neither_topk": 0
    },
    "elapsed": 0.0

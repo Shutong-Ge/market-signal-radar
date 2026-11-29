@@ -1,11 +1,11 @@
 {
- "n_articles": 1519,
+ "n_articles": 1194,
  "mode": "vector",
- "edges": 622,
- "n_components": 1312,
- "n_clusters": 53,
- "n_noise_filtered": 4,
- "n_single_media_filtered": 54,
+ "edges": 350,
+ "n_components": 1056,
+ "n_clusters": 44,
+ "n_noise_filtered": 0,
+ "n_single_media_filtered": 46,
  "active_factors": [
   "burst",
   "coverage",
@@ -13,281 +13,243 @@
   "media"
  ],
  "calibration": {
-  "max_size": 22.0,
-  "max_first": 20.0,
-  "window_days": 3,
-  "n_media_total": 5
+  "max_size": 5.0,
+  "max_first": 5.0,
+  "window_days": 2,
+  "n_media_total": 4
  },
  "elapsed": 0.1,
  "level_dist": {
-  "爆点": 5,
-  "高热": 10,
-  "升温中": 16,
-  "一般": 22
+  "爆点": 4,
+  "高热": 9,
+  "升温中": 13,
+  "一般": 18
  },
  "top": [
   {
-   "label": "大奇迹日！场内多只科技类ETF报收涨停！双创赛道弹性突出，科创芯片指数涨超17%，高“光”指数涨",
-   "heat": 0.827,
+   "label": "10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了",
+   "heat": 0.858,
    "level": "爆点",
-   "n": 22,
+   "n": 4,
    "media": 3,
-   "cat": "金融市场",
+   "cat": "宏观政策",
    "sectors": [
-    "BK0433",
-    "BK0479"
+    "BK1283"
    ],
    "factors": {
-    "coverage": 1.0,
-    "burst": 1.0,
-    "duration": 0.667,
-    "media": 0.6,
+    "coverage": 0.898,
+    "burst": 0.774,
+    "duration": 1.0,
+    "media": 0.75,
     "social": null
    },
    "article_ids": [
-    297802,
-    297804,
-    297805,
-    297809,
-    297811,
-    297815,
-    297826,
-    297853,
-    297862,
-    297866,
-    297882,
-    297899,
-    297908,
-    297919,
-    298013,
-    298090,
-    298113,
-    298150,
-    298256,
-    298258,
-    298404,
-    298703
+    299292,
+    299569,
+    299838,
+    300076
    ]
   },
   {
-   "label": "国常会：加力发挥“国家队”稳市作用 进一步优化中央汇金公司的类“平准基金”功能",
-   "heat": 0.762,
+   "label": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。",
+   "heat": 0.85,
    "level": "爆点",
-   "n": 16,
+   "n": 5,
    "media": 3,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.904,
-    "burst": 0.842,
-    "duration": 0.667,
-    "media": 0.6,
+    "coverage": 1.0,
+    "burst": 0.613,
+    "duration": 1.0,
+    "media": 0.75,
     "social": null
    },
    "article_ids": [
-    297750,
-    297753,
-    297754,
-    297778,
-    297793,
-    297819,
-    297836,
-    297837,
-    297885,
-    297953,
-    298175,
-    298298,
-    298659,
-    298784,
-    298872,
-    298945
+    299276,
+    299302,
+    299850,
+    299923,
+    300151
    ]
   },
   {
-   "label": "国际贵金属期货持续走高，COMEX黄金涨幅扩大至3%，站上3700美元/盎司；C",
-   "heat": 0.694,
+   "label": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
+   "heat": 0.824,
    "level": "爆点",
-   "n": 10,
-   "media": 4,
-   "cat": "国际市场",
+   "n": 5,
+   "media": 3,
+   "cat": "金融市场",
    "sectors": [
-    "BK0732",
-    "BK0547"
+    "BK0596"
    ],
    "factors": {
-    "coverage": 0.765,
-    "burst": 0.529,
-    "duration": 0.667,
-    "media": 0.8,
+    "coverage": 1.0,
+    "burst": 1.0,
+    "duration": 0.5,
+    "media": 0.75,
     "social": null
    },
    "article_ids": [
-    297846,
-    297858,
-    298236,
-    298335,
-    298433,
-    298661,
-    298711,
-    298747,
-    298771,
-    299174
+    299868,
+    299888,
+    299946,
+    300097,
+    300244
    ]
   },
   {
-   "label": "港股午评：恒指涨0.85% 科指涨3.25% 科网股普涨 黄金股集体大涨 MINIMAX涨超11",
-   "heat": 0.622,
+   "label": "韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基",
+   "heat": 0.824,
    "level": "爆点",
-   "n": 7,
-   "media": 4,
-   "cat": "金融市场",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.663,
-    "burst": 0.683,
-    "duration": 0.333,
-    "media": 0.8,
-    "social": null
-   },
-   "article_ids": [
-    297702,
-    297715,
-    297767,
-    297806,
-    297816,
-    297824,
-    298228
-   ]
-  },
-  {
-   "label": "11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体涨6.27% B",
-   "heat": 0.527,
-   "level": "爆点",
-   "n": 6,
+   "n": 5,
    "media": 3,
-   "cat": "半导体",
-   "sectors": [],
+   "cat": "综合",
+   "sectors": [
+    "BK000199"
+   ],
    "factors": {
-    "coverage": 0.621,
-    "burst": 0.529,
-    "duration": 0.333,
-    "media": 0.6,
+    "coverage": 1.0,
+    "burst": 1.0,
+    "duration": 0.5,
+    "media": 0.75,
     "social": null
    },
    "article_ids": [
-    298255,
-    298262,
-    298263,
-    298325,
-    298396,
-    298411
+    299918,
+    299934,
+    300167,
+    300170,
+    300260
    ]
   },
   {
    "label": "稳中有进、持续向优，今年前10个月物流业总收入12.3万亿元",
-   "heat": 0.513,
+   "heat": 0.784,
    "level": "高热",
    "n": 3,
    "media": 3,
    "cat": "交运物流",
    "sectors": [],
    "factors": {
-    "coverage": 0.442,
-    "burst": 0.361,
-    "duration": 0.667,
-    "media": 0.6,
+    "coverage": 0.774,
+    "burst": 0.613,
+    "duration": 1.0,
+    "media": 0.75,
     "social": null
    },
    "article_ids": [
-    298468,
-    298526,
-    299085
+    299315,
+    299374,
+    299942
    ]
   },
   {
-   "label": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。",
-   "heat": 0.473,
+   "label": "以色列正直党领导人指责总理内塔尼亚胡领导的利库德集团拖延组阁谈判，企图推动新一轮选举",
+   "heat": 0.738,
    "level": "高热",
    "n": 5,
    "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.571,
-    "burst": 0.228,
-    "duration": 0.667,
-    "media": 0.4,
+    "coverage": 1.0,
+    "burst": 0.387,
+    "duration": 1.0,
+    "media": 0.5,
     "social": null
    },
    "article_ids": [
-    298202,
-    298430,
-    298455,
-    298994,
-    299066
-   ]
-  },
-  {
-   "label": "“绝大部分汽车经过完善测试”，蔚来创始人李斌突然为“速成车”喊冤，网友追问：少部分是谁？",
-   "heat": 0.466,
-   "level": "高热",
-   "n": 3,
-   "media": 2,
-   "cat": "汽车出行",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.442,
-    "burst": 0.361,
-    "duration": 0.667,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    297719,
-    297787,
-    298748
+    299284,
+    300121,
+    300161,
+    300254,
+    300329
    ]
   },
   {
    "label": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
-   "heat": 0.466,
+   "heat": 0.725,
    "level": "高热",
    "n": 3,
    "media": 2,
    "cat": "AI与大模型",
    "sectors": [],
    "factors": {
-    "coverage": 0.442,
-    "burst": 0.361,
-    "duration": 0.667,
-    "media": 0.4,
+    "coverage": 0.774,
+    "burst": 0.613,
+    "duration": 1.0,
+    "media": 0.5,
     "social": null
    },
    "article_ids": [
-    298408,
-    298710,
-    299151
+    299253,
+    299561,
+    300009
    ]
   },
   {
-   "label": "收评|国内期货主力合约涨多跌少，沪银涨超10%",
-   "heat": 0.457,
+   "label": "重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年",
+   "heat": 0.704,
    "level": "高热",
    "n": 3,
    "media": 3,
-   "cat": "大宗与能化",
+   "cat": "国际市场",
    "sectors": [],
    "factors": {
-    "coverage": 0.442,
-    "burst": 0.455,
-    "duration": 0.333,
-    "media": 0.6,
+    "coverage": 0.774,
+    "burst": 0.774,
+    "duration": 0.5,
+    "media": 0.75,
     "social": null
    },
    "article_ids": [
-    297852,
-    298282,
-    298284
+    299279,
+    299512,
+    299622
+   ]
+  },
+  {
+   "label": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
+   "heat": 0.704,
+   "level": "高热",
+   "n": 3,
+   "media": 3,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.774,
+    "burst": 0.774,
+    "duration": 0.5,
+    "media": 0.75,
+    "social": null
+   },
+   "article_ids": [
+    299572,
+    299573,
+    299617
+   ]
+  },
+  {
+   "label": "超强厄尔尼诺影响正加强，农业农村部等多部门部署应对",
+   "heat": 0.682,
+   "level": "高热",
+   "n": 4,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.898,
+    "burst": 0.774,
+    "duration": 0.5,
+    "media": 0.5,
+    "social": null
+   },
+   "article_ids": [
+    299540,
+    299639,
+    299668,
+    300004
    ]
   }
  ]
