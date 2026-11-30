@@ -1,19 +1,207 @@
 {
  "engine": "template(降级)",
- "n_clusters": 41,
+ "n_clusters": 43,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.6,
+ "elapsed": 4.2,
  "reports": [
   {
-   "key": "185ef5b2172ba8e2",
+   "key": "c4522341a14630df",
+   "label": "十大机构看后市：国常会1个月内两提资本市场，政策底信号再强化，大级别的反弹行情正在酝酿",
+   "cached": false,
+   "sections": {
+    "事件概述": "「十大机构看后市：国常会1个月内两提资本市场，政策底信号再强化，大级别的反弹行情正在酝酿」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.815（爆点），所属板块类目：金融市场。",
+    "关键信息": "十大机构看后市：国常会1个月内两提资本市场，政策底信号再强化，大级别的反弹行情正；中信建投：国常会1个月内两提资本市场 政策底信号再强化；方正策略：大级别的反弹行情正在酝酿",
+    "市场影响": "关联板块代码：BK0596。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "十大机构看后市：国常会1个月内两提资本市场，政策底信号再强化，大级别的反弹行情正在酝酿",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakyke4102330.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "中信建投：国常会1个月内两提资本市场 政策底信号再强化",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkakyki3719678.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "方正策略：大级别的反弹行情正在酝酿",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkakyke4093129.shtml",
+     "rrf": 0.03105,
+     "bm25_rank": 2,
+     "vec_rank": 7
+    },
+    {
+     "n": 4,
+     "title": "一个月内国常会两度聚焦资本市场，机构热议稳市“组合拳”利好成色！新一轮“9·24”行情来了吗？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-30/doc-inkappwy7851866.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
+    },
+    {
+     "n": 5,
+     "title": "国常会定调！各方齐力稳资本市场，增量政策将蓄势落地",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkamkxy3954870.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "政策底明确！年内新一轮反弹行情启动！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-30/doc-inkapira7934661.shtml",
+     "rrf": 0.03016,
+     "bm25_rank": 10,
+     "vec_rank": 3
+    },
+    {
+     "n": 7,
+     "title": "财经早报丨股票回购增持再贷款投放提速 2027年白银反弹幅度或超黄金丨2026年11月30日",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/y/2026-11-30/doc-inkanhcq8138292.shtml",
+     "rrf": 0.03012,
+     "bm25_rank": 9,
+     "vec_rank": 4
+    },
+    {
+     "n": 8,
+     "title": "浙商证券：国常会重磅表态 本轮或升级为“修复式反弹”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkakuah8596024.shtml",
+     "rrf": 0.02991,
+     "bm25_rank": 4,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "十大机构看后市：国常会1个月内两提资本市场，政策底信号再强化，大级别的反弹行情正",
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "1f3594a5458fdfeb",
+   "label": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，个股批量“20C",
+   "cached": false,
+   "sections": {
+    "事件概述": "「拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，个股批量“20C」由 17 篇报道聚合而成，覆盖 4 家媒体，热度 0.707（爆点），所属板块类目：金融市场。",
+    "关键信息": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，；A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%；科创50指数持续拉升涨超4%",
+    "市场影响": "关联板块代码：BK1152、BK1145。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，个股批量“20CM”涨停！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/fund/etf/2026-11-29/doc-inkamesi0439652.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739995.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "科创50指数持续拉升涨超4%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611303942687857.html",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "11月30日午间收评：创业板指探底回升涨2.77%，全市场超150股涨停",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207618",
+     "rrf": 0.03062,
+     "bm25_rank": 9,
+     "vec_rank": 2
+    },
+    {
+     "n": 5,
+     "title": "AI驱动内存市场爆发，今年规模或近万亿美元，科创芯片设计ETF国联安(588780)涨超2%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611303942685789.html",
+     "rrf": 0.03021,
+     "bm25_rank": 2,
+     "vec_rank": 11
+    },
+    {
+     "n": 6,
+     "title": "科创50指数上涨4.6% 全市场近4800股飘红 半导体、机器人产业链领涨",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611303942689081.html",
+     "rrf": 0.02971,
+     "bm25_rank": 11,
+     "vec_rank": 4
+    },
+    {
+     "n": 7,
+     "title": "深成指、创业板指均涨超1%，沪指涨0.72%，科创50涨2.5%，北证50涨超3",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207604",
+     "rrf": 0.02862,
+     "bm25_rank": 13,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "A股三大指数均涨超1%，科创50、北证50均涨超3%。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207610",
+     "rrf": 0.02808,
+     "bm25_rank": 7,
+     "vec_rank": 16
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，",
+    "bm25_only": 2,
+    "vec_only": 3,
+    "both": 3,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "227d5ef72f547c0b",
    "label": "国常会重磅利好！华夏、广发、南方、嘉实、汇添富、招商、博时、永赢、中银、睿远、创金合信等发声！",
    "cached": false,
    "sections": {
-    "事件概述": "「国常会重磅利好！华夏、广发、南方、嘉实、汇添富、招商、博时、永赢、中银、睿远、创金合信等发声！」由 18 篇报道聚合而成，覆盖 2 家媒体，热度 0.785（爆点），所属板块类目：综合。",
-    "关键信息": "国常会重磅利好！华夏、广发、南方、嘉实、汇添富、招商、博时、永赢、中银、睿远、创；浙商证券：国常会重磅表态 本轮或升级为“修复式反弹”；华泰期货：上周五发布重磅政策利好，股指大反攻",
+    "事件概述": "「国常会重磅利好！华夏、广发、南方、嘉实、汇添富、招商、博时、永赢、中银、睿远、创金合信等发声！」由 14 篇报道聚合而成，覆盖 2 家媒体，热度 0.702（爆点），所属板块类目：综合。",
+    "关键信息": "国常会重磅利好！华夏、广发、南方、嘉实、汇添富、招商、博时、永赢、中银、睿远、创；浙商证券：国常会重磅表态 本轮或升级为“修复式反弹”；一个月内国常会两度聚焦资本市场，机构热议稳市“组合拳”利好成色！新一轮“9·24",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -32,81 +220,81 @@
      "title": "浙商证券：国常会重磅表态 本轮或升级为“修复式反弹”",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkakuah8596024.shtml",
-     "rrf": 0.03078,
+     "rrf": 0.03101,
      "bm25_rank": 4,
-     "vec_rank": 6
+     "vec_rank": 5
     },
     {
      "n": 3,
-     "title": "华泰期货：上周五发布重磅政策利好，股指大反攻",
+     "title": "一个月内国常会两度聚焦资本市场，机构热议稳市“组合拳”利好成色！新一轮“9·24”行情来了吗？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkannmt0128898.shtml",
-     "rrf": 0.02867,
-     "bm25_rank": 6,
-     "vec_rank": 14
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-30/doc-inkappwy7851866.shtml",
+     "rrf": 0.0308,
+     "bm25_rank": 7,
+     "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "国常会释放多重信号，券商首席解读来了",
+     "title": "华泰期货：上周五发布重磅政策利好，股指大反攻",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahzta9207941.shtml",
-     "rrf": 0.02832,
-     "bm25_rank": 22,
-     "vec_rank": 2
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkannmt0128898.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 8,
+     "vec_rank": 9
     },
     {
      "n": 5,
      "title": "国常会定调！各方齐力稳资本市场，增量政策将蓄势落地",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkamkxy3954870.shtml",
-     "rrf": 0.02822,
-     "bm25_rank": 21,
-     "vec_rank": 3
+     "rrf": 0.02895,
+     "bm25_rank": 18,
+     "vec_rank": 2
     },
     {
      "n": 6,
-     "title": "重量级定调！国常会首提“国家队”，释放重要信号",
+     "title": "国常会提振信心，A股11月收红",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvme4837616.shtml",
-     "rrf": 0.02753,
-     "bm25_rank": 24,
-     "vec_rank": 4
+     "url": "https://finance.sina.com.cn/stock/roll/2026-11-30/doc-inkapirf3272192.shtml",
+     "rrf": 0.02735,
+     "bm25_rank": 6,
+     "vec_rank": 22
     },
     {
      "n": 7,
-     "title": "操盘必读：影响股市利好或利空消息_2026年11月30日_财经新闻",
+     "title": "财经早报丨股票回购增持再贷款投放提速 2027年白银反弹幅度或超黄金丨2026年11月30日",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/cpbd/2026-11-30/doc-inkanhcq3663995.shtml",
-     "rrf": 0.02694,
-     "bm25_rank": 19,
-     "vec_rank": 10
+     "url": "https://finance.sina.com.cn/stock/y/2026-11-30/doc-inkanhcq8138292.shtml",
+     "rrf": 0.02686,
+     "bm25_rank": 29,
+     "vec_rank": 4
     },
     {
      "n": 8,
-     "title": "国常会定调后，资本市场持续回暖有望获支撑",
+     "title": "十大机构看后市：国常会1个月内两提资本市场，政策底信号再强化，大级别的反弹行情正在酝酿",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-28/doc-inkaiwws8902878.shtml",
-     "rrf": 0.02573,
-     "bm25_rank": 29,
-     "vec_rank": 9
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakyke4102330.shtml",
+     "rrf": 0.02665,
+     "bm25_rank": 27,
+     "vec_rank": 6
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "国常会重磅利好！华夏、广发、南方、嘉实、汇添富、招商、博时、永赢、中银、睿远、创",
-    "bm25_only": 1,
+    "bm25_only": 2,
     "vec_only": 3,
-    "both": 2,
-    "neither_topk": 2
+    "both": 3,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "20bfabcf6c5e64ec",
+   "key": "3e04e656290a294e",
    "label": "韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基",
    "cached": false,
    "sections": {
-    "事件概述": "「韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.758（爆点），所属板块类目：综合。",
+    "事件概述": "「韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.697（爆点），所属板块类目：综合。",
     "关键信息": "韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基；韩国稳市基金，传来大消息；韩国金融业拟启动10.76万亿韩元股市稳定基金",
     "市场影响": "关联板块代码：BK000199。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -150,39 +338,39 @@
     },
     {
      "n": 5,
-     "title": "韩国金融机构周日磋商股市稳定基金细则",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611293942432096.html",
-     "rrf": 0.03054,
+     "title": "韩国开始救市：启动逾10万亿韩元股市稳定基金筹资程序，金融机构同意扩大出资规模",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzp0069764.shtml",
+     "rrf": 0.03077,
      "bm25_rank": 5,
-     "vec_rank": 6
+     "vec_rank": 5
     },
     {
      "n": 6,
-     "title": "韩国股市上涨 股市稳定基金规模据悉可能翻倍",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn8014201.shtml",
+     "title": "韩国金融机构周日磋商股市稳定基金细则",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611293942432096.html",
      "rrf": 0.03008,
      "bm25_rank": 6,
      "vec_rank": 7
     },
     {
      "n": 7,
-     "title": "韩国同意扩大股市稳定基金规模",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207574",
-     "rrf": 0.02988,
-     "bm25_rank": 9,
-     "vec_rank": 5
-    },
-    {
-     "n": 8,
-     "title": "韩元收窄跌幅 之前韩国同意扩大股市稳定基金规模",
+     "title": "韩国股市上涨 股市稳定基金规模据悉可能翻倍",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn3665782.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn8014201.shtml",
      "rrf": 0.02963,
      "bm25_rank": 7,
      "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "韩国同意扩大股市稳定基金规模",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207574",
+     "rrf": 0.02944,
+     "bm25_rank": 10,
+     "vec_rank": 6
     }
    ],
    "degraded": 1,
@@ -196,284 +384,96 @@
    "elapsed": 0.0
   },
   {
-   "key": "6bd3354507f0823e",
-   "label": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
+   "key": "3145f638e0a3cb83",
+   "label": "内塔尼亚胡与埃森科特面谈后，利库德集团与正直党发表联合声明",
    "cached": false,
    "sections": {
-    "事件概述": "「A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.72（爆点），所属板块类目：金融市场。",
-    "关键信息": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！；美联储，加息大消息！重大节点，即将来袭！；A股利好来了：重要调整明起实施 近4000亿增量资金即将进场",
-    "市场影响": "关联板块代码：BK0596。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkamesi0487990.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "美联储，加息大消息！重大节点，即将来袭！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkamesa4076183.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "A股利好来了：重要调整明起实施 近4000亿增量资金即将进场",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611293942426082.html",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "A股重要调整，明起实施",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611293942433097.html",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "增量资金来了！A股重要调整，明起实施",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-11-29/doc-inkakceq8828566.shtml",
-     "rrf": 0.03058,
-     "bm25_rank": 8,
-     "vec_rank": 3
-    },
-    {
-     "n": 6,
-     "title": "周末影响市场重要资讯回顾：事关资本市场，国务院、央行、证监会最新部署来了",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-29/doc-inkakykm0524062.shtml",
-     "rrf": 0.02971,
-     "bm25_rank": 4,
-     "vec_rank": 11
-    },
-    {
-     "n": 7,
-     "title": "债券交易员聚焦美国就业数据 寻找美联储后续加息线索",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmr3242630.shtml",
-     "rrf": 0.01587,
-     "bm25_rank": 3,
-     "vec_rank": null
-    },
-    {
-     "n": 8,
-     "title": "重量级定调！国常会首提“国家队”，释放重要信号",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-11-28/doc-inkahvme4837616.shtml",
-     "rrf": 0.01515,
-     "bm25_rank": null,
-     "vec_rank": 6
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
-    "bm25_only": 2,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "c130bdfa2b90c69b",
-   "label": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，个股批量“20C",
-   "cached": false,
-   "sections": {
-    "事件概述": "「拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，个股批量“20C」由 15 篇报道聚合而成，覆盖 4 家媒体，热度 0.674（爆点），所属板块类目：金融市场。",
-    "关键信息": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，；A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%；科创50指数持续拉升涨超4%",
-    "市场影响": "关联板块代码：BK1152、BK1145。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，个股批量“20CM”涨停！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/fund/etf/2026-11-29/doc-inkamesi0439652.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739995.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "科创50指数持续拉升涨超4%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611303942687857.html",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "11月30日午间收评：创业板指探底回升涨2.77%，全市场超150股涨停",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207618",
-     "rrf": 0.03083,
-     "bm25_rank": 8,
-     "vec_rank": 2
-    },
-    {
-     "n": 5,
-     "title": "AI驱动内存市场爆发，今年规模或近万亿美元，科创芯片设计ETF国联安(588780)涨超2%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611303942685789.html",
-     "rrf": 0.03041,
-     "bm25_rank": 2,
-     "vec_rank": 10
-    },
-    {
-     "n": 6,
-     "title": "科创50指数上涨4.6% 全市场近4800股飘红 半导体、机器人产业链领涨",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611303942689081.html",
-     "rrf": 0.02991,
-     "bm25_rank": 10,
-     "vec_rank": 4
-    },
-    {
-     "n": 7,
-     "title": "深成指、创业板指均涨超1%，沪指涨0.72%，科创50涨2.5%，北证50涨超3",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207604",
-     "rrf": 0.02881,
-     "bm25_rank": 12,
-     "vec_rank": 7
-    },
-    {
-     "n": 8,
-     "title": "A股三大指数均涨超1%，科创50、北证50均涨超3%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207610",
-     "rrf": 0.02844,
-     "bm25_rank": 7,
-     "vec_rank": 14
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "526962e0453be63b",
-   "label": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
-   "cached": false,
-   "sections": {
-    "事件概述": "「马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.662（高热），所属板块类目：综合。",
-    "关键信息": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势；马斯克：谷歌已表示有兴趣从SpaceX租用更多算力；马斯克称谷歌有意从SpaceX租用更多算力",
+    "事件概述": "「内塔尼亚胡与埃森科特面谈后，利库德集团与正直党发表联合声明」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.654（高热），所属板块类目：综合。",
+    "关键信息": "内塔尼亚胡与埃森科特面谈后，利库德集团与正直党发表联合声明；利库德集团否认内塔尼亚胡向埃森科特提议轮流执政；内塔尼亚胡与埃森科特因存在重大分歧 已暂停谈判",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611283942379974.html",
+     "title": "内塔尼亚胡与埃森科特面谈后，利库德集团与正直党发表联合声明",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207449",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
+     "title": "利库德集团否认内塔尼亚胡向埃森科特提议轮流执政",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahkvc0621566.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkamzvs3720588.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "马斯克称谷歌有意从SpaceX租用更多算力",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207332",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
+     "title": "内塔尼亚胡与埃森科特因存在重大分歧 已暂停谈判",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611293942506122.html",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
      "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "马斯克曝出大消息！SpaceX和特斯拉正在商讨一项全股票合并交易",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/bxjj/2026-11-30/doc-inkanhcq8123196.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
+     "title": "埃森科特：内塔尼亚胡提出的组阁方案不可接受",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202611303943267651.html",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
+     "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "马斯克承诺给“每个”美国孩子SpaceX股份 但并非人人有份",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhcq8137806.shtml",
-     "rrf": 0.02731,
-     "bm25_rank": 18,
-     "vec_rank": 9
+     "title": "艾森科特与内塔尼亚胡面谈组阁可能性",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207420",
+     "rrf": 0.03055,
+     "bm25_rank": 7,
+     "vec_rank": 4
     },
     {
      "n": 6,
-     "title": "挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahvme4819143.shtml",
-     "rrf": 0.02721,
-     "bm25_rank": 20,
-     "vec_rank": 8
+     "title": "内塔尼亚胡与埃森科特结束组阁会谈 持续约两小时",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3207427",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "马斯克：Grok Bot 的目标是让你可以构建整个公司",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611283942354332.html",
-     "rrf": 0.02435,
-     "bm25_rank": 17,
-     "vec_rank": 28
+     "title": "内塔尼亚胡提议在联合政府协议中让步，愿与埃森科特轮流执政",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakyke4087747.shtml",
+     "rrf": 0.03008,
+     "bm25_rank": 6,
+     "vec_rank": 7
     },
     {
      "n": 8,
-     "title": "亚洲股市将迎上行周期年！摩根大通最新发声！",
+     "title": "内塔尼亚胡律师团队同意就结束贪腐案审判展开对话",
      "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611283942410885.html",
-     "rrf": 0.01538,
-     "bm25_rank": 5,
-     "vec_rank": null
+     "url": "https://finance.eastmoney.com/a/202611293942480468.html",
+     "rrf": 0.0292,
+     "bm25_rank": 9,
+     "vec_rank": 8
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
-    "bm25_only": 1,
+    "query": "内塔尼亚胡与埃森科特面谈后，利库德集团与正直党发表联合声明",
+    "bm25_only": 0,
     "vec_only": 1,
-    "both": 4,
-    "neither_topk": 2
+    "both": 7,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   }
