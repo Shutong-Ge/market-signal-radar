@@ -1,11 +1,11 @@
 {
- "n_articles": 1194,
+ "n_articles": 1342,
  "mode": "vector",
- "edges": 350,
- "n_components": 1056,
- "n_clusters": 44,
+ "edges": 526,
+ "n_components": 1164,
+ "n_clusters": 41,
  "n_noise_filtered": 0,
- "n_single_media_filtered": 46,
+ "n_single_media_filtered": 49,
  "active_factors": [
   "burst",
   "coverage",
@@ -13,243 +13,283 @@
   "media"
  ],
  "calibration": {
-  "max_size": 5.0,
-  "max_first": 5.0,
-  "window_days": 2,
+  "max_size": 18.0,
+  "max_first": 6.0,
+  "window_days": 3,
   "n_media_total": 4
  },
  "elapsed": 0.1,
  "level_dist": {
   "爆点": 4,
-  "高热": 9,
-  "升温中": 13,
-  "一般": 18
+  "高热": 8,
+  "升温中": 12,
+  "一般": 17
  },
  "top": [
   {
-   "label": "10万元也能买！时隔十年 大额存单门槛再降 如何影响银行和居民？专家解读来了",
-   "heat": 0.858,
+   "label": "国常会重磅利好！华夏、广发、南方、嘉实、汇添富、招商、博时、永赢、中银、睿远、创金合信等发声！",
+   "heat": 0.785,
    "level": "爆点",
-   "n": 4,
-   "media": 3,
-   "cat": "宏观政策",
-   "sectors": [
-    "BK1283"
-   ],
-   "factors": {
-    "coverage": 0.898,
-    "burst": 0.774,
-    "duration": 1.0,
-    "media": 0.75,
-    "social": null
-   },
-   "article_ids": [
-    299292,
-    299569,
-    299838,
-    300076
-   ]
-  },
-  {
-   "label": "伊朗革命卫队海军称，两艘油轮在霍尔木兹海峡附近“未经授权的航线”上触雷。",
-   "heat": 0.85,
-   "level": "爆点",
-   "n": 5,
-   "media": 3,
+   "n": 18,
+   "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
     "coverage": 1.0,
-    "burst": 0.613,
-    "duration": 1.0,
-    "media": 0.75,
+    "burst": 0.921,
+    "duration": 0.667,
+    "media": 0.5,
     "social": null
    },
    "article_ids": [
-    299276,
-    299302,
-    299850,
-    299923,
-    300151
-   ]
-  },
-  {
-   "label": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
-   "heat": 0.824,
-   "level": "爆点",
-   "n": 5,
-   "media": 3,
-   "cat": "金融市场",
-   "sectors": [
-    "BK0596"
-   ],
-   "factors": {
-    "coverage": 1.0,
-    "burst": 1.0,
-    "duration": 0.5,
-    "media": 0.75,
-    "social": null
-   },
-   "article_ids": [
-    299868,
-    299888,
-    299946,
-    300097,
-    300244
+    300512,
+    300520,
+    300604,
+    300606,
+    300678,
+    300963,
+    301089,
+    301124,
+    301163,
+    301164,
+    301286,
+    301287,
+    301307,
+    301308,
+    301333,
+    301341,
+    301344,
+    301471
    ]
   },
   {
    "label": "韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基",
-   "heat": 0.824,
+   "heat": 0.758,
    "level": "爆点",
-   "n": 5,
+   "n": 7,
    "media": 3,
    "cat": "综合",
    "sectors": [
     "BK000199"
    ],
    "factors": {
-    "coverage": 1.0,
-    "burst": 1.0,
-    "duration": 0.5,
+    "coverage": 0.706,
+    "burst": 0.921,
+    "duration": 0.667,
     "media": 0.75,
     "social": null
    },
    "article_ids": [
-    299918,
-    299934,
-    300167,
-    300170,
-    300260
+    300798,
+    300814,
+    301050,
+    301053,
+    301143,
+    301380,
+    301447
    ]
   },
   {
-   "label": "稳中有进、持续向优，今年前10个月物流业总收入12.3万亿元",
-   "heat": 0.784,
-   "level": "高热",
-   "n": 3,
+   "label": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！",
+   "heat": 0.72,
+   "level": "爆点",
+   "n": 9,
    "media": 3,
-   "cat": "交运物流",
+   "cat": "金融市场",
+   "sectors": [
+    "BK0596"
+   ],
+   "factors": {
+    "coverage": 0.782,
+    "burst": 1.0,
+    "duration": 0.333,
+    "media": 0.75,
+    "social": null
+   },
+   "article_ids": [
+    300747,
+    300768,
+    300826,
+    300979,
+    301127,
+    301128,
+    301284,
+    301347,
+    301349
+   ]
+  },
+  {
+   "label": "拐点出现？硬科技涨势猛烈，科创芯片ETF华宝（589190）标的指数飙涨17%，个股批量“20C",
+   "heat": 0.674,
+   "level": "爆点",
+   "n": 15,
+   "media": 4,
+   "cat": "金融市场",
+   "sectors": [
+    "BK1152",
+    "BK1145"
+   ],
+   "factors": {
+    "coverage": 0.942,
+    "burst": 0.356,
+    "duration": 0.333,
+    "media": 1.0,
+    "social": null
+   },
+   "article_ids": [
+    301058,
+    301430,
+    301431,
+    301441,
+    301466,
+    301588,
+    301599,
+    301606,
+    301616,
+    301633,
+    301638,
+    301640,
+    301644,
+    301664,
+    301690
+   ]
+  },
+  {
+   "label": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
+   "heat": 0.662,
+   "level": "高热",
+   "n": 4,
+   "media": 3,
+   "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.774,
-    "burst": 0.613,
-    "duration": 1.0,
+    "coverage": 0.547,
+    "burst": 0.712,
+    "duration": 0.667,
     "media": 0.75,
     "social": null
    },
    "article_ids": [
-    299315,
-    299374,
-    299942
+    300446,
+    300447,
+    300493,
+    301342
    ]
   },
   {
-   "label": "以色列正直党领导人指责总理内塔尼亚胡领导的利库德集团拖延组阁谈判，企图推动新一轮选举",
-   "heat": 0.738,
+   "label": "内塔尼亚胡与埃森科特面谈后，利库德集团与正直党发表联合声明",
+   "heat": 0.628,
+   "level": "高热",
+   "n": 5,
+   "media": 3,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.609,
+    "burst": 0.827,
+    "duration": 0.333,
+    "media": 0.75,
+    "social": null
+   },
+   "article_ids": [
+    301003,
+    301044,
+    301137,
+    301214,
+    301317
+   ]
+  },
+  {
+   "label": "国家统计局称，11月制造业PMI中，从企业规模看，大型企业PMI为49.6%，比",
+   "heat": 0.626,
+   "level": "高热",
+   "n": 6,
+   "media": 2,
+   "cat": "宏观政策",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.661,
+    "burst": 1.0,
+    "duration": 0.333,
+    "media": 0.5,
+    "social": null
+   },
+   "article_ids": [
+    301420,
+    301421,
+    301422,
+    301426,
+    301498,
+    301722
+   ]
+  },
+  {
+   "label": "SpaceX否认《华盛顿邮报》关于伊朗利用星链报道 “完全不实”",
+   "heat": 0.621,
    "level": "高热",
    "n": 5,
    "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 1.0,
-    "burst": 0.387,
-    "duration": 1.0,
+    "coverage": 0.609,
+    "burst": 0.712,
+    "duration": 0.667,
     "media": 0.5,
     "social": null
    },
    "article_ids": [
-    299284,
-    300121,
-    300161,
-    300254,
-    300329
+    300728,
+    300825,
+    301068,
+    301314,
+    301326
    ]
   },
   {
-   "label": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
-   "heat": 0.725,
+   "label": "伊朗：三艘油轮关闭导航闯入禁区 其中一艘在霍尔木兹海峡以东触雷起火",
+   "heat": 0.61,
    "level": "高热",
-   "n": 3,
-   "media": 2,
-   "cat": "AI与大模型",
+   "n": 4,
+   "media": 3,
+   "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.774,
-    "burst": 0.613,
-    "duration": 1.0,
-    "media": 0.5,
+    "coverage": 0.547,
+    "burst": 0.827,
+    "duration": 0.333,
+    "media": 0.75,
     "social": null
    },
    "article_ids": [
-    299253,
-    299561,
-    300009
+    300729,
+    300803,
+    301033,
+    301043
    ]
   },
   {
-   "label": "重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年",
-   "heat": 0.704,
+   "label": "金价迎来修复行情，国内国外机构都在吵：能否延续低位震荡？",
+   "heat": 0.556,
    "level": "高热",
    "n": 3,
    "media": 3,
    "cat": "国际市场",
-   "sectors": [],
+   "sectors": [
+    "BK0732",
+    "BK0547"
+   ],
    "factors": {
-    "coverage": 0.774,
-    "burst": 0.774,
-    "duration": 0.5,
+    "coverage": 0.471,
+    "burst": 0.356,
+    "duration": 0.667,
     "media": 0.75,
     "social": null
    },
    "article_ids": [
-    299279,
-    299512,
-    299622
-   ]
-  },
-  {
-   "label": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
-   "heat": 0.704,
-   "level": "高热",
-   "n": 3,
-   "media": 3,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.774,
-    "burst": 0.774,
-    "duration": 0.5,
-    "media": 0.75,
-    "social": null
-   },
-   "article_ids": [
-    299572,
-    299573,
-    299617
-   ]
-  },
-  {
-   "label": "超强厄尔尼诺影响正加强，农业农村部等多部门部署应对",
-   "heat": 0.682,
-   "level": "高热",
-   "n": 4,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.898,
-    "burst": 0.774,
-    "duration": 0.5,
-    "media": 0.5,
-    "social": null
-   },
-   "article_ids": [
-    299540,
-    299639,
-    299668,
-    300004
+    300436,
+    300913,
+    301412
    ]
   }
  ]
