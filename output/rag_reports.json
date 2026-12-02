@@ -1,300 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 44,
+ "n_clusters": 40,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.6,
+ "elapsed": 3.9,
  "reports": [
   {
-   "key": "e7873a7bbac0d6b7",
-   "label": "午间涨跌停股分析：161只涨停股、0只跌停股，华为昇腾概念活跃，科蓝软件、润和软件等2连板",
-   "cached": false,
-   "sections": {
-    "事件概述": "「午间涨跌停股分析：161只涨停股、0只跌停股，华为昇腾概念活跃，科蓝软件、润和软件等2连板」由 17 篇报道聚合而成，覆盖 4 家媒体，热度 0.953（爆点），所属板块类目：金融市场。",
-    "关键信息": "午间涨跌停股分析：161只涨停股、0只跌停股，华为昇腾概念活跃，科蓝软件、润和软；11月30日午间收评：创业板指探底回升涨2.77%，全市场超150股涨停；今日午盘全市场共157股涨停 连板股105只",
-    "市场影响": "关联板块代码：BK1152、BK1145。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "午间涨跌停股分析：161只涨停股、0只跌停股，华为昇腾概念活跃，科蓝软件、润和软件等2连板",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611303942691031.html",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "11月30日午间收评：创业板指探底回升涨2.77%，全市场超150股涨停",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207618",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "今日午盘全市场共157股涨停 连板股105只",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611303942702316.html",
-     "rrf": 0.03016,
-     "bm25_rank": 10,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "近4800股上涨，超百股涨停",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-11-30/doc-inkanstr0098836.shtml",
-     "rrf": 0.02872,
-     "bm25_rank": 15,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "再现神预测！章盟主踩雷，大牛股连夜ST！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-01/doc-inkarnqh9695576.shtml",
-     "rrf": 0.02826,
-     "bm25_rank": 7,
-     "vec_rank": 15
-    },
-    {
-     "n": 6,
-     "title": "港股午评：恒指涨0.78% 科指涨0.76% 存储概念股强势 南方最多两倍做多海力士涨超16%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-30/doc-inkanstp3329430.shtml",
-     "rrf": 0.02814,
-     "bm25_rank": 17,
-     "vec_rank": 6
-    },
-    {
-     "n": 7,
-     "title": "多只芯片主题ETF涨停",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611303942681064.html",
-     "rrf": 0.02767,
-     "bm25_rank": 23,
-     "vec_rank": 4
-    },
-    {
-     "n": 8,
-     "title": "稀土龙头瞬间涨停，920505冲上30CM涨停板，高盛大幅上调供需缺口预测",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-01/doc-inkarnqh9696156.shtml",
-     "rrf": 0.02535,
-     "bm25_rank": 16,
-     "vec_rank": 22
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "午间涨跌停股分析：161只涨停股、0只跌停股，华为昇腾概念活跃，科蓝软件、润和软",
-    "bm25_only": 1,
-    "vec_only": 4,
-    "both": 2,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "5666b9a438d1ab4c",
-   "label": "国家统计局称，11月制造业PMI中，从企业规模看，大型企业PMI为49.6%，比",
-   "cached": false,
-   "sections": {
-    "事件概述": "「国家统计局称，11月制造业PMI中，从企业规模看，大型企业PMI为49.6%，比」由 11 篇报道聚合而成，覆盖 3 家媒体，热度 0.791（爆点），所属板块类目：宏观政策。",
-    "关键信息": "国家统计局称，11月制造业PMI中，从企业规模看，大型企业PMI为49.6%，比；11月中国制造业PMI升至49.4% 高技术制造业持续领跑；国家统计局：从分类指数看，11月构成制造业PMI的5个分类指数中，生产指数、供应",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "国家统计局称，11月制造业PMI中，从企业规模看，大型企业PMI为49.6%，比",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207559",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "11月中国制造业PMI升至49.4% 高技术制造业持续领跑",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739997.shtml",
-     "rrf": 0.03083,
-     "bm25_rank": 8,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "国家统计局：从分类指数看，11月构成制造业PMI的5个分类指数中，生产指数、供应",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207561",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "国家统计局：11月高技术制造业持续领跑",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3207563",
-     "rrf": 0.03037,
-     "bm25_rank": 9,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "11月份中国制造业采购经理指数为49.4%",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739889.shtml",
-     "rrf": 0.02947,
-     "bm25_rank": 5,
-     "vec_rank": 11
-    },
-    {
-     "n": 6,
-     "title": "工业利润增速回升，新动能带动制造业盈利增长——2026年10月工业企业利润数据点评",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkarswc2952579.shtml",
-     "rrf": 0.02929,
-     "bm25_rank": 2,
-     "vec_rank": 16
-    },
-    {
-     "n": 7,
-     "title": "中信建投期货：12月01日黑色系早报",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsk7493601.shtml",
-     "rrf": 0.02797,
-     "bm25_rank": 11,
-     "vec_rank": 12
-    },
-    {
-     "n": 8,
-     "title": "“含金量”持续提升！央企亮出高质量发展成绩单",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740687.shtml",
-     "rrf": 0.02485,
-     "bm25_rank": 22,
-     "vec_rank": 19
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "国家统计局称，11月制造业PMI中，从企业规模看，大型企业PMI为49.6%，比",
-    "bm25_only": 2,
-    "vec_only": 1,
-    "both": 3,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "6a77824bcd05d4ba",
-   "label": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%",
-   "cached": false,
-   "sections": {
-    "事件概述": "「WTI原油期货结算价报每桶82.4美元 跌幅0.82%」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.734（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%；国际油价自6月份以来出席出现月度下跌；WTI原油期货涨幅扩大至1%",
-    "市场影响": "关联板块代码：BK1361。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612013943355559.html",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "国际油价自6月份以来出席出现月度下跌",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3208163",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "WTI原油期货涨幅扩大至1%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202611303942688057.html",
-     "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "原油月报：预期与基本面共振，油价月度大幅下挫",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkanhcq8111387.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "光大期货能源化工类日报12.1",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsp2975091.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "黄金、原油、伦铜，11月全球大宗商品集体遭遇重挫，金价创逾13年最大跌幅",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkarnqf2945137.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 5,
-     "vec_rank": 7
-    },
-    {
-     "n": 7,
-     "title": "上期所原油期货2701合约夜盘收涨0.42%，报592.70元人民币/桶。 沪金",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3208146",
-     "rrf": 0.02986,
-     "bm25_rank": 8,
-     "vec_rank": 6
-    },
-    {
-     "n": 8,
-     "title": "美元施压叠加AI叙事降温，铜价创2011年以来最差单月表现",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3208135",
-     "rrf": 0.02586,
-     "bm25_rank": 14,
-     "vec_rank": 21
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%",
-    "bm25_only": 0,
-    "vec_only": 0,
-    "both": 7,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "abb23936bbacd866",
+   "key": "f6a3c7c7775afda0",
    "label": "英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美元，加密货币超1",
    "cached": false,
    "sections": {
-    "事件概述": "「英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美元，加密货币超1」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.726（爆点），所属板块类目：国际市场。",
+    "事件概述": "「英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美元，加密货币超1」由 17 篇报道聚合而成，覆盖 3 家媒体，热度 0.719（爆点），所属板块类目：国际市场。",
     "关键信息": "英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美；今日比特币：AI与量子计算引发加密安全担忧，比特币失而复得6万美元关口；美股股指期货持续拉升，纳指期货涨幅扩大至1%，标普500指数期货涨近0.7%，英",
     "市场影响": "关联板块代码：BK1361。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -314,68 +32,162 @@
      "title": "今日比特币：AI与量子计算引发加密安全担忧，比特币失而复得6万美元关口",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarhhi2927924.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 2,
-     "vec_rank": 6
+     "rrf": 0.0308,
+     "bm25_rank": 3,
+     "vec_rank": 7
     },
     {
      "n": 3,
      "title": "美股股指期货持续拉升，纳指期货涨幅扩大至1%，标普500指数期货涨近0.7%，英",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3208635",
-     "rrf": 0.03083,
-     "bm25_rank": 8,
+     "rrf": 0.03021,
+     "bm25_rank": 11,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "英伟达美股盘前涨幅扩大至3.7%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3208631",
-     "rrf": 0.03037,
-     "bm25_rank": 9,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
      "title": "国际油价快速拉升，布油突破92美元，美股存储股盘前上涨，闪迪涨超6%，多只热门中概股走强，黄金转跌",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-30/doc-inkapira3482949.shtml",
-     "rrf": 0.03033,
+     "rrf": 0.02991,
      "bm25_rank": 4,
-     "vec_rank": 8
+     "vec_rank": 10
+    },
+    {
+     "n": 5,
+     "title": "英伟达美股盘前涨幅扩大至3.7%。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3208631",
+     "rrf": 0.02976,
+     "bm25_rank": 12,
+     "vec_rank": 3
     },
     {
      "n": 6,
-     "title": "英伟达美股盘前涨5%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3208644",
+     "title": "比特币重返6万美元上方 科技股连日劲弹提振风险偏好",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzw9808208.shtml",
      "rrf": 0.02964,
-     "bm25_rank": 6,
-     "vec_rank": 9
+     "bm25_rank": 2,
+     "vec_rank": 14
     },
     {
      "n": 7,
-     "title": "今日比特币：暂时企稳于6万美元上方，11月累计下跌22%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanwzp0093234.shtml",
-     "rrf": 0.02862,
-     "bm25_rank": 7,
-     "vec_rank": 13
+     "title": "英伟达美股盘前涨5%。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3208644",
+     "rrf": 0.02904,
+     "bm25_rank": 6,
+     "vec_rank": 12
     },
     {
      "n": 8,
      "title": "英伟达美股盘前涨幅达到5%",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202612013944224649.html",
-     "rrf": 0.02861,
+     "rrf": 0.02837,
      "bm25_rank": 17,
-     "vec_rank": 4
+     "vec_rank": 5
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美",
+    "bm25_only": 3,
+    "vec_only": 3,
+    "both": 2,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "1f436c3855936691",
+   "label": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物",
+   "cached": false,
+   "sections": {
+    "事件概述": "「“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物」由 12 篇报道聚合而成，覆盖 2 家媒体，热度 0.669（爆点），所属板块类目：综合。",
+    "关键信息": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人；比亚迪悼念巴菲特；聚焦一代传奇巴菲特：投资界集体发文缅怀，大中华经典投资案例回顾",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasyrs9620304.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "比亚迪悼念巴菲特",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612023945204096.html",
+     "rrf": 0.03128,
+     "bm25_rank": 2,
+     "vec_rank": 6
+    },
+    {
+     "n": 3,
+     "title": "聚焦一代传奇巴菲特：投资界集体发文缅怀，大中华经典投资案例回顾",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatexq9645385.shtml",
+     "rrf": 0.03105,
+     "bm25_rank": 7,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "微软CEO发文纪念巴菲特： 感谢沃伦教给我们的一切",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuis9461284.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
+    },
+    {
+     "n": 5,
+     "title": "“股神”巴菲特去世，享年96岁，生前捐赠逾720亿美元财富",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9732197.shtml",
+     "rrf": 0.02996,
+     "bm25_rank": 11,
+     "vec_rank": 3
+    },
+    {
+     "n": 6,
+     "title": "传奇投资人沃伦·巴菲特逝世 享年96岁",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9746099.shtml",
+     "rrf": 0.02988,
+     "bm25_rank": 9,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "苹果CEO约翰·特努斯发文悼念沃伦·巴菲特",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuir2694338.shtml",
+     "rrf": 0.02939,
+     "bm25_rank": 3,
+     "vec_rank": 14
+    },
+    {
+     "n": 8,
+     "title": "伯克希尔发布公告：荣誉董事长沃伦·巴菲特辞世",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuir2661589.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 8,
+     "vec_rank": 9
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人",
     "bm25_only": 2,
     "vec_only": 2,
     "both": 4,
@@ -384,96 +196,284 @@
    "elapsed": 0.0
   },
   {
-   "key": "36d72475319b067a",
-   "label": "今日现货黄金大幅拉升 最新涨幅超2% 业内：金价有望进入修复阶段 配置需动态调整",
+   "key": "f6a29e0eab5279dd",
+   "label": "港股收评：恒指涨0.92% 科指涨0.93% 存储概念股大涨 南方最多两倍做多海力士涨超23%",
    "cached": false,
    "sections": {
-    "事件概述": "「今日现货黄金大幅拉升 最新涨幅超2% 业内：金价有望进入修复阶段 配置需动态调整」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.703（高热），所属板块类目：国际市场。",
-    "关键信息": "今日现货黄金大幅拉升 最新涨幅超2% 业内：金价有望进入修复阶段 配置需动态调整；现货黄金日内涨幅扩大至1%；直线拉升！黄金，大涨→",
+    "事件概述": "「港股收评：恒指涨0.92% 科指涨0.93% 存储概念股大涨 南方最多两倍做多海力士涨超23%」由 11 篇报道聚合而成，覆盖 2 家媒体，热度 0.605（爆点），所属板块类目：金融市场。",
+    "关键信息": "港股收评：恒指涨0.92% 科指涨0.93% 存储概念股大涨 南方最多两倍做多海；恒生科技指数上涨0.93%，PCB概念表现强势｜港股收评；ETF午盘：计算机ETF南方领涨5.4% 港股通汽车ETF南方领跌3.92%",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "今日现货黄金大幅拉升 最新涨幅超2% 业内：金价有望进入修复阶段 配置需动态调整",
+     "title": "港股收评：恒指涨0.92% 科指涨0.93% 存储概念股大涨 南方最多两倍做多海力士涨超23%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkapira3505201.shtml",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-30/doc-inkapcii3264613.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "现货黄金日内涨幅扩大至1%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612013944215213.html",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
+     "title": "恒生科技指数上涨0.93%，PCB概念表现强势｜港股收评",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-30/doc-inkapira3512467.shtml",
+     "rrf": 0.03105,
+     "bm25_rank": 7,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "直线拉升！黄金，大涨→",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739884.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "金价直线拉升 现货黄金一度站上3700美元",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739922.shtml",
+     "title": "ETF午盘：计算机ETF南方领涨5.4% 港股通汽车ETF南方领跌3.92%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612023945198152.html",
      "rrf": 0.03083,
      "bm25_rank": 2,
      "vec_rank": 8
     },
     {
-     "n": 5,
-     "title": "金价一度较高点跌超38%，普通人如何配置黄金？",
+     "n": 4,
+     "title": "快讯：恒指低开1.14% 恒科指跌1.91% 科网股普跌 创新药概念股高开",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hyyj/2026-11-30/doc-inkappxc3238590.shtml",
-     "rrf": 0.02988,
-     "bm25_rank": 5,
-     "vec_rank": 9
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqvsq9690838.shtml",
+     "rrf": 0.03058,
+     "bm25_rank": 8,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "港股走低 恒生指数跌幅扩大逾1%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-02/doc-inkasyrk7032247.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
     },
     {
      "n": 6,
-     "title": "金价迎来修复行情，国内国外机构都在吵：能否延续低位震荡？",
+     "title": "港股午评：恒指跌0.77% 科指跌2.52% 科网股普跌 内房股逆势走强 融创中国涨超28%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkannmt0058238.shtml",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqzyh7495793.shtml",
+     "rrf": 0.02991,
+     "bm25_rank": 4,
+     "vec_rank": 10
+    },
+    {
+     "n": 7,
+     "title": "钧达股份盘中涨超17% 英伟达携手SpaceX布局太空算力",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-02/doc-inkasyrq9489574.shtml",
+     "rrf": 0.02674,
+     "bm25_rank": 30,
+     "vec_rank": 4
+    },
+    {
+     "n": 8,
+     "title": "工信部强化稀土开采总量控制！稀土板块午后冲高，金力永磁一度涨超11%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-01/doc-inkarhhi2937473.shtml",
+     "rrf": 0.02652,
+     "bm25_rank": 13,
+     "vec_rank": 18
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "港股收评：恒指涨0.92% 科指涨0.93% 存储概念股大涨 南方最多两倍做多海",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "8915e33e69367ae9",
+   "label": "商务部、海关总署：为维护国家安全和利益，对部分腿式机器人相关物项实施出口管制，12月29日起正式",
+   "cached": false,
+   "sections": {
+    "事件概述": "「商务部、海关总署：为维护国家安全和利益，对部分腿式机器人相关物项实施出口管制，12月29日起正式」由 5 篇报道聚合而成，覆盖 2 家媒体，热度 0.581（爆点），所属板块类目：汽车出行。",
+    "关键信息": "商务部、海关总署：为维护国家安全和利益，对部分腿式机器人相关物项实施出口管制，1；中国对部分腿式机器人相关物项实施出口管制；经国务院批准，商务部、海关总署公布最新出口管制决定",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "商务部、海关总署：为维护国家安全和利益，对部分腿式机器人相关物项实施出口管制，12月29日起正式实施",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-11-30/doc-inkapufa9951440.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "中国对部分腿式机器人相关物项实施出口管制",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740293.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "经国务院批准，商务部、海关总署公布最新出口管制决定",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkapufa9921968.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 5,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "商务部新闻发言人就对部分腿式机器人相关物项实施出口管制答记者问",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740258.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "晚间重大事件汇总",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkappxf0045969.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "北京市机器人企业注意！腿式机器人出口申报办理指南来了",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatexq9602754.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "小鹏回应机器人出口管制新规，IRON将于2027年下半年开启全球交付",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209049",
      "rrf": 0.02985,
      "bm25_rank": 7,
      "vec_rank": 7
     },
     {
-     "n": 7,
-     "title": "黄金交易提醒：金价反弹逾200美元刷新逾一周高位，本周将面临美国非农考验",
+     "n": 8,
+     "title": "花旗：机器人出口管制对优必选影响可控 若双环传动及恒立液压回调可趁机买入",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-11-30/doc-inkanhcq3675985.shtml",
-     "rrf": 0.02951,
+     "url": "https://finance.sina.com.cn/stock/hkstock/hkyx/2026-12-01/doc-inkarsvy7396821.shtml",
+     "rrf": 0.02941,
+     "bm25_rank": 8,
+     "vec_rank": 8
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "商务部、海关总署：为维护国家安全和利益，对部分腿式机器人相关物项实施出口管制，1",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 8,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "ce5b6758a7361cc2",
+   "label": "北京将以规划统筹推动街区更新，重点解决养老托育、停车出行等身边事",
+   "cached": false,
+   "sections": {
+    "事件概述": "「北京将以规划统筹推动街区更新，重点解决养老托育、停车出行等身边事」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.549（高热），所属板块类目：综合。",
+    "关键信息": "北京将以规划统筹推动街区更新，重点解决养老托育、停车出行等身边事；北京城市更新将以“三老”改造为重点；广西将高质量推进城市更新 推动闲置资产盘活利用",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "北京将以规划统筹推动街区更新，重点解决养老托育、停车出行等身边事",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkapuew7806860.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "北京城市更新将以“三老”改造为重点",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkaqeus3227574.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "广西将高质量推进城市更新 推动闲置资产盘活利用",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740331.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 6,
+     "vec_rank": 8
+    },
+    {
+     "n": 4,
+     "title": "北京推进城市更新五年过渡期政策，减轻企业前期资金压力",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkapuew7858155.shtml",
+     "rrf": 0.02976,
      "bm25_rank": 12,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "北京城市更新投资提速！到2030年将达到3000亿元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkapufa9924604.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 10,
+     "vec_rank": 7
+    },
+    {
+     "n": 6,
+     "title": "北京划定33个市级城市更新重点片区",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkapynu7737036.shtml",
+     "rrf": 0.02896,
+     "bm25_rank": 15,
      "vec_rank": 4
     },
     {
+     "n": 7,
+     "title": "瑞再研究院：新增风险敞口与养老需求将推动中国保险业结构性转型",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612013944225077.html",
+     "rrf": 0.02869,
+     "bm25_rank": 3,
+     "vec_rank": 18
+    },
+    {
      "n": 8,
-     "title": "金价深“V”反弹！黄金ETF规模回升",
+     "title": "北京三里屯商圈，外卖骑手有了“接驳车”",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/zqgd/2026-11-30/doc-inkanhcq3661555.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 6,
+     "url": "https://finance.sina.com.cn/wm/2026-11-30/doc-inkapuez3187919.shtml",
+     "rrf": 0.02798,
+     "bm25_rank": 13,
      "vec_rank": 10
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "今日现货黄金大幅拉升 最新涨幅超2% 业内：金价有望进入修复阶段 配置需动态调整",
-    "bm25_only": 2,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 0
+    "query": "北京将以规划统筹推动街区更新，重点解决养老托育、停车出行等身边事",
+    "bm25_only": 1,
+    "vec_only": 3,
+    "both": 3,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }
