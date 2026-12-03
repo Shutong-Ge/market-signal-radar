@@ -1,19 +1,113 @@
 {
  "engine": "template(降级)",
- "n_clusters": 44,
+ "n_clusters": 49,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.3,
+ "elapsed": 4.1,
  "reports": [
   {
-   "key": "09d82ccadc57f8ea",
+   "key": "978340cee672396b",
+   "label": "午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直真科技4天2板",
+   "cached": false,
+   "sections": {
+    "事件概述": "「午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直真科技4天2板」由 29 篇报道聚合而成，覆盖 4 家媒体，热度 0.87（爆点），所属板块类目：金融市场。",
+    "关键信息": "午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直；12月2日午间收评：创业板指半日涨0.58%，网络安全、华为昇腾概念走强；A股收盘：创业板指缩量跌0.8%，化工、量子科技概念逆势爆发",
+    "市场影响": "关联板块代码：BK0815、BK1013、BK0995。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直真科技4天2板",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612023945199450.html",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "12月2日午间收评：创业板指半日涨0.58%，网络安全、华为昇腾概念走强",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209104",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "A股收盘：创业板指缩量跌0.8%，化工、量子科技概念逆势爆发",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209863",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "4天3板！688636，紧急提示",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-02/doc-inkauhkx2476603.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "12月3日涨停复盘：92只股涨停 荣联科技10天7板",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612033946517193.html",
+     "rrf": 0.03016,
+     "bm25_rank": 10,
+     "vec_rank": 3
+    },
+    {
+     "n": 6,
+     "title": "A股商业航天概念大幅走强，天润科技30cm涨停，航宇微20cm涨停，烽火电子、顺",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209056",
+     "rrf": 0.03012,
+     "bm25_rank": 4,
+     "vec_rank": 9
+    },
+    {
+     "n": 7,
+     "title": "A股午后多只高位人气股持续下挫，九阳股份跌停，此前天圣制药、大胜达、真视通、中嘉",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209844",
+     "rrf": 0.02901,
+     "bm25_rank": 11,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "A股数字货币概念午后拉升，恒宝股份涨停，楚天龙、四方精创、拉卡拉、数字认证、翠微",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209842",
+     "rrf": 0.02899,
+     "bm25_rank": 8,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直",
+    "bm25_only": 2,
+    "vec_only": 2,
+    "both": 4,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "ee9b2dd6b836d528",
    "label": "英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美元，加密货币超1",
    "cached": false,
    "sections": {
-    "事件概述": "「英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美元，加密货币超1」由 14 篇报道聚合而成，覆盖 3 家媒体，热度 0.717（爆点），所属板块类目：半导体。",
-    "关键信息": "英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美；今日比特币：AI与量子计算引发加密安全担忧，比特币失而复得6万美元关口；美股股指期货持续拉升，纳指期货涨幅扩大至1%，标普500指数期货涨近0.7%，英",
+    "事件概述": "「英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美元，加密货币超1」由 14 篇报道聚合而成，覆盖 3 家媒体，热度 0.685（爆点），所属板块类目：半导体。",
+    "关键信息": "英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美；加密货币下跌 美国科技巨头紧急呼吁过渡到后量子密码学；美股股指期货持续拉升，纳指期货涨幅扩大至1%，标普500指数期货涨近0.7%，英",
     "市场影响": "关联板块代码：BK1361。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -29,9 +123,9 @@
     },
     {
      "n": 2,
-     "title": "今日比特币：AI与量子计算引发加密安全担忧，比特币失而复得6万美元关口",
+     "title": "加密货币下跌 美国科技巨头紧急呼吁过渡到后量子密码学",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarhhi2927924.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavyui0333940.shtml",
      "rrf": 0.03102,
      "bm25_rank": 3,
      "vec_rank": 6
@@ -41,8 +135,8 @@
      "title": "美股股指期货持续拉升，纳指期货涨幅扩大至1%，标普500指数期货涨近0.7%，英",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3208635",
-     "rrf": 0.03083,
-     "bm25_rank": 8,
+     "rrf": 0.03021,
+     "bm25_rank": 11,
      "vec_rank": 2
     },
     {
@@ -50,63 +144,63 @@
      "title": "英伟达美股盘前涨幅扩大至3.7%。",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3208631",
-     "rrf": 0.03016,
-     "bm25_rank": 10,
+     "rrf": 0.02957,
+     "bm25_rank": 13,
      "vec_rank": 3
     },
     {
      "n": 5,
-     "title": "比特币重返6万美元上方 科技股连日劲弹提振风险偏好",
+     "title": "突然，集体跳水！超10万人爆仓！加密货币市场，发生了什么？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzw9808208.shtml",
-     "rrf": 0.02983,
+     "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-03/doc-inkavunh9016511.shtml",
+     "rrf": 0.02946,
      "bm25_rank": 2,
-     "vec_rank": 13
+     "vec_rank": 15
     },
     {
      "n": 6,
      "title": "英伟达美股盘前涨5%。",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3208644",
-     "rrf": 0.02964,
-     "bm25_rank": 6,
-     "vec_rank": 9
+     "rrf": 0.02899,
+     "bm25_rank": 8,
+     "vec_rank": 10
     },
     {
      "n": 7,
-     "title": "今日比特币：美联储加息预期升温，比特币再度跌破6万美元",
+     "title": "比特币重返6万美元上方 科技股连日劲弹提振风险偏好",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpa6866921.shtml",
-     "rrf": 0.02951,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzw9808208.shtml",
+     "rrf": 0.02878,
      "bm25_rank": 4,
-     "vec_rank": 12
+     "vec_rank": 16
     },
     {
      "n": 8,
-     "title": "英伟达美股盘前涨幅达到5%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612013944224649.html",
-     "rrf": 0.02854,
-     "bm25_rank": 16,
-     "vec_rank": 5
+     "title": "比特币盘中失守57000美元关口，24小时全网逾11万人爆仓",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavunh9083386.shtml",
+     "rrf": 0.02804,
+     "bm25_rank": 5,
+     "vec_rank": 19
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美",
-    "bm25_only": 3,
+    "bm25_only": 4,
     "vec_only": 2,
-    "both": 3,
+    "both": 2,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "90fbafcdcfed0563",
+   "key": "0296263f4d84595c",
    "label": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物",
    "cached": false,
    "sections": {
-    "事件概述": "「“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物」由 19 篇报道聚合而成，覆盖 2 家媒体，热度 0.702（爆点），所属板块类目：综合。",
+    "事件概述": "「“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物」由 19 篇报道聚合而成，覆盖 2 家媒体，热度 0.667（爆点），所属板块类目：综合。",
     "关键信息": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人；“我会无比想念他”：盖茨、戴蒙领衔各界悼念沃伦・巴菲特；比亚迪悼念巴菲特",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -168,21 +262,21 @@
     },
     {
      "n": 7,
+     "title": "“股神”巴菲特去世，享年96岁，生前捐赠逾720亿美元财富",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9732197.shtml",
+     "rrf": 0.02861,
+     "bm25_rank": 17,
+     "vec_rank": 4
+    },
+    {
+     "n": 8,
      "title": "传奇投资人沃伦·巴菲特逝世 享年96岁",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9746099.shtml",
      "rrf": 0.02848,
      "bm25_rank": 15,
      "vec_rank": 6
-    },
-    {
-     "n": 8,
-     "title": "“股神”巴菲特去世，享年96岁，生前捐赠逾720亿美元财富",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9732197.shtml",
-     "rrf": 0.02845,
-     "bm25_rank": 18,
-     "vec_rank": 4
     }
    ],
    "degraded": 1,
@@ -196,200 +290,106 @@
    "elapsed": 0.0
   },
   {
-   "key": "1c887c9763f586ad",
-   "label": "光大期货1202热点追踪：地缘溢价重估，SC原油单日暴涨超5%",
+   "key": "845e93e2795c6c9c",
+   "label": "据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接",
    "cached": false,
    "sections": {
-    "事件概述": "「光大期货1202热点追踪：地缘溢价重估，SC原油单日暴涨超5%」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.6（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "光大期货1202热点追踪：地缘溢价重估，SC原油单日暴涨超5%；光大期货1201热点追踪：库存高、仓单少，棉花这波涨，你还敢追吗？；光大期货能源化工类日报12.1",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.539（爆点），所属板块类目：半导体。",
+    "关键信息": "据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接；美商务部长卢特尼克将于12月17日出席参议院金融委员会听证会；卢特尼克将于12月17日出席参议院银行委员会会议",
+    "市场影响": "关联板块代码：BK1283。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "光大期货1202热点追踪：地缘溢价重估，SC原油单日暴涨超5%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkauacf0868419.shtml",
+     "title": "据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209543",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "光大期货1201热点追踪：库存高、仓单少，棉花这波涨，你还敢追吗？",
+     "title": "美商务部长卢特尼克将于12月17日出席参议院金融委员会听证会",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkarnqh9751881.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 2,
-     "vec_rank": 4
-    },
-    {
-     "n": 3,
-     "title": "光大期货能源化工类日报12.1",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsp2975091.shtml",
-     "rrf": 0.03151,
-     "bm25_rank": 5,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "光大期货1201热点追踪：烯烃链走强，甲醇不跟原油走了吗？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkarnqa7412257.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "光大期货1202热点追踪：豆粕反弹真相：库存压力消失了吗？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkauaca9304932.shtml",
-     "rrf": 0.03016,
-     "bm25_rank": 3,
-     "vec_rank": 10
-    },
-    {
-     "n": 6,
-     "title": "开盘|国内期货主力合约涨多跌少 低硫燃料油（LU）、SC原油涨近4%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkasyrs9659935.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 8,
-     "vec_rank": 9
-    },
-    {
-     "n": 7,
-     "title": "华泰期货：PTA现货基差回落，原油价格反弹",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkatexm2592720.shtml",
-     "rrf": 0.02879,
-     "bm25_rank": 11,
-     "vec_rank": 8
-    },
-    {
-     "n": 8,
-     "title": "华泰期货：中东原油出口再度下降，油价大幅反弹",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkatexm2594318.shtml",
-     "rrf": 0.02848,
-     "bm25_rank": 15,
-     "vec_rank": 6
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "光大期货1202热点追踪：地缘溢价重估，SC原油单日暴涨超5%",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "c857df11a8071664",
-   "label": "港股午评：恒指跌0.77% 科指跌2.52% 科网股普跌 内房股逆势走强 融创中国涨超28%",
-   "cached": false,
-   "sections": {
-    "事件概述": "「港股午评：恒指跌0.77% 科指跌2.52% 科网股普跌 内房股逆势走强 融创中国涨超28%」由 9 篇报道聚合而成，覆盖 2 家媒体，热度 0.586（爆点），所属板块类目：金融市场。",
-    "关键信息": "港股午评：恒指跌0.77% 科指跌2.52% 科网股普跌 内房股逆势走强 融创中；快讯：恒指低开1.14% 恒科指跌1.91% 科网股普跌 创新药概念股高开；港股走低 恒生指数跌幅扩大逾1%",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "港股午评：恒指跌0.77% 科指跌2.52% 科网股普跌 内房股逆势走强 融创中国涨超28%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqzyh7495793.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "快讯：恒指低开1.14% 恒科指跌1.91% 科网股普跌 创新药概念股高开",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqvsq9690838.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqp2292247.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "港股走低 恒生指数跌幅扩大逾1%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-02/doc-inkasyrk7032247.shtml",
-     "rrf": 0.03175,
+     "title": "卢特尼克将于12月17日出席参议院银行委员会会议",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612033945807238.html",
+     "rrf": 0.03126,
      "bm25_rank": 3,
-     "vec_rank": 3
+     "vec_rank": 5
     },
     {
      "n": 4,
-     "title": "港股科网股，集体下跌",
+     "title": "美国参议员：卢特尼克不再愿意就英伟达及出口管制问题作证",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarnqa2976492.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
-     "vec_rank": 4
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzu9505911.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
     },
     {
      "n": 5,
-     "title": "港股低开低走，三大指数均跌超1%",
+     "title": "美国共和党参议员：商务部长卢特尼克不再愿意出席英伟达听证会",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-02/doc-inkasyrs9713787.shtml",
-     "rrf": 0.03008,
-     "bm25_rank": 7,
-     "vec_rank": 6
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzt2716806.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
     },
     {
      "n": 6,
-     "title": "内房股盘中集体拉升 万科企业涨超13%碧桂园涨超11%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqvsk3151488.shtml",
-     "rrf": 0.02914,
-     "bm25_rank": 4,
-     "vec_rank": 14
+     "title": "美国总统特朗普：商务部长卢特尼克希望参加国会听证会。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209544",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "A股低位板块迎来资金回流 稀土永磁、MLCC概念逆势活跃",
+     "title": "特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-02/doc-inkasitv2777649.shtml",
-     "rrf": 0.0276,
-     "bm25_rank": 14,
-     "vec_rank": 11
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml",
+     "rrf": 0.02963,
+     "bm25_rank": 7,
+     "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "ETF午盘：计算机ETF南方领涨5.4% 港股通汽车ETF南方领跌3.92%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612023945198152.html",
-     "rrf": 0.0254,
-     "bm25_rank": 10,
-     "vec_rank": 30
+     "title": "卢特尼克谈公开作证：“我没有什么可隐瞒的”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavcqk6411846.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 9,
+     "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "港股午评：恒指跌0.77% 科指跌2.52% 科网股普跌 内房股逆势走强 融创中",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 5,
-    "neither_topk": 2
+    "query": "据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 7,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "fc4294f9da437173",
+   "key": "f9c281f60ec3e0da",
    "label": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展",
    "cached": false,
    "sections": {
-    "事件概述": "「黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.52（高热），所属板块类目：半导体。",
-    "关键信息": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展；黄仁勋意外现身英伟达GTC大会 对离开两周说“抱歉”；黄仁勋调侃被罢免风波：我大概错过了英伟达两周的时间",
+    "事件概述": "「黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.508（高热），所属板块类目：半导体。",
+    "关键信息": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展；黄仁勋意外现身英伟达GTC大会 对离开两周说“抱歉”；黄仁勋意外现身英伟达技术大会，没穿皮衣，称有机会实现太空工业化",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -414,65 +414,65 @@
     },
     {
      "n": 3,
-     "title": "黄仁勋调侃被罢免风波：我大概错过了英伟达两周的时间",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3209529",
-     "rrf": 0.03102,
+     "title": "黄仁勋意外现身英伟达技术大会，没穿皮衣，称有机会实现太空工业化",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavqei2232209.shtml",
+     "rrf": 0.03175,
      "bm25_rank": 3,
-     "vec_rank": 6
-    },
-    {
-     "n": 4,
-     "title": "英伟达公司首席执行官黄仁勋将在GTC大会上发表讲话",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612023945775924.html",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "黄仁勋在GTC演讲中回顾公司产品发布情况",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3209528",
-     "rrf": 0.03016,
-     "bm25_rank": 10,
      "vec_rank": 3
     },
     {
-     "n": 6,
-     "title": "联手SpaceX部署太空算力，英伟达GTC大会披露一大波业务进展",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkasyrq9445510.shtml",
-     "rrf": 0.02942,
-     "bm25_rank": 9,
+     "n": 4,
+     "title": "黄仁勋调侃被罢免风波：我大概错过了英伟达两周的时间",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209529",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
      "vec_rank": 7
+    },
+    {
+     "n": 5,
+     "title": "英伟达公司首席执行官黄仁勋将在GTC大会上发表讲话",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612023945775924.html",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "黄仁勋在GTC演讲中回顾公司产品发布情况",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209528",
+     "rrf": 0.02971,
+     "bm25_rank": 11,
+     "vec_rank": 4
     },
     {
      "n": 7,
      "title": "提醒：英伟达CEO黄仁勋结束GTC演讲，离开讲台。",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3209539",
-     "rrf": 0.02932,
+     "rrf": 0.02908,
      "bm25_rank": 13,
-     "vec_rank": 4
+     "vec_rank": 5
     },
     {
      "n": 8,
-     "title": "英伟达华盛顿GTC大会将展示太空计算机 公布美国本土制造计划",
+     "title": "联手SpaceX部署太空算力，英伟达GTC大会披露一大波业务进展",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascna9972790.shtml",
-     "rrf": 0.02879,
-     "bm25_rank": 8,
-     "vec_rank": 11
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkasyrq9445510.shtml",
+     "rrf": 0.02899,
+     "bm25_rank": 10,
+     "vec_rank": 8
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展",
-    "bm25_only": 1,
+    "bm25_only": 0,
     "vec_only": 3,
-    "both": 4,
+    "both": 5,
     "neither_topk": 0
    },
    "elapsed": 0.0
