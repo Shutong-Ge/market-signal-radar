@@ -1,287 +1,99 @@
 {
  "engine": "template(降级)",
- "n_clusters": 48,
+ "n_clusters": 44,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.8,
+ "elapsed": 4.5,
  "reports": [
   {
-   "key": "0fbb0f636f11e0f1",
-   "label": "午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直真科技4天2板",
+   "key": "2724a9c4a56f0b06",
+   "label": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智造上市首日涨超9",
    "cached": false,
    "sections": {
-    "事件概述": "「午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直真科技4天2板」由 32 篇报道聚合而成，覆盖 4 家媒体，热度 0.87（爆点），所属板块类目：金融市场。",
-    "关键信息": "午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直；12月2日午间收评：创业板指半日涨0.58%，网络安全、华为昇腾概念走强；A股收盘：创业板指缩量跌0.8%，化工、量子科技概念逆势爆发",
-    "市场影响": "关联板块代码：BK0815、BK1013、BK0995。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智造上市首日涨超9」由 21 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
+    "关键信息": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智；港股午评：恒指跌0.84% 科指跌0.69% 科网股普跌 生物医药板块逆势走强；港股收评：恒指跌0.56% 科指跌0.64% 应用软件板块午后走强 MINIMA",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直真科技4天2板",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612023945199450.html",
+     "title": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智造上市首日涨超90%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxnvq9915884.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "12月2日午间收评：创业板指半日涨0.58%，网络安全、华为昇腾概念走强",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3209104",
-     "rrf": 0.03226,
+     "title": "港股午评：恒指跌0.84% 科指跌0.69% 科网股普跌 生物医药板块逆势走强",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkavqek9042849.shtml",
+     "rrf": 0.032,
      "bm25_rank": 2,
-     "vec_rank": 2
+     "vec_rank": 3
     },
     {
      "n": 3,
-     "title": "A股收盘：创业板指缩量跌0.8%，化工、量子科技概念逆势爆发",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3209863",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "4天3板！688636，紧急提示",
+     "title": "港股收评：恒指跌0.56% 科指跌0.64% 应用软件板块午后走强 MINIMAX涨超19%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-02/doc-inkauhkx2476603.shtml",
-     "rrf": 0.03078,
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkavyue8975222.shtml",
+     "rrf": 0.03128,
      "bm25_rank": 6,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "A股商业航天概念大幅走强，天润科技30cm涨停，航宇微20cm涨停，烽火电子、顺",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3209056",
-     "rrf": 0.02967,
-     "bm25_rank": 5,
-     "vec_rank": 10
-    },
-    {
-     "n": 6,
-     "title": "12月3日涨停复盘：92只股涨停 荣联科技10天7板",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612033946517193.html",
-     "rrf": 0.02939,
-     "bm25_rank": 14,
-     "vec_rank": 3
-    },
-    {
-     "n": 7,
-     "title": "PCB概念爆发，688020狂飙20CM涨停",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-02/doc-inkatrph9404093.shtml",
-     "rrf": 0.02896,
-     "bm25_rank": 4,
-     "vec_rank": 15
-    },
-    {
-     "n": 8,
-     "title": "A股午后多只高位人气股持续下挫，九阳股份跌停，此前天圣制药、大胜达、真视通、中嘉",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3209844",
-     "rrf": 0.02862,
-     "bm25_rank": 13,
-     "vec_rank": 7
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "午间涨跌停股分析：54只涨停股、1只跌停股，华为昇腾概念走强，智明达4天3板，直",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "d66682ae6aabe0a2",
-   "label": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物",
-   "cached": false,
-   "sections": {
-    "事件概述": "「“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物」由 19 篇报道聚合而成，覆盖 2 家媒体，热度 0.66（爆点），所属板块类目：综合。",
-    "关键信息": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人；“我会无比想念他”：盖茨、戴蒙领衔各界悼念沃伦・巴菲特；比亚迪悼念巴菲特",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人物",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasyrs9620304.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "“我会无比想念他”：盖茨、戴蒙领衔各界悼念沃伦・巴菲特",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfi2657786.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
      "vec_rank": 2
     },
     {
-     "n": 3,
-     "title": "比亚迪悼念巴菲特",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612023945204096.html",
-     "rrf": 0.0308,
-     "bm25_rank": 3,
-     "vec_rank": 7
-    },
-    {
      "n": 4,
-     "title": "微软CEO发文纪念巴菲特： 感谢沃伦教给我们的一切",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuis9461284.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
-     "vec_rank": 8
-    },
-    {
-     "n": 5,
-     "title": "聚焦一代传奇巴菲特：投资界集体发文缅怀，大中华经典投资案例回顾",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatexq9645385.shtml",
-     "rrf": 0.02976,
-     "bm25_rank": 12,
-     "vec_rank": 3
-    },
-    {
-     "n": 6,
-     "title": "纳斯达克CEO悼念巴菲特：他让几代投资者重新理解市场与耐心的价值",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkauaaz2496714.shtml",
-     "rrf": 0.02881,
-     "bm25_rank": 7,
-     "vec_rank": 12
-    },
-    {
-     "n": 7,
-     "title": "传奇投资人沃伦·巴菲特逝世 享年96岁",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9746099.shtml",
-     "rrf": 0.02848,
-     "bm25_rank": 15,
-     "vec_rank": 6
-    },
-    {
-     "n": 8,
-     "title": "“股神”巴菲特去世，享年96岁，生前捐赠逾720亿美元财富",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasuiu9732197.shtml",
-     "rrf": 0.02845,
-     "bm25_rank": 18,
-     "vec_rank": 4
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "“股神”沃伦·巴菲特辞世 比尔·盖茨发文深情悼念：他是我生命中的导师与父亲般的人",
-    "bm25_only": 1,
-    "vec_only": 3,
-    "both": 4,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "e165cda8dcb78e6c",
-   "label": "日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响",
-   "cached": false,
-   "sections": {
-    "事件概述": "「日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.602（爆点），所属板块类目：国际市场。",
-    "关键信息": "日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响；日元跌破160大关 交易员料日本或待美联储决策后再干预；日元跌破160关口 日本财务大臣称必要时将对汇市果断出手",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-02/doc-inkasuir2668652.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "日元跌破160大关 交易员料日本或待美联储决策后再干预",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612023945789666.html",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "日元跌破160关口 日本财务大臣称必要时将对汇市果断出手",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasyrq9414475.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "美元指数逼近105关口创21个月新高 日元跌破160关口",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/bond/2026-12-02/doc-inkatexq9657266.shtml",
+     "title": "港股微亿智造暗盘一度涨超90%，现涨54%。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209893",
      "rrf": 0.03102,
-     "bm25_rank": 6,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "美元兑日元突破160关口，多头或将加速上行？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-02/doc-inkatrpf2537744.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "花旗预计日元下次干预目标价位在164附近，目标是推升至155",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkasyrq9474475.shtml",
-     "rrf": 0.02932,
-     "bm25_rank": 4,
-     "vec_rank": 13
-    },
-    {
-     "n": 7,
-     "title": "日元冲高回落，一度逼近160关口，美日两国财政主官“如约”通话",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3210271",
-     "rrf": 0.02924,
-     "bm25_rank": 11,
+     "bm25_rank": 3,
      "vec_rank": 6
     },
     {
-     "n": 8,
-     "title": "日元尾部风险对冲需求升温 汇率逼近161关口",
+     "n": 5,
+     "title": "快讯：恒指高开0.13% 恒科指涨0.16% 黄金股、创新药概念股活跃",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/world/2026-12-02/doc-inkatvvi0898459.shtml",
-     "rrf": 0.02859,
-     "bm25_rank": 12,
-     "vec_rank": 8
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkaviwr0449529.shtml",
+     "rrf": 0.03031,
+     "bm25_rank": 5,
+     "vec_rank": 7
+    },
+    {
+     "n": 6,
+     "title": "开盘：受英伟达、加密安全担忧拖累，三大股指走低",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkawmkf0099619.shtml",
+     "rrf": 0.02901,
+     "bm25_rank": 7,
+     "vec_rank": 11
+    },
+    {
+     "n": 7,
+     "title": "港股继续走低 恒指、恒科指跌幅均扩大逾1%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-04/doc-inkaxxmn9654858.shtml",
+     "rrf": 0.02861,
+     "bm25_rank": 17,
+     "vec_rank": 4
+    },
+    {
+     "n": 8,
+     "title": "12月3日港股收盘：恒指跌0.56% 恒生科技指数跌0.64%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612033946532260.html",
+     "rrf": 0.02773,
+     "bm25_rank": 21,
+     "vec_rank": 5
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响",
+    "query": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智",
     "bm25_only": 1,
     "vec_only": 2,
     "both": 5,
@@ -290,11 +102,293 @@
    "elapsed": 0.0
   },
   {
-   "key": "07c3590fa48f03d0",
+   "key": "25d201475fc73cba",
+   "label": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨",
+   "cached": false,
+   "sections": {
+    "事件概述": "「今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨」由 19 篇报道聚合而成，覆盖 2 家媒体，热度 0.735（爆点），所属板块类目：国际市场。",
+    "关键信息": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨；比特币暴跌引发避险资金涌入，黄金价格大幅飙升；加密安全恐慌引发比特币大跌，黄金暴涨近3%",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaycth9777041.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "比特币暴跌引发避险资金涌入，黄金价格大幅飙升",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxu8846834.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "加密安全恐慌引发比特币大跌，黄金暴涨近3%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawrrw8939990.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "黄金股今早回暖 潼关黄金涨逾4%灵宝黄金涨超2%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-03/doc-inkaviwr0515383.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 7,
+     "vec_rank": 9
+    },
+    {
+     "n": 5,
+     "title": "近一周金价温和反弹，黄金底部已经出现了吗？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxnvq9909788.shtml",
+     "rrf": 0.02939,
+     "bm25_rank": 14,
+     "vec_rank": 3
+    },
+    {
+     "n": 6,
+     "title": "股市及加密货币下跌推升避险需求 美债上涨",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/world/2026-12-03/doc-inkawezz2197667.shtml",
+     "rrf": 0.02886,
+     "bm25_rank": 3,
+     "vec_rank": 17
+    },
+    {
+     "n": 7,
+     "title": "加息预期削弱黄金吸引力！分析师：年末年初金价行情不容乐观",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavuna6363253.shtml",
+     "rrf": 0.02879,
+     "bm25_rank": 11,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "现货黄金日内涨幅扩大至2%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-02/doc-inkauhkx2492164.shtml",
+     "rrf": 0.02861,
+     "bm25_rank": 17,
+     "vec_rank": 4
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨",
+    "bm25_only": 2,
+    "vec_only": 3,
+    "both": 3,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "a4e15757c3c1157d",
+   "label": "特斯拉董事会主席罗宾·登霍尔姆表示，她领导着负责合并事宜的特斯拉特别委员会。 马",
+   "cached": false,
+   "sections": {
+    "事件概述": "「特斯拉董事会主席罗宾·登霍尔姆表示，她领导着负责合并事宜的特斯拉特别委员会。 马」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.63（爆点），所属板块类目：汽车出行。",
+    "关键信息": "特斯拉董事会主席罗宾·登霍尔姆表示，她领导着负责合并事宜的特斯拉特别委员会。 马；特斯拉董事长登霍尔姆称：特斯拉委员会尚未就与SpaceX合并作出决定；特斯拉董事长在股东大会上回避谈论与SpaceX的潜在合并交易",
+    "市场影响": "关联板块代码：BK0644。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "特斯拉董事会主席罗宾·登霍尔姆表示，她领导着负责合并事宜的特斯拉特别委员会。 马",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3210282",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "特斯拉董事长登霍尔姆称：特斯拉委员会尚未就与SpaceX合并作出决定",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612043946973645.html",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "特斯拉董事长在股东大会上回避谈论与SpaceX的潜在合并交易",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxhpp1903924.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "特斯拉股东大会：尚未达成与SpaceX的合并交易",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayizp5197207.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 2,
+     "vec_rank": 6
+    },
+    {
+     "n": 5,
+     "title": "特斯拉股东投票赞成重新选举首席执行官埃隆·马斯克进入董事会 投票赞成重新选举罗宾·登霍尔姆为董事会主席",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612043946976039.html",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "特斯拉与 SpaceX 合并：董事会称\"有进展\"，但\"无法保证\"达成",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayctr2506650.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "特斯拉股东在咨询性投票中批准马斯克薪酬方案。 特斯拉股东投票支持向埃隆・马斯克发",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3210288",
+     "rrf": 0.02963,
+     "bm25_rank": 7,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "特斯拉董事长：正与SpaceX就合并条款磋商 存在破裂可能",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayctp5790540.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 9,
+     "vec_rank": 7
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "特斯拉董事会主席罗宾·登霍尔姆表示，她领导着负责合并事宜的特斯拉特别委员会。 马",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 7,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "d4cf16cb671fef6a",
+   "label": "快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元",
+   "cached": false,
+   "sections": {
+    "事件概述": "「快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.575（爆点），所属板块类目：国际市场。",
+    "关键信息": "快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内；快讯：现货白银日内涨幅扩大至3%，现报45.85美元/盎司；黄金、白银，持续下跌",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-04/doc-inkaxxmn9652460.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "快讯：现货白银日内涨幅扩大至3%，现报45.85美元/盎司",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/nmetal/roll/2026-12-03/doc-inkaviwr0534135.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "黄金、白银，持续下跌",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/2026-12-04/doc-inkaxxmk9869688.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 5,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "现货黄金日内涨幅扩大至2%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-02/doc-inkauhkx2492164.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "现货黄金日内涨幅达0.5%，报3683.75美元/盎司。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209852",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "国际金价涨2%，白银涨3%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3210299",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "金银大涨！白银站上46美元，花旗看美联储连续加息，中金预判2027金价前低后高",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-03/doc-inkavunm0404053.shtml",
+     "rrf": 0.03008,
+     "bm25_rank": 6,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "国际贵金属期货普遍收涨",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612043946983655.html",
+     "rrf": 0.02857,
+     "bm25_rank": 10,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 7,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "b24e20a019ec53bd",
    "label": "据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接",
    "cached": false,
    "sections": {
-    "事件概述": "「据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.542（爆点），所属板块类目：金融市场。",
+    "事件概述": "「据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.566（高热），所属板块类目：金融市场。",
     "关键信息": "据美国参议院银行委员会主席Tim Scott一名发言人透露，商务部长卢特尼克将接；美商务部长卢特尼克将于12月17日出席参议院金融委员会听证会；美国参议院委员会同意在卢特尼克不按承诺作证时将发传票",
     "市场影响": "关联板块代码：BK1283。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -380,100 +474,6 @@
     "vec_only": 0,
     "both": 7,
     "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "0d30a96f6ee36c43",
-   "label": "亏了7649万又收立案书，昆工科技的索赔如何登记",
-   "cached": false,
-   "sections": {
-    "事件概述": "「亏了7649万又收立案书，昆工科技的索赔如何登记」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.535（高热），所属板块类目：金融市场。",
-    "关键信息": "亏了7649万又收立案书，昆工科技的索赔如何登记；昆工科技（920152）被立案，投资者索赔分析；昆工科技遭证监会立案 投资者或可索赔",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "亏了7649万又收立案书，昆工科技的索赔如何登记",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawfai0131855.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "昆工科技（920152）被立案，投资者索赔分析",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawfaf0313226.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "昆工科技遭证监会立案 投资者或可索赔",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawfaa8963524.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "昆工科技：收到中国证监会立案告知书",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612023945794190.html",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "证监会出手！又一A股公司遭立案",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-02/doc-inkauaaz2524691.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 5,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "突发！这家公司被立案，股民彻夜难眠",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawfai0131093.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "仕净科技（301030）投资者索赔再提交法院立案",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawezz2203034.shtml",
-     "rrf": 0.02844,
-     "bm25_rank": 7,
-     "vec_rank": 14
-    },
-    {
-     "n": 8,
-     "title": "一句“光纤”引来立案，新亚强的索赔从哪天算起",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-02/doc-inkasyrs9725098.shtml",
-     "rrf": 0.02759,
-     "bm25_rank": 13,
-     "vec_rank": 12
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "亏了7649万又收立案书，昆工科技的索赔如何登记",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 6,
-    "neither_topk": 1
    },
    "elapsed": 0.0
   }
