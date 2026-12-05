@@ -2,93 +2,93 @@
  "summary": {
   "n_queries": 9,
   "top_k": 8,
-  "avg_jaccard": 0.364,
-  "avg_rank_diff": 1.31,
-  "avg_missed_by_bm25": 2.0,
-  "avg_missed_by_vector": 2.22,
-  "conclusion": "两路召回集平均重合度仅 36%；即便重合的文档，两路名次平均相差 1.31 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.0 篇最终进入 Top8 的文档；只用向量则漏掉 2.22 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.282,
+  "avg_rank_diff": 1.44,
+  "avg_missed_by_bm25": 2.44,
+  "avg_missed_by_vector": 2.56,
+  "conclusion": "两路召回集平均重合度仅 28%；即便重合的文档，两路名次平均相差 1.44 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.44 篇最终进入 Top8 的文档；只用向量则漏掉 2.56 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
-   "query": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 A",
-   "jaccard": 0.333,
+   "query": "Anthropic密码学论文引发震荡！比特币跌破57000美",
+   "jaccard": 0.231,
+   "rank_diff": 1.67,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 2,
+   "example_top1": "Anthropic密码学论文引发震荡！比特币跌破57000美元，马斯克：你的比特币暂时安全"
+  },
+  {
+   "type": "关键词式",
+   "query": "密码学 论文 引发 震荡 比特 跌破",
+   "jaccard": 0.231,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 3,
+   "example_top1": "Anthropic密码学论文引发震荡！比特币跌破57000美元，马斯克：你的比特币暂时安全"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "Anthropic密码学论文引发震荡！比特币跌破美元，马斯克",
+   "jaccard": 0.231,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 3,
+   "example_top1": "Anthropic密码学论文引发震荡！比特币跌破57000美元，马斯克：你的比特币暂时安全"
+  },
+  {
+   "type": "原标题式",
+   "query": "上证指数收报3664.02点，跌0.10%。 深证成指收报1",
+   "jaccard": 0.231,
    "rank_diff": 1.0,
    "missed_by_bm25": 2,
-   "missed_by_vector": 2,
+   "missed_by_vector": 3,
+   "example_top1": "上证指数收报3664.02点，跌0.10%。 深证成指收报11035.20点，跌"
+  },
+  {
+   "type": "关键词式",
+   "query": "上证指数 收报 深证 成指 收报",
+   "jaccard": 0.231,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 3,
+   "example_top1": "上证指数收报3664.02点，跌0.10%。 深证成指收报11035.20点，跌"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "上证指数收报点，跌。 深证成指收报点，跌",
+   "jaccard": 0.143,
+   "rank_diff": 1.5,
+   "missed_by_bm25": 4,
+   "missed_by_vector": 3,
+   "example_top1": "上证指数收报3664.02点，跌0.10%。 深证成指收报11035.20点，跌"
+  },
+  {
+   "type": "原标题式",
+   "query": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 A",
+   "jaccard": 0.333,
+   "rank_diff": 1.75,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 3,
    "example_top1": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智造上市首日涨"
   },
   {
    "type": "关键词式",
    "query": "快讯 恒指 低开 恒科 指跌 科网",
-   "jaccard": 0.333,
-   "rank_diff": 1.5,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 2,
+   "jaccard": 0.455,
+   "rank_diff": 2.0,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
    "example_top1": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智造上市首日涨"
   },
   {
    "type": "去数字泛化",
    "query": "快讯：恒指低开 恒科指跌 科网股普跌 AI应用股高开 微亿智",
    "jaccard": 0.455,
-   "rank_diff": 1.0,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 1,
-   "example_top1": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智造上市首日涨"
-  },
-  {
-   "type": "原标题式",
-   "query": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推",
-   "jaccard": 0.231,
-   "rank_diff": 1.67,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 3,
-   "example_top1": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨"
-  },
-  {
-   "type": "关键词式",
-   "query": "黄金 金价 回落 加密 货币 抛售",
-   "jaccard": 0.231,
-   "rank_diff": 0.33,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 3,
-   "example_top1": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "今日黄金：金价回落近，但加密货币抛售引发的避险需求有望推动黄",
-   "jaccard": 0.333,
-   "rank_diff": 1.25,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 3,
-   "example_top1": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨"
-  },
-  {
-   "type": "原标题式",
-   "query": "欧股开盘集体上涨，欧洲斯托克50指数涨0.14%，英国富时1",
-   "jaccard": 0.455,
-   "rank_diff": 1.0,
+   "rank_diff": 2.0,
    "missed_by_bm25": 2,
    "missed_by_vector": 2,
-   "example_top1": "欧股开盘集体上涨，欧洲斯托克50指数涨0.14%，英国富时100指数涨0.07%"
-  },
-  {
-   "type": "关键词式",
-   "query": "欧股 开盘 集体 上涨 欧洲 斯托克",
-   "jaccard": 0.455,
-   "rank_diff": 2.6,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 3,
-   "example_top1": "欧股开盘集体上涨，欧洲斯托克50指数涨0.14%，英国富时100指数涨0.07%"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "欧股开盘集体上涨，欧洲斯托克指数涨，英国富时指数涨",
-   "jaccard": 0.455,
-   "rank_diff": 1.4,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "欧股开盘集体上涨，欧洲斯托克50指数涨0.14%，英国富时100指数涨0.07%"
+   "example_top1": "快讯：恒指低开0.34% 恒科指跌0.13% 科网股普跌 AI应用股高开 微亿智造上市首日涨"
   }
  ]
 }
