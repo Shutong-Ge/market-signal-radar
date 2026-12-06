@@ -1,18 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 65,
+ "n_clusters": 33,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.8,
+ "elapsed": 4.2,
  "reports": [
   {
-   "key": "f51bb057be92211b",
+   "key": "f5121693ed17f076",
    "label": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场",
    "cached": false,
    "sections": {
-    "事件概述": "「沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场」由 16 篇报道聚合而成，覆盖 2 家媒体，热度 0.754（爆点），所属板块类目：综合。",
+    "事件概述": "「沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场」由 17 篇报道聚合而成，覆盖 2 家媒体，热度 0.882（爆点），所属板块类目：综合。",
     "关键信息": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场；沈海高速隧道起火事故涉事牵引车被拖离现场；沈海高速隧道事故已致26人遇难",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -56,152 +56,58 @@
     },
     {
      "n": 5,
-     "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-05/doc-inkazwca5057647.shtml",
-     "rrf": 0.03016,
-     "bm25_rank": 3,
-     "vec_rank": 10
-    },
-    {
-     "n": 6,
      "title": "沈海高速福鼎段隧道着火事故追踪：事故如何发生？带来哪些警示教训？",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcczaa4300639.shtml",
-     "rrf": 0.03009,
+     "rrf": 0.02988,
      "bm25_rank": 5,
-     "vec_rank": 8
+     "vec_rank": 9
     },
     {
-     "n": 7,
+     "n": 6,
      "title": "官方披露沈海隧道事故细节：沈海隧道火情已扑灭",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-05/doc-inkazwca5054296.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
+     "rrf": 0.02988,
+     "bm25_rank": 9,
      "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-05/doc-inkazwca5057647.shtml",
+     "rrf": 0.02976,
+     "bm25_rank": 3,
+     "vec_rank": 12
     },
     {
      "n": 8,
      "title": "沈海高速一隧道内发生交通事故，22人死亡",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3210947",
-     "rrf": 0.02996,
-     "bm25_rank": 11,
+     "rrf": 0.02976,
+     "bm25_rank": 12,
      "vec_rank": 3
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 6,
+    "bm25_only": 2,
+    "vec_only": 2,
+    "both": 4,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "9dae6de0d5452dae",
-   "label": "港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB概念股普跌 MINIMAX涨超17%",
-   "cached": false,
-   "sections": {
-    "事件概述": "「港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB概念股普跌 MINIMAX涨超17%」由 19 篇报道聚合而成，覆盖 3 家媒体，热度 0.749（爆点），所属板块类目：半导体。",
-    "关键信息": "港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB概念股普跌 MINI；港股继续走低 恒指、恒科指跌幅均扩大逾1%；美股盘前，明星科技股普跌，英伟达跌超4%，Anthropic跌超3%，存储芯片股",
-    "市场影响": "关联板块代码：BK1036、BK0459。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB概念股普跌 MINIMAX涨超17%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaycth9837263.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "港股继续走低 恒指、恒科指跌幅均扩大逾1%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-04/doc-inkaxxmn9654858.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "美股盘前，明星科技股普跌，英伟达跌超4%，Anthropic跌超3%，存储芯片股",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3210583",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "疯了！2天腰斩5天翻倍，谁在爆炒？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-04/doc-inkayqim5175702.shtml",
-     "rrf": 0.02792,
-     "bm25_rank": 3,
-     "vec_rank": 23
-    },
-    {
-     "n": 5,
-     "title": "A股一周牛股出炉：最牛股已翻倍，常山北明涨超58%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-05/doc-inkazrvm5226784.shtml",
-     "rrf": 0.02775,
-     "bm25_rank": 7,
-     "vec_rank": 18
-    },
-    {
-     "n": 6,
-     "title": "美股开盘：纳斯达克100指数跌1.7%，标普跌0.9%，半导体指数跌5.3%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3210739",
-     "rrf": 0.02721,
-     "bm25_rank": 14,
-     "vec_rank": 13
-    },
-    {
-     "n": 7,
-     "title": "美股纳指低开1.6% 英伟达跌超7%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612043948064250.html",
-     "rrf": 0.01587,
-     "bm25_rank": null,
-     "vec_rank": 3
-    },
-    {
-     "n": 8,
-     "title": "量子科技概念股掀涨停潮 6家A股上市公司本周回应抗量子密码业务相关情况",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612043948072954.html",
-     "rrf": 0.01538,
-     "bm25_rank": 5,
-     "vec_rank": null
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB概念股普跌 MINI",
-    "bm25_only": 3,
-    "vec_only": 1,
-    "both": 3,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "c45c4a27c98227ef",
+   "key": "be2da046e50ebe6e",
    "label": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
    "cached": false,
    "sections": {
-    "事件概述": "「刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.706（爆点），所属板块类目：国际市场。",
-    "关键信息": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点；OpenAI与Anthropic就密码学领域最新进展发表联合声明；Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+    "事件概述": "「刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁」由 12 篇报道聚合而成，覆盖 3 家媒体，热度 0.828（爆点），所属板块类目：国际市场。",
+    "关键信息": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点；OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，；OpenAI与Anthropic就密码学领域最新进展发表联合声明",
     "市场影响": "关联板块代码：BK0830。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -211,90 +117,90 @@
      "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/t/2026-12-06/doc-inkccyzv4138738.shtml",
-     "rrf": 0.03279,
+     "rrf": 0.03252,
      "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "OpenAI与Anthropic就密码学领域最新进展发表联合声明",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612063948496320.html",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
      "vec_rank": 2
     },
     {
-     "n": 3,
-     "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+     "n": 2,
+     "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcckek4543243.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
+     "url": "https://finance.sina.com.cn/stock/t/2026-12-06/doc-inkcefit4090871.shtml",
+     "rrf": 0.03252,
+     "bm25_rank": 2,
+     "vec_rank": 1
     },
     {
-     "n": 4,
-     "title": "Anthropic和OpenAI发现部分保护互联网安全的加密技术存在漏洞",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211043",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
+     "n": 3,
+     "title": "OpenAI与Anthropic就密码学领域最新进展发表联合声明",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612063948496320.html",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
      "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "OpenAI与Anthropic的内部研究结果触发美国国家安全局密码学安全警报",
+     "n": 4,
+     "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayizs8758065.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
+     "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcckek4543243.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
      "vec_rank": 5
     },
     {
+     "n": 5,
+     "title": "Anthropic和OpenAI发现部分保护互联网安全的加密技术存在漏洞",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211043",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
      "n": 6,
-     "title": "木头姐：AI繁荣不会重演互联网泡沫，英伟达GPU份额或跌破50%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqis5450696.shtml",
-     "rrf": 0.0276,
-     "bm25_rank": 11,
-     "vec_rank": 14
+     "title": "美人工智能企业说将加快向后量子密码迁移",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612063948555070.html",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "美国国安局发出后量子加密警告，Coinbase 宣布\"红色警戒\"",
+     "title": "比特币三年来首次跌破50000美元关口",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayctk9582978.shtml",
-     "rrf": 0.02671,
-     "bm25_rank": 18,
-     "vec_rank": 12
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazway8276408.shtml",
+     "rrf": 0.02633,
+     "bm25_rank": 26,
+     "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "比特币较高点跌60%，加密货币市值一日蒸发1.3万亿元，量子密码学之父回应",
+     "title": "英伟达联手SpaceX，算力要“上天”了",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-04/doc-inkayurq5416643.shtml",
-     "rrf": 0.01515,
-     "bm25_rank": 6,
-     "vec_rank": null
+     "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkcemrr4031630.shtml",
+     "rrf": 0.02605,
+     "bm25_rank": 10,
+     "vec_rank": 25
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 5,
-    "neither_topk": 2
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 6,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "235fbcca5e33c522",
+   "key": "3fdcb16a066eaca0",
    "label": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙",
    "cached": false,
    "sections": {
-    "事件概述": "「特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.697（爆点），所属板块类目：综合。",
+    "事件概述": "「特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.827（爆点），所属板块类目：综合。",
     "关键信息": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙；特朗普称美军F-16战机坠毁原因不明；报道：F-16战机在伊朗附近坠毁，飞行员被无人艇救起",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -384,95 +290,189 @@
    "elapsed": 0.0
   },
   {
-   "key": "e5258414dfff08ac",
-   "label": "美国11月非农就业意外减少6000个 10月数据下修至14.4万",
+   "key": "f1b39d6c8edd15db",
+   "label": "美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘",
    "cached": false,
    "sections": {
-    "事件概述": "「美国11月非农就业意外减少6000个 10月数据下修至14.4万」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.549（爆点），所属板块类目：国际市场。",
-    "关键信息": "美国11月非农就业意外减少6000个 10月数据下修至14.4万；美国11月非农意外减少6000 预示劳动力市场动能开始衰减；美国11月非农意外转负 机构对美联储后续加息路径分歧加大",
+    "事件概述": "「美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.654（高热），所属板块类目：国际市场。",
+    "关键信息": "美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘；剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解；美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "美国11月非农就业意外减少6000个 10月数据下修至14.4万",
+     "title": "美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-04/doc-inkayurs2117982.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfapq3912337.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "美国11月非农意外减少6000 预示劳动力市场动能开始衰减",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2124720.shtml",
+     "title": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612063948574575.html",
      "rrf": 0.03175,
-     "bm25_rank": 4,
-     "vec_rank": 2
+     "bm25_rank": 2,
+     "vec_rank": 4
     },
     {
      "n": 3,
-     "title": "美国11月非农意外转负 机构对美联储后续加息路径分歧加大",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612043948042769.html",
+     "title": "美股将开启23小时交易：韩国券商加紧改造系统 市场担忧资金外流",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazwav4828912.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "美股将进入23小时交易时代",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211114",
+     "rrf": 0.03128,
+     "bm25_rank": 6,
+     "vec_rank": 2
+    },
+    {
+     "n": 5,
+     "title": "美股将和加密货币一样波动？业内担忧23小时交易风险",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazway8296460.shtml",
      "rrf": 0.03102,
      "bm25_rank": 3,
      "vec_rank": 6
     },
     {
-     "n": 4,
-     "title": "就业市场骤然失速：11月非农岗位减少6000个，失业率4%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2122073.shtml",
-     "rrf": 0.0308,
-     "bm25_rank": 7,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "美国11月就业意外负增长 扰动下周美联储议息",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurq5379018.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
-     "vec_rank": 4
-    },
-    {
      "n": 6,
-     "title": "美国非农就业人数意外下降 美股期货跌幅收窄",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayurs2121545.shtml",
+     "title": "明起美股要通宵交易了，美股交易与A股将重合3.5小时",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211117",
      "rrf": 0.03077,
      "bm25_rank": 5,
      "vec_rank": 5
     },
     {
      "n": 7,
-     "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612053948445867.html",
-     "rrf": 0.02983,
-     "bm25_rank": 2,
-     "vec_rank": 13
+     "title": "美国证交所开始23/5交易，向近乎连续的股票市场更进一步",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfhvn3861301.shtml",
+     "rrf": 0.02844,
+     "bm25_rank": 14,
+     "vec_rank": 7
     },
     {
      "n": 8,
-     "title": "11月就业报告表现疲软，但料难以阻止美联储下周加息",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayuri5091164.shtml",
-     "rrf": 0.02942,
-     "bm25_rank": 9,
-     "vec_rank": 7
+     "title": "Arkham：50枚BTC交易可能系一早期巨鲸所为 而非中本聪",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612053948437134.html",
+     "rrf": 0.01493,
+     "bm25_rank": 7,
+     "vec_rank": null
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "美国11月非农就业意外减少6000个 10月数据下修至14.4万",
+    "query": "美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘",
     "bm25_only": 1,
     "vec_only": 1,
     "both": 6,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "8b97fc1fb5064df6",
+   "label": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移",
+   "cached": false,
+   "sections": {
+    "事件概述": "「OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.632（高热），所属板块类目：AI与大模型。",
+    "关键信息": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，；OpenAI与Anthropic就密码学领域最新进展发表联合声明；刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点",
+    "市场影响": "关联板块代码：BK0655。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/t/2026-12-06/doc-inkcefit4090871.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "OpenAI与Anthropic就密码学领域最新进展发表联合声明",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612063948496320.html",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/t/2026-12-06/doc-inkccyzv4138738.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 2,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "Anthropic和OpenAI发现部分保护互联网安全的加密技术存在漏洞",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211043",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "报道：英国央行敦促银行尽快采用后量子密码技术",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpe8369781.shtml",
+     "rrf": 0.02831,
+     "bm25_rank": 16,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "美人工智能企业说将加快向后量子密码迁移",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612063948555070.html",
+     "rrf": 0.02826,
+     "bm25_rank": 15,
+     "vec_rank": 7
+    },
+    {
+     "n": 7,
+     "title": "量子计算公司Quantinuum计划扩大在英国研发规模",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612063948490467.html",
+     "rrf": 0.02804,
+     "bm25_rank": 8,
+     "vec_rank": 15
+    },
+    {
+     "n": 8,
+     "title": "英国政府选定Quantinuum推进容错量子计算",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkccutx4219919.shtml",
+     "rrf": 0.02775,
+     "bm25_rank": 7,
+     "vec_rank": 18
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，",
+    "bm25_only": 2,
+    "vec_only": 2,
+    "both": 4,
     "neither_topk": 0
    },
    "elapsed": 0.0
