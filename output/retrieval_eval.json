@@ -1,94 +1,76 @@
 {
  "summary": {
-  "n_queries": 9,
+  "n_queries": 7,
   "top_k": 8,
-  "avg_jaccard": 0.381,
-  "avg_rank_diff": 0.7,
-  "avg_missed_by_bm25": 2.11,
-  "avg_missed_by_vector": 2.0,
-  "conclusion": "两路召回集平均重合度仅 38%；即便重合的文档，两路名次平均相差 0.7 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.11 篇最终进入 Top8 的文档；只用向量则漏掉 2.0 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.199,
+  "avg_rank_diff": 1.4,
+  "avg_missed_by_bm25": 3.0,
+  "avg_missed_by_vector": 2.71,
+  "conclusion": "两路召回集平均重合度仅 20%；即便重合的文档，两路名次平均相差 1.4 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 3.0 篇最终进入 Top8 的文档；只用向量则漏掉 2.71 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
-   "query": "港股午评：恒指跌0.61% 科指跌0.9% 科网股低迷 应用",
-   "jaccard": 0.231,
+   "query": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，",
+   "jaccard": 0.333,
+   "rank_diff": 1.25,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 1,
+   "example_top1": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场"
+  },
+  {
+   "type": "关键词式",
+   "query": "沈海 高速 事故 隧道 画面 隧道",
+   "jaccard": 0.333,
+   "rank_diff": 1.75,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 2,
+   "example_top1": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场"
+  },
+  {
+   "type": "原标题式",
+   "query": "港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB",
+   "jaccard": 0.143,
    "rank_diff": 0.0,
    "missed_by_bm25": 3,
    "missed_by_vector": 3,
-   "example_top1": "港股午评：恒指跌0.61% 科指跌0.9% 科网股低迷 应用软件板块逆势活跃 MINIMAX"
+   "example_top1": "港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB概念股普跌 MINIMAX涨超1"
   },
   {
    "type": "关键词式",
-   "query": "港股 午评 恒指 科指 科网 低迷",
+   "query": "港股 收评 恒指 科指 科网 概念股",
+   "jaccard": 0.143,
+   "rank_diff": 0.0,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 3,
+   "example_top1": "港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB概念股普跌 MINIMAX涨超1"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "港股收评：恒指跌 科指跌 科网股、PCB概念股普跌 MINI",
    "jaccard": 0.231,
    "rank_diff": 0.33,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 3,
-   "example_top1": "港股午评：恒指跌0.61% 科指跌0.9% 科网股低迷 应用软件板块逆势活跃 MINIMAX"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "港股午评：恒指跌 科指跌 科网股低迷 应用软件板块逆势活跃",
-   "jaccard": 0.333,
-   "rank_diff": 1.0,
    "missed_by_bm25": 3,
-   "missed_by_vector": 2,
-   "example_top1": "港股午评：恒指跌0.61% 科指跌0.9% 科网股低迷 应用软件板块逆势活跃 MINIMAX"
+   "missed_by_vector": 3,
+   "example_top1": "港股收评：恒指跌1.17% 科指跌1.38% 科网股、PCB概念股普跌 MINIMAX涨超1"
   },
   {
    "type": "原标题式",
-   "query": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推",
-   "jaccard": 0.455,
-   "rank_diff": 1.0,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 2,
-   "example_top1": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨"
-  },
-  {
-   "type": "关键词式",
-   "query": "黄金 金价 回落 加密 货币 抛售",
-   "jaccard": 0.455,
-   "rank_diff": 1.0,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 2,
-   "example_top1": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "今日黄金：金价回落近，但加密货币抛售引发的避险需求有望推动黄",
-   "jaccard": 0.6,
-   "rank_diff": 1.33,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 1,
-   "example_top1": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨"
-  },
-  {
-   "type": "原标题式",
-   "query": "快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄",
-   "jaccard": 0.455,
-   "rank_diff": 0.4,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元"
-  },
-  {
-   "type": "关键词式",
-   "query": "快讯 现货 白银 日内 大跌 现报",
-   "jaccard": 0.333,
-   "rank_diff": 0.75,
+   "query": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现",
+   "jaccard": 0.067,
+   "rank_diff": 5.0,
    "missed_by_bm25": 4,
-   "missed_by_vector": 2,
-   "example_top1": "快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元"
+   "missed_by_vector": 3,
+   "example_top1": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威"
   },
   {
-   "type": "去数字泛化",
-   "query": "快讯：现货白银日内大跌，现报美元/盎司。现货黄金跌超，日内跌",
-   "jaccard": 0.333,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 2,
-   "example_top1": "快讯：现货白银日内大跌4%，现报44.08美元/盎司。现货黄金跌超1.5%，日内跌超60美元"
+   "type": "关键词式",
+   "query": "刚刚 罕见 联手 声明 发现 互联网",
+   "jaccard": 0.143,
+   "rank_diff": 1.5,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 4,
+   "example_top1": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威"
   }
  ]
 }
