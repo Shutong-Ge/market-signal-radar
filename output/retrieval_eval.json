@@ -1,76 +1,85 @@
 {
  "summary": {
-  "n_queries": 7,
+  "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.463,
-  "avg_rank_diff": 1.6,
-  "avg_missed_by_bm25": 1.86,
-  "avg_missed_by_vector": 1.57,
-  "conclusion": "两路召回集平均重合度仅 46%；即便重合的文档，两路名次平均相差 1.6 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.86 篇最终进入 Top8 的文档；只用向量则漏掉 1.57 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.564,
+  "avg_rank_diff": 2.27,
+  "avg_missed_by_bm25": 0.88,
+  "avg_missed_by_vector": 1.38,
+  "conclusion": "两路召回集平均重合度仅 56%；即便重合的文档，两路名次平均相差 2.27 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 0.88 篇最终进入 Top8 的文档；只用向量则漏掉 1.38 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
    "query": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，",
-   "jaccard": 0.333,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 2,
+   "jaccard": 0.6,
+   "rank_diff": 1.83,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
    "example_top1": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场"
   },
   {
    "type": "关键词式",
    "query": "沈海 高速 事故 隧道 画面 隧道",
-   "jaccard": 0.333,
-   "rank_diff": 2.0,
-   "missed_by_bm25": 2,
+   "jaccard": 0.6,
+   "rank_diff": 2.67,
+   "missed_by_bm25": 0,
    "missed_by_vector": 2,
    "example_top1": "沈海高速事故隧道内画面：隧道顶端、地面和墙面出现大面积破损，事故车辆被拖离现场"
   },
   {
    "type": "原标题式",
-   "query": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现",
-   "jaccard": 0.231,
-   "rank_diff": 3.0,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 3,
-   "example_top1": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子"
-  },
-  {
-   "type": "关键词式",
-   "query": "刚刚 罕见 联手 声明 发现 互联网",
-   "jaccard": 0.333,
-   "rank_diff": 0.5,
+   "query": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪",
+   "jaccard": 0.455,
+   "rank_diff": 2.2,
    "missed_by_bm25": 2,
-   "missed_by_vector": 2,
-   "example_top1": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威"
-  },
-  {
-   "type": "原标题式",
-   "query": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙",
-   "jaccard": 0.778,
-   "rank_diff": 1.71,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 0,
-   "example_top1": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙"
+   "missed_by_vector": 1,
+   "example_top1": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？"
   },
   {
    "type": "关键词式",
-   "query": "特朗普 战机 霍尔木兹海峡 附近 坠毁 飞行员",
+   "query": "美股 迈入 小时 交易 时代 美股",
+   "jaccard": 0.6,
+   "rank_diff": 2.0,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "美股迈入小时交易新时代！美股实时行情APP有哪些？财报哪个A",
    "jaccard": 0.455,
    "rank_diff": 1.8,
    "missed_by_bm25": 1,
    "missed_by_vector": 2,
-   "example_top1": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙"
+   "example_top1": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？"
+  },
+  {
+   "type": "原标题式",
+   "query": "今日比特币：比特币徘徊于4.4万美元附近，密码学安全危机持续",
+   "jaccard": 0.6,
+   "rank_diff": 2.33,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "今日比特币：比特币徘徊于4.4万美元附近，密码学安全危机持续发酵，矿企及持币企业承压"
+  },
+  {
+   "type": "关键词式",
+   "query": "比特 比特 徘徊 万美元 附近 密码学",
+   "jaccard": 0.6,
+   "rank_diff": 2.67,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "今日比特币：比特币徘徊于4.4万美元附近，密码学安全危机持续发酵，矿企及持币企业承压"
   },
   {
    "type": "去数字泛化",
-   "query": "特朗普称F-战机在霍尔木兹海峡附近坠毁 飞行员安然无恙",
-   "jaccard": 0.778,
-   "rank_diff": 1.71,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 0,
-   "example_top1": "特朗普称F-16战机在霍尔木兹海峡附近坠毁 飞行员安然无恙"
+   "query": "今日比特币：比特币徘徊于万美元附近，密码学安全危机持续发酵，",
+   "jaccard": 0.6,
+   "rank_diff": 2.67,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 2,
+   "example_top1": "今日比特币：比特币徘徊于4.4万美元附近，密码学安全危机持续发酵，矿企及持币企业承压"
   }
  ]
 }
