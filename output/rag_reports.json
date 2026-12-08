@@ -1,18 +1,112 @@
 {
  "engine": "template(降级)",
- "n_clusters": 42,
+ "n_clusters": 56,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.6,
+ "elapsed": 4.6,
  "reports": [
   {
-   "key": "5cc9f72f6b85e8ff",
+   "key": "aa2f8433c705e790",
+   "label": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！",
+   "cached": false,
+   "sections": {
+    "事件概述": "「全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！」由 35 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
+    "关键信息": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最；美股23小时交易启动，日韩股市集体下跌，A股半导体链独立走强！一文速览产业动态；AI数据中心抢占供应之际，车企警惕新一轮芯片短缺",
+    "市场影响": "关联板块代码：BK0732、BK1035。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchkir7122473.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "美股23小时交易启动，日韩股市集体下跌，A股半导体链独立走强！一文速览产业动态",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-07/doc-inkchkhw6737592.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "AI数据中心抢占供应之际，车企警惕新一轮芯片短缺",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpw2907570.shtml",
+     "rrf": 0.03037,
+     "bm25_rank": 9,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "芯能科技等成立科技公司 含半导体分立器件业务",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612073948784741.html",
+     "rrf": 0.02932,
+     "bm25_rank": 13,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "美银再唱多全球存储：全球存储芯片景气周期有望延续至2030年，首选SK海力士",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzem3434887.shtml",
+     "rrf": 0.02879,
+     "bm25_rank": 2,
+     "vec_rank": 19
+    },
+    {
+     "n": 6,
+     "title": "豪威集团拟斥资84亿“追光”，芯片大佬虞仁荣再开并购新局",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-07/doc-inkcifnq3401292.shtml",
+     "rrf": 0.02797,
+     "bm25_rank": 11,
+     "vec_rank": 12
+    },
+    {
+     "n": 7,
+     "title": "全球智能手机AP‑SoC第三季度市场份额：苹果芯片出货量同比小幅下滑 三星Exynos芯片出货量同比增长",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzes3354012.shtml",
+     "rrf": 0.0265,
+     "bm25_rank": 14,
+     "vec_rank": 17
+    },
+    {
+     "n": 8,
+     "title": "韩国10月份经常帐户实现503亿美元顺差，芯片出口持续强劲",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckpft3062402.shtml",
+     "rrf": 0.02568,
+     "bm25_rank": 21,
+     "vec_rank": 15
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最",
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 2,
+    "neither_topk": 3
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "e80662a3fc914b3f",
    "label": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？",
    "cached": false,
    "sections": {
-    "事件概述": "「美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？」由 14 篇报道聚合而成，覆盖 3 家媒体，热度 0.683（爆点），所属板块类目：国际市场。",
+    "事件概述": "「美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.669（爆点），所属板块类目：国际市场。",
     "关键信息": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？；财经快讯APP哪个好？2026年6款主流软件评测：7×24小时资讯、美股23小时；推荐几个财经APP？2026年6款主流财经APP评测：全球行情、美股23小时交易",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -41,21 +135,12 @@
      "title": "推荐几个财经APP？2026年6款主流财经APP评测：全球行情、美股23小时交易怎么看？",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchkhy3540960.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 6,
+     "rrf": 0.03105,
+     "bm25_rank": 7,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612063948574575.html",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
      "title": "美股将进入23小时交易时代",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3211114",
@@ -64,143 +149,58 @@
      "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "美股迈入每周五天、每天23小时交易时代 亚洲投资者迎来新机会",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchcza3512758.shtml",
-     "rrf": 0.02996,
-     "bm25_rank": 3,
-     "vec_rank": 11
-    },
-    {
-     "n": 7,
-     "title": "美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfapq3912337.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 10,
+     "n": 5,
+     "title": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612063948574575.html",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
      "vec_rank": 6
     },
     {
-     "n": 8,
-     "title": "美股重磅！今日10点，纳斯达克等开启23小时交易，影响几何？",
+     "n": 6,
+     "title": "新浪财经APP率先上线美股5×23行情服务，白天也能看美股",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-07/doc-inkchcza3512411.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 8,
-     "vec_rank": 9
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecq6102892.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "美股迈入每周五天、每天23小时交易时代 亚洲投资者迎来新机会",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchcza3512758.shtml",
+     "rrf": 0.02957,
+     "bm25_rank": 3,
+     "vec_rank": 13
+    },
+    {
+     "n": 8,
+     "title": "美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfapq3912337.shtml",
+     "rrf": 0.02881,
+     "bm25_rank": 12,
+     "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？",
-    "bm25_only": 2,
+    "bm25_only": 1,
     "vec_only": 1,
-    "both": 5,
+    "both": 6,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "f5c556af78e8b1dd",
-   "label": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！",
-   "cached": false,
-   "sections": {
-    "事件概述": "「全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！」由 11 篇报道聚合而成，覆盖 4 家媒体，热度 0.681（爆点），所属板块类目：金融市场。",
-    "关键信息": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最；台积电未来或在美生产1.4纳米芯片；美股23小时交易启动，日韩股市集体下跌，A股半导体链独立走强！一文速览产业动态",
-    "市场影响": "关联板块代码：BK0732、BK1035。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchkir7122473.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "台积电未来或在美生产1.4纳米芯片",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612063948488123.html",
-     "rrf": 0.03151,
-     "bm25_rank": 2,
-     "vec_rank": 5
-    },
-    {
-     "n": 3,
-     "title": "美股23小时交易启动，日韩股市集体下跌，A股半导体链独立走强！一文速览产业动态",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-07/doc-inkchkhw6737592.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 6,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "美银再唱多全球存储：全球存储芯片景气周期有望延续至2030年，首选SK海力士",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzem3434887.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 3,
-     "vec_rank": 15
-    },
-    {
-     "n": 5,
-     "title": "芯能科技等成立科技公司 含半导体分立器件业务",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612073948784741.html",
-     "rrf": 0.02878,
-     "bm25_rank": 16,
-     "vec_rank": 4
-    },
-    {
-     "n": 6,
-     "title": "豪威集团拟斥资84亿“追光”，芯片大佬虞仁荣再开并购新局",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-07/doc-inkcifnq3401292.shtml",
-     "rrf": 0.02837,
-     "bm25_rank": 11,
-     "vec_rank": 10
-    },
-    {
-     "n": 7,
-     "title": "全球智能手机AP‑SoC第三季度市场份额：苹果芯片出货量同比小幅下滑 三星Exynos芯片出货量同比增长",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzes3354012.shtml",
-     "rrf": 0.02721,
-     "bm25_rank": 13,
-     "vec_rank": 14
-    },
-    {
-     "n": 8,
-     "title": "特斯拉上海工厂500万辆整车下线，占世界市场二分之一",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211249",
-     "rrf": 0.02552,
-     "bm25_rank": 10,
-     "vec_rank": 29
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 3,
-    "neither_topk": 3
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "5f3ab763e03ec460",
+   "key": "2a7e17230344744f",
    "label": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设",
    "cached": false,
    "sections": {
-    "事件概述": "「3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设」由 11 篇报道聚合而成，覆盖 2 家媒体，热度 0.678（爆点），所属板块类目：综合。",
+    "事件概述": "「3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设」由 12 篇报道聚合而成，覆盖 2 家媒体，热度 0.582（爆点），所属板块类目：综合。",
     "关键信息": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设；明年经济怎么干？这些部署与你有关；政治局会议明确完善资本市场稳市机制，机构热议A股明年走向",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -247,54 +247,54 @@
      "title": "【中经社信号】完善资本市场稳市机制，释放强信心增合力信号",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcimuf3411958.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 5,
+     "rrf": 0.03008,
+     "bm25_rank": 6,
      "vec_rank": 7
     },
     {
      "n": 6,
-     "title": "事关明年经济工作！中央政治局会议七大要点全面解读",
+     "title": "政策加力，A股稳了吗？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcifni3410082.shtml",
-     "rrf": 0.02988,
-     "bm25_rank": 9,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcimuk6521554.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 7,
+     "vec_rank": 9
     },
     {
      "n": 7,
      "title": "坚持内需主导建设强大国内市场",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkchkhw6723884.shtml",
-     "rrf": 0.02986,
-     "bm25_rank": 8,
+     "rrf": 0.02924,
+     "bm25_rank": 11,
      "vec_rank": 6
     },
     {
      "n": 8,
-     "title": "政策加力，A股稳了吗？",
+     "title": "事关明年经济工作！中央政治局会议七大要点全面解读",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcimuk6521554.shtml",
-     "rrf": 0.02964,
-     "bm25_rank": 6,
-     "vec_rank": 9
+     "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcifni3410082.shtml",
+     "rrf": 0.02908,
+     "bm25_rank": 13,
+     "vec_rank": 5
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设",
     "bm25_only": 1,
-    "vec_only": 1,
-    "both": 6,
+    "vec_only": 2,
+    "both": 5,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "b3537f271ac5c7b5",
+   "key": "cc0265567d89e19b",
    "label": "渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复",
    "cached": false,
    "sections": {
-    "事件概述": "「渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.624（爆点），所属板块类目：金融市场。",
+    "事件概述": "「渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.533（爆点），所属板块类目：金融市场。",
     "关键信息": "渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复；渣打恢复移动端银行服务 此前在多个主要市场出现服务中断；报道：渣打加强安全防护措施后，多地数字银行服务出现大范围中断",
     "市场影响": "关联板块代码：BK1283。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -332,18 +332,18 @@
      "title": "渣打银行在实施安全限制后遭遇大规模服务中断",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202612063948564964.html",
-     "rrf": 0.03125,
+     "rrf": 0.03101,
      "bm25_rank": 4,
-     "vec_rank": 4
+     "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "渣打数字银行服务大面积中断",
+     "title": "渣打遭网路攻击后 手机银行及网银服务已大致恢复",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemsp7676968.shtml",
-     "rrf": 0.03077,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckxvp3105538.shtml",
+     "rrf": 0.03101,
      "bm25_rank": 5,
-     "vec_rank": 5
+     "vec_rank": 4
     },
     {
      "n": 6,
@@ -359,120 +359,120 @@
      "title": "OpenAI称ChatGPT对话功能出现错误率上升",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3211231",
-     "rrf": 0.0292,
-     "bm25_rank": 8,
-     "vec_rank": 9
+     "rrf": 0.02817,
+     "bm25_rank": 10,
+     "vec_rank": 12
     },
     {
      "n": 8,
      "title": "【镇街动态】金都街道 | 深耕网格治理 精准回应需求",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/wm/2026-12-07/doc-inkchkhw6762245.shtml",
-     "rrf": 0.02844,
+     "rrf": 0.02727,
      "bm25_rank": 7,
-     "vec_rank": 14
+     "vec_rank": 21
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复",
-    "bm25_only": 2,
+    "bm25_only": 1,
     "vec_only": 0,
     "both": 6,
-    "neither_topk": 0
+    "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "04bb03e2bf8420d0",
-   "label": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移",
+   "key": "dc152dc85d1aa32c",
+   "label": "特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞",
    "cached": false,
    "sections": {
-    "事件概述": "「OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.615（高热），所属板块类目：AI与大模型。",
-    "关键信息": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，；OpenAI与Anthropic就密码学领域最新进展发表联合声明；刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点",
-    "市场影响": "关联板块代码：BK0655。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.519（爆点），所属板块类目：国际市场。",
+    "关键信息": "特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞；“房地产市场已死”！特朗普炮轰美联储，高呼需要“大幅降息”；特朗普要求美联储大幅降息 与市场加息预期背道而驰",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+     "title": "特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/t/2026-12-06/doc-inkcefit4090871.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzes3353519.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "OpenAI与Anthropic就密码学领域最新进展发表联合声明",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612063948496320.html",
+     "title": "“房地产市场已死”！特朗普炮轰美联储，高呼需要“大幅降息”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-07/doc-inkchcyy6723871.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "特朗普要求美联储大幅降息 与市场加息预期背道而驰",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftmh3676301.shtml",
      "rrf": 0.03175,
      "bm25_rank": 3,
      "vec_rank": 3
     },
     {
-     "n": 3,
-     "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/t/2026-12-06/doc-inkccyzv4138738.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 2,
-     "vec_rank": 6
-    },
-    {
      "n": 4,
-     "title": "OpenAI与Anthropic联合声明：支持后量子密码迁移的号召",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzem3390212.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 6,
-     "vec_rank": 2
-    },
-    {
-     "n": 5,
-     "title": "Anthropic与OpenAI就密码学发布罕见联合声明",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzeq6620257.shtml",
+     "title": "特朗普敦促美联储大幅降息",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612063948601713.html",
      "rrf": 0.03125,
      "bm25_rank": 4,
      "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "Anthropic与OpenAI将把后量子密码技术迁移提前至2027年上半年",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612063948486595.html",
-     "rrf": 0.02988,
-     "bm25_rank": 9,
+     "n": 5,
+     "title": "特朗普指责美联储利率过高，呼吁大幅降息",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcfhvf3844820.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
      "vec_rank": 5
     },
     {
-     "n": 7,
-     "title": "比特币“二哥”紧急抛售，AI巨头或将暂停密码学研究",
+     "n": 6,
+     "title": "美联储利率决议前夕 特朗普再催大幅降息：美国利率太高了！",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-07/doc-inkcifnn6598929.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 8,
-     "vec_rank": 10
+     "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkchcza3531909.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标性建筑遭袭 以色列已成功组阁",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxta6833204.shtml",
+     "rrf": 0.02963,
+     "bm25_rank": 7,
+     "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "OpenAI CEO：密码学是“重大国家安全议题” 美政府有权监管",
+     "title": "美联储议息周市场最大悬念：明年究竟加息多少？降不降息？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzem3454804.shtml",
-     "rrf": 0.02862,
-     "bm25_rank": 13,
-     "vec_rank": 7
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchkhy3427575.shtml",
+     "rrf": 0.02899,
+     "bm25_rank": 8,
+     "vec_rank": 10
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，",
+    "query": "特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞",
     "bm25_only": 1,
-    "vec_only": 2,
-    "both": 5,
+    "vec_only": 0,
+    "both": 7,
     "neither_topk": 0
    },
    "elapsed": 0.0

@@ -2,82 +2,82 @@
  "summary": {
   "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.419,
-  "avg_rank_diff": 1.51,
-  "avg_missed_by_bm25": 2.12,
-  "avg_missed_by_vector": 1.75,
-  "conclusion": "两路召回集平均重合度仅 42%；即便重合的文档，两路名次平均相差 1.51 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.12 篇最终进入 Top8 的文档；只用向量则漏掉 1.75 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.46,
+  "avg_rank_diff": 1.47,
+  "avg_missed_by_bm25": 2.5,
+  "avg_missed_by_vector": 1.62,
+  "conclusion": "两路召回集平均重合度仅 46%；即便重合的文档，两路名次平均相差 1.47 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.5 篇最终进入 Top8 的文档；只用向量则漏掉 1.62 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
+   "query": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电",
+   "jaccard": 0.231,
+   "rank_diff": 0.67,
+   "missed_by_bm25": 5,
+   "missed_by_vector": 3,
+   "example_top1": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！"
+  },
+  {
+   "type": "关键词式",
+   "query": "全球 芯片 催单 设备 半导体 设备",
+   "jaccard": 0.231,
+   "rank_diff": 3.33,
+   "missed_by_bm25": 4,
+   "missed_by_vector": 2,
+   "example_top1": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！"
+  },
+  {
+   "type": "原标题式",
    "query": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪",
-   "jaccard": 0.455,
-   "rank_diff": 2.2,
-   "missed_by_bm25": 1,
+   "jaccard": 0.6,
+   "rank_diff": 1.5,
+   "missed_by_bm25": 0,
    "missed_by_vector": 2,
    "example_top1": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？"
   },
   {
    "type": "关键词式",
    "query": "美股 迈入 小时 交易 时代 美股",
-   "jaccard": 0.6,
+   "jaccard": 0.455,
    "rank_diff": 2.0,
-   "missed_by_bm25": 1,
+   "missed_by_bm25": 2,
    "missed_by_vector": 1,
    "example_top1": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？"
   },
   {
    "type": "去数字泛化",
    "query": "美股迈入小时交易新时代！美股实时行情APP有哪些？财报哪个A",
-   "jaccard": 0.455,
-   "rank_diff": 1.8,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 2,
-   "example_top1": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？"
-  },
-  {
-   "type": "原标题式",
-   "query": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电",
-   "jaccard": 0.333,
-   "rank_diff": 1.25,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 2,
-   "example_top1": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！"
-  },
-  {
-   "type": "关键词式",
-   "query": "全球 芯片 催单 设备 半导体 设备",
-   "jaccard": 0.143,
+   "jaccard": 0.778,
    "rank_diff": 2.0,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 3,
-   "example_top1": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！"
+   "missed_by_bm25": 0,
+   "missed_by_vector": 1,
+   "example_top1": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？"
   },
   {
    "type": "原标题式",
    "query": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳",
    "jaccard": 0.455,
-   "rank_diff": 0.4,
-   "missed_by_bm25": 2,
+   "rank_diff": 0.6,
+   "missed_by_bm25": 3,
    "missed_by_vector": 1,
    "example_top1": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设"
   },
   {
    "type": "关键词式",
    "query": "分钟 了解 明年 经济 怎么 这些",
-   "jaccard": 0.455,
-   "rank_diff": 1.8,
-   "missed_by_bm25": 3,
+   "jaccard": 0.6,
+   "rank_diff": 1.17,
+   "missed_by_bm25": 2,
    "missed_by_vector": 2,
    "example_top1": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设"
   },
   {
    "type": "去数字泛化",
    "query": "分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定",
-   "jaccard": 0.455,
-   "rank_diff": 0.6,
-   "missed_by_bm25": 3,
+   "jaccard": 0.333,
+   "rank_diff": 0.5,
+   "missed_by_bm25": 4,
    "missed_by_vector": 1,
    "example_top1": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设"
   }
