@@ -1,18 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 56,
+ "n_clusters": 53,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.6,
+ "elapsed": 4.0,
  "reports": [
   {
-   "key": "aa2f8433c705e790",
+   "key": "a64dff191b8ba666",
    "label": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！",
    "cached": false,
    "sections": {
-    "事件概述": "「全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！」由 35 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
+    "事件概述": "「全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！」由 36 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
     "关键信息": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最；美股23小时交易启动，日韩股市集体下跌，A股半导体链独立走强！一文速览产业动态；AI数据中心抢占供应之际，车企警惕新一轮芯片短缺",
     "市场影响": "关联板块代码：BK0732、BK1035。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -41,54 +41,54 @@
      "title": "AI数据中心抢占供应之际，车企警惕新一轮芯片短缺",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpw2907570.shtml",
-     "rrf": 0.03037,
-     "bm25_rank": 9,
+     "rrf": 0.03058,
+     "bm25_rank": 8,
      "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "芯能科技等成立科技公司 含半导体分立器件业务",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612073948784741.html",
-     "rrf": 0.02932,
-     "bm25_rank": 13,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
      "title": "美银再唱多全球存储：全球存储芯片景气周期有望延续至2030年，首选SK海力士",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzem3434887.shtml",
-     "rrf": 0.02879,
+     "rrf": 0.02847,
      "bm25_rank": 2,
-     "vec_rank": 19
+     "vec_rank": 21
+    },
+    {
+     "n": 5,
+     "title": "芯能科技等成立科技公司 含半导体分立器件业务",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612073948784741.html",
+     "rrf": 0.02813,
+     "bm25_rank": 20,
+     "vec_rank": 4
     },
     {
      "n": 6,
      "title": "豪威集团拟斥资84亿“追光”，芯片大佬虞仁荣再开并购新局",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/s/2026-12-07/doc-inkcifnq3401292.shtml",
-     "rrf": 0.02797,
-     "bm25_rank": 11,
-     "vec_rank": 12
+     "rrf": 0.02721,
+     "bm25_rank": 13,
+     "vec_rank": 14
     },
     {
      "n": 7,
-     "title": "全球智能手机AP‑SoC第三季度市场份额：苹果芯片出货量同比小幅下滑 三星Exynos芯片出货量同比增长",
+     "title": "AI数据中心吞噬芯片产能，汽车厂商再度为芯片短缺做好应对",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzes3354012.shtml",
-     "rrf": 0.0265,
-     "bm25_rank": 14,
-     "vec_rank": 17
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmknf6735034.shtml",
+     "rrf": 0.02715,
+     "bm25_rank": 25,
+     "vec_rank": 5
     },
     {
      "n": 8,
-     "title": "韩国10月份经常帐户实现503亿美元顺差，芯片出口持续强劲",
+     "title": "全球智能手机AP‑SoC第三季度市场份额：苹果芯片出货量同比小幅下滑 三星Exynos芯片出货量同比增长",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckpft3062402.shtml",
-     "rrf": 0.02568,
-     "bm25_rank": 21,
-     "vec_rank": 15
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzes3354012.shtml",
+     "rrf": 0.02617,
+     "bm25_rank": 14,
+     "vec_rank": 19
     }
    ],
    "degraded": 1,
@@ -96,111 +96,17 @@
     "query": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最",
     "bm25_only": 1,
     "vec_only": 2,
-    "both": 2,
-    "neither_topk": 3
+    "both": 3,
+    "neither_topk": 2
    },
    "elapsed": 0.0
   },
   {
-   "key": "e80662a3fc914b3f",
-   "label": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？",
-   "cached": false,
-   "sections": {
-    "事件概述": "「美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.669（爆点），所属板块类目：国际市场。",
-    "关键信息": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？；财经快讯APP哪个好？2026年6款主流软件评测：7×24小时资讯、美股23小时；推荐几个财经APP？2026年6款主流财经APP评测：全球行情、美股23小时交易",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchqqw3417776.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "财经快讯APP哪个好？2026年6款主流软件评测：7×24小时资讯、美股23小时行情怎么选？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchkhw6767209.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "推荐几个财经APP？2026年6款主流财经APP评测：全球行情、美股23小时交易怎么看？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchkhy3540960.shtml",
-     "rrf": 0.03105,
-     "bm25_rank": 7,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "美股将进入23小时交易时代",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211114",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612063948574575.html",
-     "rrf": 0.03078,
-     "bm25_rank": 4,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "新浪财经APP率先上线美股5×23行情服务，白天也能看美股",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecq6102892.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "美股迈入每周五天、每天23小时交易时代 亚洲投资者迎来新机会",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchcza3512758.shtml",
-     "rrf": 0.02957,
-     "bm25_rank": 3,
-     "vec_rank": 13
-    },
-    {
-     "n": 8,
-     "title": "美股即将开启23小时交易，但华尔街大型机构暂不打算参与夜盘",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcfapq3912337.shtml",
-     "rrf": 0.02881,
-     "bm25_rank": 12,
-     "vec_rank": 7
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "美股迈入23小时交易新时代！美股实时行情APP有哪些？财报哪个APP最快？",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 6,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "2a7e17230344744f",
+   "key": "346b9950cc571cef",
    "label": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设",
    "cached": false,
    "sections": {
-    "事件概述": "「3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设」由 12 篇报道聚合而成，覆盖 2 家媒体，热度 0.582（爆点），所属板块类目：综合。",
+    "事件概述": "「3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设」由 13 篇报道聚合而成，覆盖 2 家媒体，热度 0.665（爆点），所属板块类目：综合。",
     "关键信息": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设；明年经济怎么干？这些部署与你有关；政治局会议明确完善资本市场稳市机制，机构热议A股明年走向",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -256,27 +162,27 @@
      "title": "政策加力，A股稳了吗？",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcimuk6521554.shtml",
-     "rrf": 0.02942,
+     "rrf": 0.02921,
      "bm25_rank": 7,
-     "vec_rank": 9
+     "vec_rank": 10
     },
     {
      "n": 7,
-     "title": "坚持内需主导建设强大国内市场",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkchkhw6723884.shtml",
-     "rrf": 0.02924,
-     "bm25_rank": 11,
-     "vec_rank": 6
-    },
-    {
-     "n": 8,
      "title": "事关明年经济工作！中央政治局会议七大要点全面解读",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcifni3410082.shtml",
-     "rrf": 0.02908,
-     "bm25_rank": 13,
+     "rrf": 0.0289,
+     "bm25_rank": 14,
      "vec_rank": 5
+    },
+    {
+     "n": 8,
+     "title": "坚持内需主导建设强大国内市场",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkchkhw6723884.shtml",
+     "rrf": 0.02885,
+     "bm25_rank": 13,
+     "vec_rank": 6
     }
    ],
    "degraded": 1,
@@ -290,190 +196,284 @@
    "elapsed": 0.0
   },
   {
-   "key": "cc0265567d89e19b",
-   "label": "渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复",
+   "key": "6ed9332f4c37470f",
+   "label": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续",
    "cached": false,
    "sections": {
-    "事件概述": "「渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.533（爆点），所属板块类目：金融市场。",
-    "关键信息": "渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复；渣打恢复移动端银行服务 此前在多个主要市场出现服务中断；报道：渣打加强安全防护措施后，多地数字银行服务出现大范围中断",
-    "市场影响": "关联板块代码：BK1283。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzem3395504.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "渣打恢复移动端银行服务 此前在多个主要市场出现服务中断",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612073948761582.html",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "报道：渣打加强安全防护措施后，多地数字银行服务出现大范围中断",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211089",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "渣打银行在实施安全限制后遭遇大规模服务中断",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612063948564964.html",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "渣打遭网路攻击后 手机银行及网银服务已大致恢复",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckxvp3105538.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
-     "vec_rank": 4
-    },
-    {
-     "n": 6,
-     "title": "渣打网银服务中断逾24小时 疑似网络攻击引发高管对防火墙安全的担忧",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612073949291542.html",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
-     "vec_rank": 6
-    },
-    {
-     "n": 7,
-     "title": "OpenAI称ChatGPT对话功能出现错误率上升",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211231",
-     "rrf": 0.02817,
-     "bm25_rank": 10,
-     "vec_rank": 12
-    },
-    {
-     "n": 8,
-     "title": "【镇街动态】金都街道 | 深耕网格治理 精准回应需求",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-07/doc-inkchkhw6762245.shtml",
-     "rrf": 0.02727,
-     "bm25_rank": 7,
-     "vec_rank": 21
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "渣打银行回应多地数字银行服务中断：因安全系统升级主动暂停服务，目前正逐步恢复",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 6,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "dc152dc85d1aa32c",
-   "label": "特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞",
-   "cached": false,
-   "sections": {
-    "事件概述": "「特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.519（爆点），所属板块类目：国际市场。",
-    "关键信息": "特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞；“房地产市场已死”！特朗普炮轰美联储，高呼需要“大幅降息”；特朗普要求美联储大幅降息 与市场加息预期背道而驰",
+    "事件概述": "「12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.656（爆点），所属板块类目：汽车出行。",
+    "关键信息": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美；12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛；12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞",
+     "title": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续加息三次",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzes3353519.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6761391.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "“房地产市场已死”！特朗普炮轰美联储，高呼需要“大幅降息”",
+     "title": "12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛售",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-07/doc-inkchcyy6723871.shtml",
-     "rrf": 0.03226,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6719753.shtml",
+     "rrf": 0.03175,
      "bm25_rank": 2,
-     "vec_rank": 2
+     "vec_rank": 4
     },
     {
      "n": 3,
-     "title": "特朗普要求美联储大幅降息 与市场加息预期背道而驰",
+     "title": "12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标性建筑遭袭 以色列已成功组阁",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcftmh3676301.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxta6833204.shtml",
      "rrf": 0.03175,
      "bm25_rank": 3,
      "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "特朗普敦促美联储大幅降息",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612063948601713.html",
-     "rrf": 0.03125,
+     "title": "美联储决策渐近，纳指期货回升，英伟达夜盘上涨2.5%，油价下跌、美债企稳",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/roll/2026-12-08/doc-inkcmecm3095156.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 6,
+     "vec_rank": 2
+    },
+    {
+     "n": 5,
+     "title": "12月8日美股成交额前20：特斯拉暴跌10% 与SpaceX合并案谈崩",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3003950.shtml",
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
+    },
+    {
+     "n": 6,
+     "title": "开盘：纳指跌1.4%，特斯拉与SpaceX终止合并谈判、英伟达再度承压",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisac3312734.shtml",
+     "rrf": 0.02765,
+     "bm25_rank": 9,
+     "vec_rank": 16
+    },
+    {
+     "n": 7,
+     "title": "纽约联储调查：美国居民债务违约预期下降，美股看涨预期跌至年内低位",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkcisak3266784.shtml",
+     "rrf": 0.0272,
+     "bm25_rank": 23,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "英伟达股价在夜盘交易中下跌2.7%。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211208",
+     "rrf": 0.02605,
+     "bm25_rank": 10,
+     "vec_rank": 25
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 2
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "74cb4c8fbf92a8fc",
+   "label": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001",
+   "cached": false,
+   "sections": {
+    "事件概述": "「周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.573（爆点），所属板块类目：宏观政策。",
+    "关键信息": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001；美债收益率高位盘整，日债长端回落；英国长端国债收益率跌超2个基点",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211717",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "美债收益率高位盘整，日债长端回落",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpr3142846.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "英国长端国债收益率跌超2个基点",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212309",
+     "rrf": 0.0315,
      "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "10年期意债、希债收益率跌超5个基点",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212343",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
      "vec_rank": 4
     },
     {
      "n": 5,
-     "title": "特朗普指责美联储利率过高，呼吁大幅降息",
+     "title": "德债收益率大致持稳",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211670",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "法国政府融资成本下降超5个基点",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211676",
+     "rrf": 0.03002,
+     "bm25_rank": 2,
+     "vec_rank": 12
+    },
+    {
+     "n": 7,
+     "title": "10年期德债收益率跌超4个基点，交易员对欧洲央行加息的预期降温",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212322",
+     "rrf": 0.02988,
+     "bm25_rank": 9,
+     "vec_rank": 5
+    },
+    {
+     "n": 8,
+     "title": "美国10年期国债拍卖需求强劲 投标倍数高于近期均值",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcfhvf3844820.shtml",
-     "rrf": 0.03077,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfre2641591.shtml",
+     "rrf": 0.02901,
+     "bm25_rank": 11,
+     "vec_rank": 7
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001",
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "54454203a63a2a65",
+   "label": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨",
+   "cached": false,
+   "sections": {
+    "事件概述": "「欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.567（爆点），所属板块类目：综合。",
+    "关键信息": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨；欧洲主要股指开盘集体上涨；欧洲主要股指收盘涨跌不一 德国DAX30指数跌0.49%",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212025",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "欧洲主要股指开盘集体上涨",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612083950040914.html",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "欧洲主要股指收盘涨跌不一 德国DAX30指数跌0.49%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612083949315565.html",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "英国股市结束此前连续多日创收盘历史新高的趋势，波兰股市跌超1.6%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212302",
+     "rrf": 0.03101,
      "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "欧洲股市收跌将近0.3%，蒂森克虏伯跌超10.8%，意法半导体跌超5.6%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212301",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
      "vec_rank": 5
     },
     {
      "n": 6,
-     "title": "美联储利率决议前夕 特朗普再催大幅降息：美国利率太高了！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkchcza3531909.shtml",
+     "title": "富时中国A50指数期货盘初涨0.01%，上一个交易日夜盘收涨0.32%。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211173",
      "rrf": 0.0303,
      "bm25_rank": 6,
      "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标性建筑遭袭 以色列已成功组阁",
+     "title": "开盘：三大股指齐涨 芯片股反弹",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxta6833204.shtml",
-     "rrf": 0.02963,
-     "bm25_rank": 7,
-     "vec_rank": 8
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzc3041236.shtml",
+     "rrf": 0.02878,
+     "bm25_rank": 10,
+     "vec_rank": 9
     },
     {
      "n": 8,
-     "title": "美联储议息周市场最大悬念：明年究竟加息多少？降不降息？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchkhy3427575.shtml",
-     "rrf": 0.02899,
+     "title": "A股周一开盘：超4400只个股飘绿，三大指数集体低开",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744008.shtml",
+     "rrf": 0.02661,
      "bm25_rank": 8,
-     "vec_rank": 10
+     "vec_rank": 24
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "特朗普要求美联储大幅降息，指责高利率导致美国房地产市场陷入停滞",
+    "query": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨",
     "bm25_only": 1,
     "vec_only": 0,
-    "both": 7,
-    "neither_topk": 0
+    "both": 6,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }
