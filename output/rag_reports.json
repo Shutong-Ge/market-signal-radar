@@ -1,208 +1,20 @@
 {
  "engine": "template(降级)",
- "n_clusters": 53,
+ "n_clusters": 52,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.0,
+ "elapsed": 3.9,
  "reports": [
   {
-   "key": "a64dff191b8ba666",
-   "label": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！",
-   "cached": false,
-   "sections": {
-    "事件概述": "「全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！」由 36 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
-    "关键信息": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最；美股23小时交易启动，日韩股市集体下跌，A股半导体链独立走强！一文速览产业动态；AI数据中心抢占供应之际，车企警惕新一轮芯片短缺",
-    "市场影响": "关联板块代码：BK0732、BK1035。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchkir7122473.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "美股23小时交易启动，日韩股市集体下跌，A股半导体链独立走强！一文速览产业动态",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-07/doc-inkchkhw6737592.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "AI数据中心抢占供应之际，车企警惕新一轮芯片短缺",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpw2907570.shtml",
-     "rrf": 0.03058,
-     "bm25_rank": 8,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "美银再唱多全球存储：全球存储芯片景气周期有望延续至2030年，首选SK海力士",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzem3434887.shtml",
-     "rrf": 0.02847,
-     "bm25_rank": 2,
-     "vec_rank": 21
-    },
-    {
-     "n": 5,
-     "title": "芯能科技等成立科技公司 含半导体分立器件业务",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612073948784741.html",
-     "rrf": 0.02813,
-     "bm25_rank": 20,
-     "vec_rank": 4
-    },
-    {
-     "n": 6,
-     "title": "豪威集团拟斥资84亿“追光”，芯片大佬虞仁荣再开并购新局",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-07/doc-inkcifnq3401292.shtml",
-     "rrf": 0.02721,
-     "bm25_rank": 13,
-     "vec_rank": 14
-    },
-    {
-     "n": 7,
-     "title": "AI数据中心吞噬芯片产能，汽车厂商再度为芯片短缺做好应对",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmknf6735034.shtml",
-     "rrf": 0.02715,
-     "bm25_rank": 25,
-     "vec_rank": 5
-    },
-    {
-     "n": 8,
-     "title": "全球智能手机AP‑SoC第三季度市场份额：苹果芯片出货量同比小幅下滑 三星Exynos芯片出货量同比增长",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzes3354012.shtml",
-     "rrf": 0.02617,
-     "bm25_rank": 14,
-     "vec_rank": 19
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 3,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "346b9950cc571cef",
-   "label": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设",
-   "cached": false,
-   "sections": {
-    "事件概述": "「3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设」由 13 篇报道聚合而成，覆盖 2 家媒体，热度 0.665（爆点），所属板块类目：综合。",
-    "关键信息": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设；明年经济怎么干？这些部署与你有关；政治局会议明确完善资本市场稳市机制，机构热议A股明年走向",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-07/doc-inkcisak3222720.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "明年经济怎么干？这些部署与你有关",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkcisak3255510.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "政治局会议明确完善资本市场稳市机制，机构热议A股明年走向",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcifni3443968.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "政治局会议定调明年经济工作，内需与就业同列突出位置",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkcimuk6567793.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "【中经社信号】完善资本市场稳市机制，释放强信心增合力信号",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcimuf3411958.shtml",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "政策加力，A股稳了吗？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcimuk6521554.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 7,
-     "vec_rank": 10
-    },
-    {
-     "n": 7,
-     "title": "事关明年经济工作！中央政治局会议七大要点全面解读",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcifni3410082.shtml",
-     "rrf": 0.0289,
-     "bm25_rank": 14,
-     "vec_rank": 5
-    },
-    {
-     "n": 8,
-     "title": "坚持内需主导建设强大国内市场",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkchkhw6723884.shtml",
-     "rrf": 0.02885,
-     "bm25_rank": 13,
-     "vec_rank": 6
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "3分钟了解明年经济怎么干这些部署与你有关！持续加强资本市场稳定机制建设",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "6ed9332f4c37470f",
+   "key": "19e37ef9e18f240e",
    "label": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续",
    "cached": false,
    "sections": {
-    "事件概述": "「12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.656（爆点），所属板块类目：汽车出行。",
-    "关键信息": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美；12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛；12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续」由 42 篇报道聚合而成，覆盖 4 家媒体，热度 0.841（爆点），所属板块类目：金融市场。",
+    "关键信息": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美；12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛；美联储决策渐近，纳指期货回升，英伟达夜盘上涨2.5%，油价下跌、美债企稳",
+    "市场影响": "关联板块代码：BK0710。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
@@ -220,68 +32,162 @@
      "title": "12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛售",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6719753.shtml",
-     "rrf": 0.03175,
+     "rrf": 0.032,
      "bm25_rank": 2,
-     "vec_rank": 4
-    },
-    {
-     "n": 3,
-     "title": "12月7日周末要闻：特朗普要求美联储大幅降息 美股开始23/5交易 沙特首都地标性建筑遭袭 以色列已成功组阁",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcfxta6833204.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
      "vec_rank": 3
     },
     {
-     "n": 4,
+     "n": 3,
      "title": "美联储决策渐近，纳指期货回升，英伟达夜盘上涨2.5%，油价下跌、美债企稳",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/money/future/roll/2026-12-08/doc-inkcmecm3095156.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 6,
+     "rrf": 0.03175,
+     "bm25_rank": 4,
      "vec_rank": 2
     },
     {
-     "n": 5,
+     "n": 4,
      "title": "12月8日美股成交额前20：特斯拉暴跌10% 与SpaceX合并案谈崩",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3003950.shtml",
-     "rrf": 0.02985,
-     "bm25_rank": 7,
+     "rrf": 0.03008,
+     "bm25_rank": 6,
      "vec_rank": 7
+    },
+    {
+     "n": 5,
+     "title": "纽约联储调查：美国居民债务违约预期下降，美股看涨预期跌至年内低位",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkcisak3266784.shtml",
+     "rrf": 0.0275,
+     "bm25_rank": 21,
+     "vec_rank": 6
     },
     {
      "n": 6,
      "title": "开盘：纳指跌1.4%，特斯拉与SpaceX终止合并谈判、英伟达再度承压",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisac3312734.shtml",
-     "rrf": 0.02765,
-     "bm25_rank": 9,
-     "vec_rank": 16
+     "rrf": 0.0269,
+     "bm25_rank": 8,
+     "vec_rank": 22
     },
     {
      "n": 7,
-     "title": "纽约联储调查：美国居民债务违约预期下降，美股看涨预期跌至年内低位",
+     "title": "12月加息只是开始？72%受访者警告通胀不止油价，春季前或再补一枪",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkcisak3266784.shtml",
-     "rrf": 0.0272,
+     "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-09/doc-inkcnwpp6456421.shtml",
+     "rrf": 0.02538,
      "bm25_rank": 23,
-     "vec_rank": 6
+     "vec_rank": 15
     },
     {
      "n": 8,
-     "title": "英伟达股价在夜盘交易中下跌2.7%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211208",
-     "rrf": 0.02605,
-     "bm25_rank": 10,
-     "vec_rank": 25
+     "title": "突发：美国养老金巨头减仓！美油、布油“三连跌”！全球流动性有望改善？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-08/doc-inkckphr6679521.shtml",
+     "rrf": 0.02465,
+     "bm25_rank": 27,
+     "vec_rank": 16
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 4,
+    "neither_topk": 2
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "9dbba294fcb7f20a",
+   "label": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通等基金公司集体发",
+   "cached": false,
+   "sections": {
+    "事件概述": "「重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通等基金公司集体发」由 19 篇报道聚合而成，覆盖 2 家媒体，热度 0.721（爆点），所属板块类目：综合。",
+    "关键信息": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通；本质是稳预期，而不是简单“救市”——政治局会议首提“稳市机制”，有何深意？券商首；政策加力，A股稳了吗？",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通等基金公司集体发声",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/2026-12-08/doc-inkckpft3137881.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "本质是稳预期，而不是简单“救市”——政治局会议首提“稳市机制”，有何深意？券商首席解读",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcpaus5609689.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "政策加力，A股稳了吗？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcimuk6521554.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "重磅会议定调，最新解读来了！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-07/doc-inkcimvc7044808.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
+    },
+    {
+     "n": 5,
+     "title": "政治局会议明确完善资本市场稳市机制，机构热议A股明年走向",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcifni3443968.shtml",
+     "rrf": 0.03009,
+     "bm25_rank": 8,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "资本市场稳市重点明晰，增量政策值得期待",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmuzk2788490.shtml",
+     "rrf": 0.03002,
+     "bm25_rank": 12,
+     "vec_rank": 2
+    },
+    {
+     "n": 7,
+     "title": "【中经社信号】完善资本市场稳市机制，释放强信心增合力信号",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcimuf3411958.shtml",
+     "rrf": 0.02797,
+     "bm25_rank": 11,
+     "vec_rank": 12
+    },
+    {
+     "n": 8,
+     "title": "吴晓求：回购是稳定市场工具，也是成长机制，市场成长离不开新增资金",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecm3077498.shtml",
+     "rrf": 0.02614,
+     "bm25_rank": 17,
+     "vec_rank": 16
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通",
     "bm25_only": 0,
     "vec_only": 1,
     "both": 5,
@@ -290,11 +196,11 @@
    "elapsed": 0.0
   },
   {
-   "key": "74cb4c8fbf92a8fc",
+   "key": "3de01f0f124bf80d",
    "label": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001",
    "cached": false,
    "sections": {
-    "事件概述": "「周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.573（爆点），所属板块类目：宏观政策。",
+    "事件概述": "「周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.587（爆点），所属板块类目：宏观政策。",
     "关键信息": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001；美债收益率高位盘整，日债长端回落；英国长端国债收益率跌超2个基点",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -347,15 +253,6 @@
     },
     {
      "n": 6,
-     "title": "法国政府融资成本下降超5个基点",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211676",
-     "rrf": 0.03002,
-     "bm25_rank": 2,
-     "vec_rank": 12
-    },
-    {
-     "n": 7,
      "title": "10年期德债收益率跌超4个基点，交易员对欧洲央行加息的预期降温",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3212322",
@@ -364,12 +261,21 @@
      "vec_rank": 5
     },
     {
+     "n": 7,
+     "title": "法国政府融资成本下降超5个基点",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211676",
+     "rrf": 0.02983,
+     "bm25_rank": 2,
+     "vec_rank": 13
+    },
+    {
      "n": 8,
      "title": "美国10年期国债拍卖需求强劲 投标倍数高于近期均值",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfre2641591.shtml",
-     "rrf": 0.02901,
-     "bm25_rank": 11,
+     "rrf": 0.02921,
+     "bm25_rank": 10,
      "vec_rank": 7
     }
    ],
@@ -384,11 +290,105 @@
    "elapsed": 0.0
   },
   {
-   "key": "54454203a63a2a65",
+   "key": "2e01e3921cb60aff",
+   "label": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”",
+   "cached": false,
+   "sections": {
+    "事件概述": "「液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.582（爆点），所属板块类目：综合。",
+    "关键信息": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”；霍尔木兹海峡一LNG油轮遇袭，万斯称美国无意对伊朗“大规模作战”；伊朗海军称今晨一艘油轮在霍尔木兹海峡东部触雷起火",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecm3127156.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "霍尔木兹海峡一LNG油轮遇袭，万斯称美国无意对伊朗“大规模作战”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmkmi3031363.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "伊朗海军称今晨一艘油轮在霍尔木兹海峡东部触雷起火",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612083950021825.html",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "伊美霍尔木兹海峡博弈持续 双方谈判短期难破局",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212034",
+     "rrf": 0.03009,
+     "bm25_rank": 8,
+     "vec_rank": 5
+    },
+    {
+     "n": 5,
+     "title": "英国海上贸易行动办公室：一油轮在霍尔木兹海峡遭袭",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612083949318558.html",
+     "rrf": 0.02991,
+     "bm25_rank": 4,
+     "vec_rank": 10
+    },
+    {
+     "n": 6,
+     "title": "霍尔木兹海峡再传油轮遇袭 风险抬升推高欧气价格",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612083950057589.html",
+     "rrf": 0.02986,
+     "bm25_rank": 6,
+     "vec_rank": 8
+    },
+    {
+     "n": 7,
+     "title": "伊朗称一油轮在霍尔木兹海峡以东海域触雷起火",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212038",
+     "rrf": 0.02924,
+     "bm25_rank": 11,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "伊朗：过去一个小时，有三艘油轮在霍尔木兹海峡触雷。（NOUR）",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211701",
+     "rrf": 0.02899,
+     "bm25_rank": 9,
+     "vec_rank": 9
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "bbf9ca88af742da9",
    "label": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨",
    "cached": false,
    "sections": {
-    "事件概述": "「欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.567（爆点），所属板块类目：综合。",
+    "事件概述": "「欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.577（爆点），所属板块类目：综合。",
     "关键信息": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨；欧洲主要股指开盘集体上涨；欧洲主要股指收盘涨跌不一 德国DAX30指数跌0.49%",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -435,45 +435,45 @@
      "title": "欧洲股市收跌将近0.3%，蒂森克虏伯跌超10.8%，意法半导体跌超5.6%",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3212301",
-     "rrf": 0.03031,
-     "bm25_rank": 7,
+     "rrf": 0.03054,
+     "bm25_rank": 6,
      "vec_rank": 5
     },
     {
      "n": 6,
-     "title": "富时中国A50指数期货盘初涨0.01%，上一个交易日夜盘收涨0.32%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211173",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
-     "vec_rank": 6
-    },
-    {
-     "n": 7,
      "title": "开盘：三大股指齐涨 芯片股反弹",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzc3041236.shtml",
-     "rrf": 0.02878,
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
+    },
+    {
+     "n": 7,
+     "title": "越南VN指数上涨1%，报1,659.45点。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212599",
+     "rrf": 0.02663,
      "bm25_rank": 10,
-     "vec_rank": 9
+     "vec_rank": 21
     },
     {
      "n": 8,
-     "title": "A股周一开盘：超4400只个股飘绿，三大指数集体低开",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744008.shtml",
-     "rrf": 0.02661,
-     "bm25_rank": 8,
-     "vec_rank": 24
+     "title": "纳斯达克100指数跌幅扩大至2%，标普跌超1.2%，道指跌0.7%，纳指跌1.8",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211669",
+     "rrf": 0.02652,
+     "bm25_rank": 13,
+     "vec_rank": 18
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨",
-    "bm25_only": 1,
+    "bm25_only": 0,
     "vec_only": 0,
     "both": 6,
-    "neither_topk": 1
+    "neither_topk": 2
    },
    "elapsed": 0.0
   }
