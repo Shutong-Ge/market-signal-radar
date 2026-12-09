@@ -1,85 +1,94 @@
 {
  "summary": {
-  "n_queries": 8,
+  "n_queries": 9,
   "top_k": 8,
-  "avg_jaccard": 0.346,
-  "avg_rank_diff": 0.86,
-  "avg_missed_by_bm25": 2.25,
-  "avg_missed_by_vector": 2.62,
-  "conclusion": "两路召回集平均重合度仅 35%；即便重合的文档，两路名次平均相差 0.86 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.25 篇最终进入 Top8 的文档；只用向量则漏掉 2.62 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.508,
+  "avg_rank_diff": 1.43,
+  "avg_missed_by_bm25": 1.56,
+  "avg_missed_by_vector": 1.67,
+  "conclusion": "两路召回集平均重合度仅 51%；即便重合的文档，两路名次平均相差 1.43 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.56 篇最终进入 Top8 的文档；只用向量则漏掉 1.67 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
-   "query": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧",
-   "jaccard": 0.333,
-   "rank_diff": 0.75,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 3,
-   "example_top1": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将"
+   "query": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股",
+   "jaccard": 0.6,
+   "rank_diff": 2.33,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃 智谱涨超1"
   },
   {
    "type": "关键词式",
-   "query": "隔夜 要闻 美股 收低 油价 下跌",
-   "jaccard": 0.143,
-   "rank_diff": 0.0,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 3,
-   "example_top1": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将"
+   "query": "港股 午评 恒指 科指涨 科网 黄金",
+   "jaccard": 0.6,
+   "rank_diff": 2.33,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃 智谱涨超1"
   },
   {
    "type": "去数字泛化",
-   "query": "月日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行",
-   "jaccard": 0.143,
-   "rank_diff": 0.0,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 4,
-   "example_top1": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将"
+   "query": "港股午评：恒指涨 科指涨 科网股、黄金股普涨 AI应用股活跃",
+   "jaccard": 0.6,
+   "rank_diff": 2.17,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃 智谱涨超1"
   },
   {
    "type": "原标题式",
-   "query": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、",
-   "jaccard": 0.455,
-   "rank_diff": 1.8,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 3,
-   "example_top1": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通等基金公司集"
-  },
-  {
-   "type": "关键词式",
-   "query": "重磅 会议 首提 稳市 机制 南方",
-   "jaccard": 0.455,
-   "rank_diff": 1.2,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 2,
-   "example_top1": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通等基金公司集"
-  },
-  {
-   "type": "原标题式",
-   "query": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81",
-   "jaccard": 0.455,
-   "rank_diff": 1.6,
+   "query": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图",
+   "jaccard": 0.6,
+   "rank_diff": 0.33,
    "missed_by_bm25": 1,
    "missed_by_vector": 2,
-   "example_top1": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001"
+   "example_top1": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房"
   },
   {
    "type": "关键词式",
-   "query": "周一 纽约 尾盘 美国 年期 国债",
-   "jaccard": 0.333,
-   "rank_diff": 0.75,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 2,
-   "example_top1": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001"
+   "query": "一文 读懂 无视 特朗普 反对 美联储",
+   "jaccard": 0.6,
+   "rank_diff": 3.17,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房"
   },
   {
    "type": "去数字泛化",
-   "query": "周一（月日）纽约尾盘，美国年期国债收益率跌个基点，报",
+   "query": "一文读懂|无视特朗普反对 美联储全票通过加息基点 点阵图预示",
    "jaccard": 0.455,
-   "rank_diff": 0.8,
-   "missed_by_bm25": 2,
+   "rank_diff": 0.6,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 3,
+   "example_top1": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房"
+  },
+  {
+   "type": "原标题式",
+   "query": "前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及",
+   "jaccard": 0.455,
+   "rank_diff": 0.4,
+   "missed_by_bm25": 3,
    "missed_by_vector": 2,
-   "example_top1": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001"
+   "example_top1": "前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部件出口表现亮眼"
+  },
+  {
+   "type": "关键词式",
+   "query": "货物贸易 总额 去年 全年 集成电路 自动",
+   "jaccard": 0.333,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 3,
+   "example_top1": "前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部件出口表现亮眼"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "前月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部",
+   "jaccard": 0.333,
+   "rank_diff": 0.5,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 1,
+   "example_top1": "前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部件出口表现亮眼"
   }
  ]
 }

@@ -1,287 +1,99 @@
 {
  "engine": "template(降级)",
- "n_clusters": 52,
+ "n_clusters": 51,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 3.9,
+ "elapsed": 4.9,
  "reports": [
   {
-   "key": "19e37ef9e18f240e",
-   "label": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续",
+   "key": "7eb8a3152efba975",
+   "label": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃 智谱涨超10%",
    "cached": false,
    "sections": {
-    "事件概述": "「12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续」由 42 篇报道聚合而成，覆盖 4 家媒体，热度 0.841（爆点），所属板块类目：金融市场。",
-    "关键信息": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美；12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛；美联储决策渐近，纳指期货回升，英伟达夜盘上涨2.5%，油价下跌、美债企稳",
+    "事件概述": "「港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃 智谱涨超10%」由 28 篇报道聚合而成，覆盖 4 家媒体，热度 0.861（爆点），所属板块类目：金融市场。",
+    "关键信息": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃；快讯：恒指高开0.21% 恒科指涨0.36% 科网股普涨 创新药概念股活跃；港股盘中拉升，科指涨超1%，此前一度跌近1%",
     "市场影响": "关联板块代码：BK0710。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美银预计联储将连续加息三次",
+     "title": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃 智谱涨超10%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6761391.shtml",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkckxvu2870874.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "12月8日收盘：美股三大股指收低 道指跌300点 纳指跌1% 英伟达和特斯拉遭抛售",
+     "title": "快讯：恒指高开0.21% 恒科指涨0.36% 科网股普涨 创新药概念股活跃",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6719753.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 2,
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-08/doc-inkcktpu6107328.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
      "vec_rank": 3
     },
     {
      "n": 3,
-     "title": "美联储决策渐近，纳指期货回升，英伟达夜盘上涨2.5%，油价下跌、美债企稳",
+     "title": "港股盘中拉升，科指涨超1%，此前一度跌近1%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/roll/2026-12-08/doc-inkcmecm3095156.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-08/doc-inkcktpu6136358.shtml",
+     "rrf": 0.03105,
+     "bm25_rank": 7,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "12月8日美股成交额前20：特斯拉暴跌10% 与SpaceX合并案谈崩",
+     "title": "港股AI应用股集体拉升，智谱涨逾15%，机构指2027年AI产业需求有望延续扩张",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3003950.shtml",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-08/doc-inkcktpw2965989.shtml",
+     "rrf": 0.03083,
+     "bm25_rank": 2,
+     "vec_rank": 8
     },
     {
      "n": 5,
-     "title": "纽约联储调查：美国居民债务违约预期下降，美股看涨预期跌至年内低位",
+     "title": "港股震荡走高，恒生指数涨幅扩大逾1%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-08/doc-inkcisak3266784.shtml",
-     "rrf": 0.0275,
-     "bm25_rank": 21,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "开盘：纳指跌1.4%，特斯拉与SpaceX终止合并谈判、英伟达再度承压",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkcisac3312734.shtml",
-     "rrf": 0.0269,
-     "bm25_rank": 8,
-     "vec_rank": 22
-    },
-    {
-     "n": 7,
-     "title": "12月加息只是开始？72%受访者警告通胀不止油价，春季前或再补一枪",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-09/doc-inkcnwpp6456421.shtml",
-     "rrf": 0.02538,
-     "bm25_rank": 23,
-     "vec_rank": 15
-    },
-    {
-     "n": 8,
-     "title": "突发：美国养老金巨头减仓！美油、布油“三连跌”！全球流动性有望改善？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-08/doc-inkckphr6679521.shtml",
-     "rrf": 0.02465,
-     "bm25_rank": 27,
-     "vec_rank": 16
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "12月8日隔夜要闻：美股收低 油价下跌 特斯拉英伟达重挫 欧洲央行确定新行长 美",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 4,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "9dbba294fcb7f20a",
-   "label": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通等基金公司集体发",
-   "cached": false,
-   "sections": {
-    "事件概述": "「重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通等基金公司集体发」由 19 篇报道聚合而成，覆盖 2 家媒体，热度 0.721（爆点），所属板块类目：综合。",
-    "关键信息": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通；本质是稳预期，而不是简单“救市”——政治局会议首提“稳市机制”，有何深意？券商首；政策加力，A股稳了吗？",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通等基金公司集体发声",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/2026-12-08/doc-inkckpft3137881.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "本质是稳预期，而不是简单“救市”——政治局会议首提“稳市机制”，有何深意？券商首席解读",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcpaus5609689.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "政策加力，A股稳了吗？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-07/doc-inkcimuk6521554.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-08/doc-inkcktpw2990995.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
      "vec_rank": 4
     },
     {
-     "n": 4,
-     "title": "重磅会议定调，最新解读来了！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-07/doc-inkcimvc7044808.shtml",
-     "rrf": 0.03055,
-     "bm25_rank": 4,
-     "vec_rank": 7
-    },
-    {
-     "n": 5,
-     "title": "政治局会议明确完善资本市场稳市机制，机构热议A股明年走向",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcifni3443968.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
-     "vec_rank": 5
-    },
-    {
      "n": 6,
-     "title": "资本市场稳市重点明晰，增量政策值得期待",
+     "title": "港股午评：恒指跌1.01% 科指跌1.4% 科网股、汽车股普跌 内房股走弱",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmuzk2788490.shtml",
-     "rrf": 0.03002,
-     "bm25_rank": 12,
-     "vec_rank": 2
-    },
-    {
-     "n": 7,
-     "title": "【中经社信号】完善资本市场稳市机制，释放强信心增合力信号",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcimuf3411958.shtml",
-     "rrf": 0.02797,
-     "bm25_rank": 11,
-     "vec_rank": 12
-    },
-    {
-     "n": 8,
-     "title": "吴晓求：回购是稳定市场工具，也是成长机制，市场成长离不开新增资金",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecm3077498.shtml",
-     "rrf": 0.02614,
-     "bm25_rank": 17,
-     "vec_rank": 16
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "重磅会议首提“稳市机制”，南方、富国、华安、招商、创金合信、鹏扬、景顺长城、财通",
-    "bm25_only": 0,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "3de01f0f124bf80d",
-   "label": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001",
-   "cached": false,
-   "sections": {
-    "事件概述": "「周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.587（爆点），所属板块类目：宏观政策。",
-    "关键信息": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001；美债收益率高位盘整，日债长端回落；英国长端国债收益率跌超2个基点",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211717",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "美债收益率高位盘整，日债长端回落",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpr3142846.shtml",
-     "rrf": 0.032,
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-09/doc-inkcpaus5664750.shtml",
+     "rrf": 0.03037,
      "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "英国长端国债收益率跌超2个基点",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212309",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "10年期意债、希债收益率跌超5个基点",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212343",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "德债收益率大致持稳",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211670",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "10年期德债收益率跌超4个基点，交易员对欧洲央行加息的预期降温",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212322",
-     "rrf": 0.02988,
-     "bm25_rank": 9,
-     "vec_rank": 5
+     "vec_rank": 9
     },
     {
      "n": 7,
-     "title": "法国政府融资成本下降超5个基点",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211676",
-     "rrf": 0.02983,
-     "bm25_rank": 2,
-     "vec_rank": 13
+     "title": "12月8日港股收盘：恒指涨0.9% 药明生物领涨成分股",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612083950047227.html",
+     "rrf": 0.02947,
+     "bm25_rank": 11,
+     "vec_rank": 5
     },
     {
      "n": 8,
-     "title": "美国10年期国债拍卖需求强劲 投标倍数高于近期均值",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfre2641591.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 10,
+     "title": "恒生指数收盘涨0.9%，恒生科技指数涨1.33%，智谱涨约13%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212030",
+     "rrf": 0.02881,
+     "bm25_rank": 12,
      "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "周一（12月7日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.001",
+    "query": "港股午评：恒指涨1.04% 科指涨1.61% 科网股、黄金股普涨 AI应用股活跃",
     "bm25_only": 1,
     "vec_only": 2,
     "both": 5,
@@ -290,12 +102,294 @@
    "elapsed": 0.0
   },
   {
-   "key": "2e01e3921cb60aff",
+   "key": "c45895f4a05724bd",
+   "label": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房地产",
+   "cached": false,
+   "sections": {
+    "事件概述": "「一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房地产」由 33 篇报道聚合而成，覆盖 2 家媒体，热度 0.691（爆点），所属板块类目：国际市场。",
+    "关键信息": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次；12月10日外盘头条：特朗普对加息不满 称联储扼杀美国经济 众议院通过短期拨款法；美联储加息25基点 尽管特朗普抗议 点阵图显示2027年还将加息两次",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房地产市场陷困境",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwt6124604.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "12月10日外盘头条：特朗普对加息不满 称联储扼杀美国经济 众议院通过短期拨款法案 小摩27年支出1170亿美元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqveu9762286.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "美联储加息25基点 尽管特朗普抗议 点阵图显示2027年还将加息两次",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwy6625624.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "美联储利率决议及沃什发布会要点总结",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612103951597177.html",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "美联储如预期所料升息25基点 点阵图预示明年还将加息两次",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9849274.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "加息25基点后 沃什为美联储高通胀辩护",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqvet3738587.shtml",
+     "rrf": 0.02885,
+     "bm25_rank": 13,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "美联储加息25基点 预测明年再加息两次 道指下跌200点",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml",
+     "rrf": 0.02867,
+     "bm25_rank": 6,
+     "vec_rank": 14
+    },
+    {
+     "n": 8,
+     "title": "利率互换市场预计美联储明年年中前再加息两至三次",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwy6643844.shtml",
+     "rrf": 0.02859,
+     "bm25_rank": 8,
+     "vec_rank": 12
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "de1583b03e665efa",
+   "label": "前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部件出口表现亮眼",
+   "cached": false,
+   "sections": {
+    "事件概述": "「前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部件出口表现亮眼」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.57（爆点），所属板块类目：宏观政策。",
+    "关键信息": "前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部件出口表现亮眼；49.8 万亿！前11月外贸规模赶超去年全年；今年前11个月我国集成电路、3D打印机出口倍增，“老三样”产品连续8个月保持增长",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部件出口表现亮眼",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmzie5920805.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "49.8 万亿！前11月外贸规模赶超去年全年",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-09/doc-inkcpiaq5593280.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "今年前11个月我国集成电路、3D打印机出口倍增，“老三样”产品连续8个月保持增长",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmecq6103484.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "今年前11个月我国货物贸易进出口49.8万亿元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmuzk2775132.shtml",
+     "rrf": 0.03033,
+     "bm25_rank": 8,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "民、外、国三类企业增长均超20%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmecm3132789.shtml",
+     "rrf": 0.02971,
+     "bm25_rank": 4,
+     "vec_rank": 11
+    },
+    {
+     "n": 6,
+     "title": "11月中国货物贸易进出口总值同比增27.8%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkckxvu2952066.shtml",
+     "rrf": 0.02964,
+     "bm25_rank": 9,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "重庆—成都集成电路产业质量技术创新联合体亮相",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745713.shtml",
+     "rrf": 0.02626,
+     "bm25_rank": 6,
+     "vec_rank": 30
+    },
+    {
+     "n": 8,
+     "title": "前三季度上海可数字化交付服务贸易进出口总额超900亿美元",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744747.shtml",
+     "rrf": 0.02549,
+     "bm25_rank": 20,
+     "vec_rank": 17
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "前11月货物贸易总额超去年全年 集成电路、自动数据处理设备及零部件出口表现亮眼",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 4,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "5a267910cc5853ca",
+   "label": "16部门：聚焦养老托育等4大领域 稳定和扩大生活性服务业就业规模",
+   "cached": false,
+   "sections": {
+    "事件概述": "「16部门：聚焦养老托育等4大领域 稳定和扩大生活性服务业就业规模」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.565（爆点），所属板块类目：综合。",
+    "关键信息": "16部门：聚焦养老托育等4大领域 稳定和扩大生活性服务业就业规模；多领域挖掘岗位 16部门发文部署开展服务业发展促就业行动；关注这些新就业机会！16部门发文",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "16部门：聚焦养老托育等4大领域 稳定和扩大生活性服务业就业规模",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcnfrv6497517.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "多领域挖掘岗位 16部门发文部署开展服务业发展促就业行动",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpxyz6319156.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "关注这些新就业机会！16部门发文",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmuzz6648929.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "@求职者 服务业就业机会等着你",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmeei6695374.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
+     "vec_rank": 6
+    },
+    {
+     "n": 5,
+     "title": "16部门：扩大软件和信息服务行业就业容量",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmzie5939866.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "就业蓄水池又扩容了",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-09/doc-inkcqeic0030754.shtml",
+     "rrf": 0.03009,
+     "bm25_rank": 5,
+     "vec_rank": 8
+    },
+    {
+     "n": 7,
+     "title": "人社部等16部门印发通知 部署开展服务业发展促就业行动",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211993",
+     "rrf": 0.03009,
+     "bm25_rank": 8,
+     "vec_rank": 5
+    },
+    {
+     "n": 8,
+     "title": "演艺动漫等不断催生新就业形态",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-09/doc-inkcpxzc4004432.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 10,
+     "vec_rank": 7
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "16部门：聚焦养老托育等4大领域 稳定和扩大生活性服务业就业规模",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 7,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "ceb639837fa59657",
    "label": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”",
    "cached": false,
    "sections": {
-    "事件概述": "「液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.582（爆点），所属板块类目：综合。",
-    "关键信息": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”；霍尔木兹海峡一LNG油轮遇袭，万斯称美国无意对伊朗“大规模作战”；伊朗海军称今晨一艘油轮在霍尔木兹海峡东部触雷起火",
+    "事件概述": "「液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.551（爆点），所属板块类目：综合。",
+    "关键信息": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”；霍尔木兹海峡一LNG油轮遇袭，万斯称美国无意对伊朗“大规模作战”；胡塞武装袭击利雅得高楼致13人受伤，美国加码对伊朗石油制裁",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -320,160 +414,66 @@
     },
     {
      "n": 3,
-     "title": "伊朗海军称今晨一艘油轮在霍尔木兹海峡东部触雷起火",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612083950021825.html",
+     "title": "胡塞武装袭击利雅得高楼致13人受伤，美国加码对伊朗石油制裁",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppkq2410878.shtml",
      "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
+     "bm25_rank": 4,
+     "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "伊美霍尔木兹海峡博弈持续 双方谈判短期难破局",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212034",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
+     "title": "伊朗海军称今晨一艘油轮在霍尔木兹海峡东部触雷起火",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612083950021825.html",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
      "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "英国海上贸易行动办公室：一油轮在霍尔木兹海峡遭袭",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612083949318558.html",
-     "rrf": 0.02991,
-     "bm25_rank": 4,
-     "vec_rank": 10
+     "title": "伊美霍尔木兹海峡博弈持续 双方谈判短期难破局",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3212034",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
+     "vec_rank": 6
     },
     {
      "n": 6,
      "title": "霍尔木兹海峡再传油轮遇袭 风险抬升推高欧气价格",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202612083950057589.html",
-     "rrf": 0.02986,
+     "rrf": 0.02964,
      "bm25_rank": 6,
-     "vec_rank": 8
+     "vec_rank": 9
     },
     {
      "n": 7,
      "title": "伊朗称一油轮在霍尔木兹海峡以东海域触雷起火",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3212038",
-     "rrf": 0.02924,
-     "bm25_rank": 11,
-     "vec_rank": 6
+     "rrf": 0.02942,
+     "bm25_rank": 9,
+     "vec_rank": 7
     },
     {
      "n": 8,
-     "title": "伊朗：过去一个小时，有三艘油轮在霍尔木兹海峡触雷。（NOUR）",
+     "title": "伊朗称两艘油轮在霍尔木兹海峡以东发生爆炸",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211701",
-     "rrf": 0.02899,
-     "bm25_rank": 9,
-     "vec_rank": 9
+     "url": "https://wallstreetcn.com/livenews/3212331",
+     "rrf": 0.02861,
+     "bm25_rank": 17,
+     "vec_rank": 4
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "液化天然气运输船在霍尔木兹海峡遭袭，万斯称美国无意对伊朗展开“大规模作战行动”",
     "bm25_only": 1,
-    "vec_only": 1,
+    "vec_only": 2,
     "both": 5,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "bbf9ca88af742da9",
-   "label": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨",
-   "cached": false,
-   "sections": {
-    "事件概述": "「欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.577（爆点），所属板块类目：综合。",
-    "关键信息": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨；欧洲主要股指开盘集体上涨；欧洲主要股指收盘涨跌不一 德国DAX30指数跌0.49%",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212025",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "欧洲主要股指开盘集体上涨",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612083950040914.html",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "欧洲主要股指收盘涨跌不一 德国DAX30指数跌0.49%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612083949315565.html",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "英国股市结束此前连续多日创收盘历史新高的趋势，波兰股市跌超1.6%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212302",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "欧洲股市收跌将近0.3%，蒂森克虏伯跌超10.8%，意法半导体跌超5.6%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212301",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "开盘：三大股指齐涨 芯片股反弹",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmuzc3041236.shtml",
-     "rrf": 0.02985,
-     "bm25_rank": 7,
-     "vec_rank": 7
-    },
-    {
-     "n": 7,
-     "title": "越南VN指数上涨1%，报1,659.45点。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212599",
-     "rrf": 0.02663,
-     "bm25_rank": 10,
-     "vec_rank": 21
-    },
-    {
-     "n": 8,
-     "title": "纳斯达克100指数跌幅扩大至2%，标普跌超1.2%，道指跌0.7%，纳指跌1.8",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3211669",
-     "rrf": 0.02652,
-     "bm25_rank": 13,
-     "vec_rank": 18
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "欧洲斯托克50指数开盘涨0.7%，德国DAX指数涨0.6%，英国富时100指数涨",
-    "bm25_only": 0,
-    "vec_only": 0,
-    "both": 6,
-    "neither_topk": 2
+    "neither_topk": 0
    },
    "elapsed": 0.0
   }
