@@ -1,18 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 43,
+ "n_clusters": 44,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.6,
+ "elapsed": 4.8,
  "reports": [
   {
-   "key": "3e1e1cadffc0047c",
+   "key": "50d3c50c02a2e1eb",
    "label": "龙头地产再展雄风，地产ETF华宝（159707）跟踪指数最高上探4.56%！国产替代反复活跃，科",
    "cached": false,
    "sections": {
-    "事件概述": "「龙头地产再展雄风，地产ETF华宝（159707）跟踪指数最高上探4.56%！国产替代反复活跃，科」由 18 篇报道聚合而成，覆盖 4 家媒体，热度 0.729（爆点），所属板块类目：金融市场。",
+    "事件概述": "「龙头地产再展雄风，地产ETF华宝（159707）跟踪指数最高上探4.56%！国产替代反复活跃，科」由 18 篇报道聚合而成，覆盖 4 家媒体，热度 0.803（爆点），所属板块类目：金融市场。",
     "关键信息": "龙头地产再展雄风，地产ETF华宝（159707）跟踪指数最高上探4.56%！国产；科技龙头大爆发！半导体铲子股猛攻，北方华创涨停，科技ETF华宝（515000）标；1770亿美元，创新药年度出海新高！港股通创新药ETF华宝（520880）跟踪指",
     "市场影响": "关联板块代码：BK0710。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -74,39 +74,39 @@
     },
     {
      "n": 7,
+     "title": "中概指数收跌0.2%，CQQQ跌约1.6%，世纪互联跌8%，阿里跌约2.6%，小鹏、蔚来涨超7%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3213647",
+     "rrf": 0.02343,
+     "bm25_rank": 29,
+     "vec_rank": 22
+    },
+    {
+     "n": 8,
      "title": "花旗：恒基地产维持“买入”评级 目标价34.6港元",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-10/doc-inkcrnai6043019.shtml",
      "rrf": 0.01515,
      "bm25_rank": 6,
      "vec_rank": null
-    },
-    {
-     "n": 8,
-     "title": "历史天量，资金大举入场",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6091910.shtml",
-     "rrf": 0.01515,
-     "bm25_rank": null,
-     "vec_rank": 6
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "龙头地产再展雄风，地产ETF华宝（159707）跟踪指数最高上探4.56%！国产",
     "bm25_only": 1,
-    "vec_only": 1,
+    "vec_only": 0,
     "both": 6,
-    "neither_topk": 0
+    "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "58739ddbaf382114",
+   "key": "e95aa5bfe54062ee",
    "label": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房地产",
    "cached": false,
    "sections": {
-    "事件概述": "「一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房地产」由 36 篇报道聚合而成，覆盖 2 家媒体，热度 0.689（爆点），所属板块类目：国际市场。",
+    "事件概述": "「一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房地产」由 38 篇报道聚合而成，覆盖 2 家媒体，热度 0.78（爆点），所属板块类目：国际市场。",
     "关键信息": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次；12月10日外盘头条：特朗普对加息不满 称联储扼杀美国经济 众议院通过短期拨款法；美联储加息25基点 尽管特朗普抗议 点阵图显示2027年还将加息两次",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -171,8 +171,8 @@
      "title": "特朗普再向美联储开炮! 怒斥加息“扼杀”美国经济 沃什会重走鲍威尔的路吗?",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-10/doc-inkcrfup3684098.shtml",
-     "rrf": 0.02817,
-     "bm25_rank": 10,
+     "rrf": 0.02778,
+     "bm25_rank": 12,
      "vec_rank": 12
     },
     {
@@ -180,8 +180,8 @@
      "title": "明年，美联储告别“点阵图”？",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-10/doc-inkcrwsk6419165.shtml",
-     "rrf": 0.02762,
-     "bm25_rank": 15,
+     "rrf": 0.02744,
+     "bm25_rank": 16,
      "vec_rank": 10
     }
    ],
@@ -196,11 +196,105 @@
    "elapsed": 0.0
   },
   {
-   "key": "4d145980ba4c5464",
+   "key": "ca393233e7ccbb9c",
+   "label": "解读中央经济工作会议｜财政政策新增“有效”二字，首提“健全增收节支机制”，有何深意？专访李旭红",
+   "cached": false,
+   "sections": {
+    "事件概述": "「解读中央经济工作会议｜财政政策新增“有效”二字，首提“健全增收节支机制”，有何深意？专访李旭红」由 36 篇报道聚合而成，覆盖 3 家媒体，热度 0.686（爆点），所属板块类目：综合。",
+    "关键信息": "解读中央经济工作会议｜财政政策新增“有效”二字，首提“健全增收节支机制”，有何深；中央经济工作会议：保持适当的财政赤字、债务规模和财政支出强度；【新华解读】实施更加积极有效的财政政策，有哪些新提法、新看点？",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "解读中央经济工作会议｜财政政策新增“有效”二字，首提“健全增收节支机制”，有何深意？专访李旭红",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcsppx3650244.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "中央经济工作会议：保持适当的财政赤字、债务规模和财政支出强度",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3213379",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "【新华解读】实施更加积极有效的财政政策，有哪些新提法、新看点？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsihi5363802.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "（经济观察）中国明年财政政策重“效” 货币政策延续“适度宽松”",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746558.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "一财社论：把内需巨大潜力变为势能，关键在于破除卡点堵点",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcsihi5348212.shtml",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "宏观政策积极有为 统筹近中远期协同发力",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6018675.shtml",
+     "rrf": 0.0284,
+     "bm25_rank": 8,
+     "vec_rank": 13
+    },
+    {
+     "n": 7,
+     "title": "财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/y/2026-12-11/doc-inkctemu6061265.shtml",
+     "rrf": 0.02838,
+     "bm25_rank": 9,
+     "vec_rank": 12
+    },
+    {
+     "n": 8,
+     "title": "中央经济工作会议：完善资本市场稳市机制，促进资本市场平稳健康发展",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3213390",
+     "rrf": 0.02736,
+     "bm25_rank": 19,
+     "vec_rank": 8
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "解读中央经济工作会议｜财政政策新增“有效”二字，首提“健全增收节支机制”，有何深",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "e714541efc1e2cdf",
    "label": "FactSet：预计美国11月CPI同比上涨3.7%，核心CPI同比上涨2.9%",
    "cached": false,
    "sections": {
-    "事件概述": "「FactSet：预计美国11月CPI同比上涨3.7%，核心CPI同比上涨2.9%」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.665（爆点），所属板块类目：宏观政策。",
+    "事件概述": "「FactSet：预计美国11月CPI同比上涨3.7%，核心CPI同比上涨2.9%」由 17 篇报道聚合而成，覆盖 2 家媒体，热度 0.643（爆点），所属板块类目：宏观政策。",
     "关键信息": "FactSet：预计美国11月CPI同比上涨3.7%，核心CPI同比上涨2.9%；11月物价出炉！；小作文满天飞",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -220,175 +314,81 @@
      "title": "11月物价出炉！",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpias2359890.shtml",
-     "rrf": 0.03151,
-     "bm25_rank": 5,
-     "vec_rank": 2
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
     },
     {
      "n": 3,
      "title": "小作文满天飞",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/money/bond/wemedia/2026-12-09/doc-inkcpxzc4042497.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
     },
     {
      "n": 4,
      "title": "11月中国CPI同比涨幅回落至0.6%",
      "media": "中新网",
      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745427.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "11月南京CPI同比上涨0.7%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpxzf0078723.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 4,
+     "rrf": 0.03008,
+     "bm25_rank": 7,
      "vec_rank": 6
     },
     {
-     "n": 6,
-     "title": "11月中国PPI环比由涨转降",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745430.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 7,
+     "n": 5,
+     "title": "受油价回落提振，美国11月通胀率为3.7%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsihe6318975.shtml",
+     "rrf": 0.02988,
+     "bm25_rank": 9,
      "vec_rank": 5
     },
     {
-     "n": 7,
-     "title": "11月份化学原料和化学制品制造业出厂价格同比上涨17.5%",
+     "n": 6,
+     "title": "11月南京CPI同比上涨0.7%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpaup2816165.shtml",
-     "rrf": 0.02983,
-     "bm25_rank": 2,
-     "vec_rank": 13
+     "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpxzf0078723.shtml",
+     "rrf": 0.02947,
+     "bm25_rank": 5,
+     "vec_rank": 11
+    },
+    {
+     "n": 7,
+     "title": "11月中国PPI环比由涨转降",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745430.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 8,
+     "vec_rank": 9
     },
     {
      "n": 8,
-     "title": "美国11月房屋销量大跌近15%，房价终于开始回落",
+     "title": "11月我市CPI环比下降0.2%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqehx6293074.shtml",
-     "rrf": 0.02817,
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcsycw6124297.shtml",
+     "rrf": 0.02857,
      "bm25_rank": 10,
-     "vec_rank": 12
+     "vec_rank": 10
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "FactSet：预计美国11月CPI同比上涨3.7%，核心CPI同比上涨2.9%",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 6,
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 4,
     "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "28e606309c5014dc",
-   "label": "露露柠檬将在战略转型中退出鞋类业务。 该公司将裁掉鞋业团队的所有员工。",
-   "cached": false,
-   "sections": {
-    "事件概述": "「露露柠檬将在战略转型中退出鞋类业务。 该公司将裁掉鞋业团队的所有员工。」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.601（爆点），所属板块类目：综合。",
-    "关键信息": "露露柠檬将在战略转型中退出鞋类业务。 该公司将裁掉鞋业团队的所有员工。；Lululemon将在战略转型中退出鞋类业务 将裁掉鞋业团队的所有员工；Lululemon宣布退出鞋类业务并裁员",
-    "市场影响": "关联板块代码：BK0436。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "露露柠檬将在战略转型中退出鞋类业务。 该公司将裁掉鞋业团队的所有员工。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212336",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "Lululemon将在战略转型中退出鞋类业务 将裁掉鞋业团队的所有员工",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612093950457513.html",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "Lululemon宣布退出鞋类业务并裁员",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnset2798553.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "Lululemon关停鞋类业务、下调业绩指引，假日季销售疲软",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpxzc3982901.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "lululemon三季度营收降9%，宣布退出鞋类业务并裁员",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-09/doc-inkcpavm6350169.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "Spotify表示将裁减约5%员工",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612093951089850.html",
-     "rrf": 0.02941,
-     "bm25_rank": 8,
-     "vec_rank": 8
-    },
-    {
-     "n": 7,
-     "title": "报道：字节跳动CEO梁汝波将亲自执掌AI部门",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3212310",
-     "rrf": 0.02556,
-     "bm25_rank": 23,
-     "vec_rank": 14
-    },
-    {
-     "n": 8,
-     "title": "雷诺与吉利汽车扩大战略合作。雷诺将负责吉利汽车品牌在阿根廷的官方经销业务。（彭博",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3213320",
-     "rrf": 0.01515,
-     "bm25_rank": 6,
-     "vec_rank": null
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "露露柠檬将在战略转型中退出鞋类业务。 该公司将裁掉鞋业团队的所有员工。",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 6,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "10c5df09d16a177a",
+   "key": "7f6b0e9de6e219d7",
    "label": "12月28日起，全国铁路实行2027年一季度列车运行图，并启用新的动车组列车车次",
    "cached": false,
    "sections": {
-    "事件概述": "「12月28日起，全国铁路实行2027年一季度列车运行图，并启用新的动车组列车车次」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.577（高热），所属板块类目：交运物流。",
+    "事件概述": "「12月28日起，全国铁路实行2027年一季度列车运行图，并启用新的动车组列车车次」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.608（高热），所属板块类目：交运物流。",
     "关键信息": "12月28日起，全国铁路实行2027年一季度列车运行图，并启用新的动车组列车车次；全国铁路12月28日起实行新的列车运行图 同步实施动车组列车车次变更；全国铁路12月28日起实行新的列车运行图",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -435,44 +435,44 @@
      "title": "再提速！京沪高铁列车将全部按时速350公里运行",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcqeia9974593.shtml",
-     "rrf": 0.03054,
+     "rrf": 0.03031,
      "bm25_rank": 5,
-     "vec_rank": 6
+     "vec_rank": 7
     },
     {
      "n": 6,
-     "title": "12月28日起调图！广西铁路新增多趟跨省动车，首开进京丰台站动车组",
+     "title": "调图来了！国铁南宁局图定开行旅客列车410对",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-10/doc-inkcrwsp5477095.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcspqa6245310.shtml",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
      "vec_rank": 5
     },
     {
      "n": 7,
-     "title": "车船税优惠调整，明年1月1日起执行",
+     "title": "12月28日起调图！广西铁路新增多趟跨省动车，首开进京丰台站动车组",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmuzh5979137.shtml",
-     "rrf": 0.02778,
-     "bm25_rank": 13,
-     "vec_rank": 11
+     "url": "https://finance.sina.com.cn/wm/2026-12-10/doc-inkcrwsp5477095.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
     },
     {
      "n": 8,
-     "title": "我和青藏铁路共成长",
+     "title": "1746亿！发改委同日批复两条高铁",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcnfre2646066.shtml",
-     "rrf": 0.02727,
-     "bm25_rank": 21,
-     "vec_rank": 7
+     "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcsifz3721864.shtml",
+     "rrf": 0.02798,
+     "bm25_rank": 13,
+     "vec_rank": 10
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "12月28日起，全国铁路实行2027年一季度列车运行图，并启用新的动车组列车车次",
     "bm25_only": 0,
-    "vec_only": 1,
-    "both": 6,
+    "vec_only": 0,
+    "both": 7,
     "neither_topk": 1
    },
    "elapsed": 0.0
