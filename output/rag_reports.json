@@ -1,18 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 51,
+ "n_clusters": 50,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.4,
+ "elapsed": 5.7,
  "reports": [
   {
-   "key": "13a2624967c1718a",
+   "key": "197231d3ad65df95",
    "label": "财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日",
    "cached": false,
    "sections": {
-    "事件概述": "「财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日」由 28 篇报道聚合而成，覆盖 2 家媒体，热度 0.78（爆点），所属板块类目：综合。",
+    "事件概述": "「财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日」由 16 篇报道聚合而成，覆盖 2 家媒体，热度 0.78（爆点），所属板块类目：综合。",
     "关键信息": "财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日；一个多月里四度被重磅会议提及，“稳市机制”布入宏观政策大局；吴晓求：完善稳市机制 推动资本市场平稳健康发展",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -50,157 +50,63 @@
      "title": "何立峰：健全用好资本市场稳市机制，促进资本市场平稳运行",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/china/2026-12-11/doc-inkcufxp6281478.shtml",
-     "rrf": 0.02837,
-     "bm25_rank": 10,
-     "vec_rank": 11
+     "rrf": 0.02921,
+     "bm25_rank": 7,
+     "vec_rank": 10
     },
     {
      "n": 5,
      "title": "银河证券：中央经济工作会议进一步明确2027年宏观政策取向与经济工作重点",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202612113952910752.html",
-     "rrf": 0.02817,
-     "bm25_rank": 12,
-     "vec_rank": 10
+     "rrf": 0.02878,
+     "bm25_rank": 10,
+     "vec_rank": 9
     },
     {
      "n": 6,
      "title": "贺强：完善资本市场稳市机制，最重要的就是上市公司要提升业绩",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-11/doc-inkcufxc3378173.shtml",
-     "rrf": 0.02748,
-     "bm25_rank": 9,
-     "vec_rank": 17
+     "rrf": 0.02867,
+     "bm25_rank": 6,
+     "vec_rank": 14
     },
     {
      "n": 7,
      "title": "​小螺号｜一个月内多次提及，稳市场是要“稳”什么？",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxc3380723.shtml",
-     "rrf": 0.02737,
+     "rrf": 0.02807,
      "bm25_rank": 3,
-     "vec_rank": 27
+     "vec_rank": 22
     },
     {
      "n": 8,
-     "title": "中央经济工作会议定调，公私募机构关注哪些信号？",
+     "title": "2027中国经济：钱往哪里投、就业怎么增？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcsihm6676559.shtml",
-     "rrf": 0.0269,
-     "bm25_rank": 8,
-     "vec_rank": 22
+     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcufxm4976780.shtml",
+     "rrf": 0.02759,
+     "bm25_rank": 12,
+     "vec_rank": 13
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日",
-    "bm25_only": 2,
+    "bm25_only": 3,
     "vec_only": 0,
     "both": 3,
-    "neither_topk": 3
+    "neither_topk": 2
    },
    "elapsed": 0.0
   },
   {
-   "key": "181df36a14ccd57f",
-   "label": "光大期货1211黄金点评：美国CPI数据表现通胀韧性，黄金再度重挫",
-   "cached": false,
-   "sections": {
-    "事件概述": "「光大期货1211黄金点评：美国CPI数据表现通胀韧性，黄金再度重挫」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.658（爆点），所属板块类目：国际市场。",
-    "关键信息": "光大期货1211黄金点评：美国CPI数据表现通胀韧性，黄金再度重挫；黄金价格延续跌势 美国通胀数据强化对美联储的加息押注；【数据点评】美核心通胀粘性犹存，加息预期难言触顶",
-    "市场影响": "关联板块代码：BK1616。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "光大期货1211黄金点评：美国CPI数据表现通胀韧性，黄金再度重挫",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-11/doc-inkctqzv6317382.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "黄金价格延续跌势 美国通胀数据强化对美联储的加息押注",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctkts6020810.shtml",
-     "rrf": 0.03151,
-     "bm25_rank": 5,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "【数据点评】美核心通胀粘性犹存，加息预期难言触顶",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctzrf3375750.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 2,
-     "vec_rank": 6
-    },
-    {
-     "n": 4,
-     "title": "美11月CPI推升鹰派预期，金价跌落关键支撑将现买入良机？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-11/doc-inkctqzt5017989.shtml",
-     "rrf": 0.03037,
-     "bm25_rank": 3,
-     "vec_rank": 9
-    },
-    {
-     "n": 5,
-     "title": "国际金价周五反弹1.3%，本周累计跌幅收窄至约1.7%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214334",
-     "rrf": 0.03016,
-     "bm25_rank": 10,
-     "vec_rank": 3
-    },
-    {
-     "n": 6,
-     "title": "华泰期货：美通胀数据基本符合预期 市场风险偏好收紧",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-11/doc-inkctqzm3337695.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "国际金价在美国CPI发布日跌3.9%，白银跌8.1%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3213670",
-     "rrf": 0.02971,
-     "bm25_rank": 11,
-     "vec_rank": 4
-    },
-    {
-     "n": 8,
-     "title": "美国通胀降温未能动摇市场加息预期，美股期货扩大跌幅，AI产业链再迎多重考验",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsihm6625741.shtml",
-     "rrf": 0.02712,
-     "bm25_rank": 22,
-     "vec_rank": 7
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "光大期货1211黄金点评：美国CPI数据表现通胀韧性，黄金再度重挫",
-    "bm25_only": 1,
-    "vec_only": 3,
-    "both": 4,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "46f7b8ee555a7082",
+   "key": "9daae254e32f56c6",
    "label": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行",
    "cached": false,
    "sections": {
-    "事件概述": "「央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.631（爆点），所属板块类目：宏观政策。",
+    "事件概述": "「央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.693（爆点），所属板块类目：宏观政策。",
     "关键信息": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金；央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行；【中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准",
     "市场影响": "关联板块代码：BK000199。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -247,8 +153,8 @@
      "title": "中国央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3214098",
-     "rrf": 0.03033,
-     "bm25_rank": 8,
+     "rrf": 0.03055,
+     "bm25_rank": 7,
      "vec_rank": 4
     },
     {
@@ -265,8 +171,8 @@
      "title": "央行：保持社会综合融资成本低位运行",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvpss5559863.shtml",
-     "rrf": 0.02867,
-     "bm25_rank": 14,
+     "rrf": 0.02924,
+     "bm25_rank": 11,
      "vec_rank": 6
     },
     {
@@ -274,8 +180,8 @@
      "title": "中国央行：完善适应科技创新规律的金融服务模式",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3214100",
-     "rrf": 0.02707,
-     "bm25_rank": 17,
+     "rrf": 0.02724,
+     "bm25_rank": 16,
      "vec_rank": 11
     }
    ],
@@ -290,189 +196,283 @@
    "elapsed": 0.0
   },
   {
-   "key": "936c99fe5b08718b",
-   "label": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
+   "key": "f1d4bc0cfdd98382",
+   "label": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
    "cached": false,
    "sections": {
-    "事件概述": "「央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.57（爆点），所属板块类目：综合。",
-    "关键信息": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放；促消费扩投资 培育激发内需潜力；“券”上发力 “金融”护航 市场各方多管齐下助推消费扩容提质",
+    "事件概述": "「国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.689（爆点），所属板块类目：综合。",
+    "关键信息": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰；今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发；安徽省启动低温雨雪冰冻灾害四级应急响应",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-12/doc-inkcuwuy5755902.shtml",
+     "title": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214394",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "促消费扩投资 培育激发内需潜力",
+     "title": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612113953650369.html",
+     "rrf": 0.03151,
+     "bm25_rank": 2,
+     "vec_rank": 5
+    },
+    {
+     "n": 3,
+     "title": "安徽省启动低温雨雪冰冻灾害四级应急响应",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6018669.shtml",
+     "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwvna5215068.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 5,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214366",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrei4269128.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 6,
+     "title": "重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954258714.html",
+     "rrf": 0.03008,
+     "bm25_rank": 6,
+     "vec_rank": 7
+    },
+    {
+     "n": 7,
+     "title": "新一轮雨雪冰冻天气即将开启 交通运输部启动低温雨雪冰冻四级防御响应",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcuwuy5755008.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "交通运输部启动低温雨雪冰冻三级防御响应",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcweqk5408227.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 7,
+     "vec_rank": 9
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
+    "bm25_only": 1,
+    "vec_only": 0,
+    "both": 7,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "4e641f45668d3b8a",
+   "label": "2025年工信领域非常规水利用量51.7亿立方米，占全国两成",
+   "cached": false,
+   "sections": {
+    "事件概述": "「2025年工信领域非常规水利用量51.7亿立方米，占全国两成」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.607（爆点），所属板块类目：综合。",
+    "关键信息": "2025年工信领域非常规水利用量51.7亿立方米，占全国两成；促进工信领域非常规水利用 四部门发布指南；《工业和信息化领域非常规水利用指南（2026年版）》发布",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "2025年工信领域非常规水利用量51.7亿立方米，占全国两成",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrem5784126.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "促进工信领域非常规水利用 四部门发布指南",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcunez3358967.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "“券”上发力 “金融”护航 市场各方多管齐下助推消费扩容提质",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-11/doc-inkcstwf6514356.shtml",
-     "rrf": 0.03126,
+     "title": "《工业和信息化领域非常规水利用指南（2026年版）》发布",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214084",
+     "rrf": 0.03175,
      "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "【前瞻2027】专家：扩大内需的重心从短期刺激转向机制重构",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxp6342050.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
      "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "人民日报评论员：培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfe5893695.shtml",
-     "rrf": 0.03055,
+     "n": 4,
+     "title": "四部门：因地制宜扩大非常规水利用规模和场景",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612113953655883.html",
+     "rrf": 0.03125,
      "bm25_rank": 4,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "定调2027 中国经济这样干！扩大内需与就业优先协同推进",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747421.shtml",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
      "vec_rank": 4
     },
     {
-     "n": 7,
-     "title": "国家发展改革委部署深入实施扩大内需战略等明年工作",
+     "n": 5,
+     "title": "南水北调工程已累计向北方调水929亿立方米",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612123954252424.html",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "各地重大工程扎实推进",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvikx4651455.shtml",
-     "rrf": 0.02822,
-     "bm25_rank": 14,
-     "vec_rank": 8
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcxfzw5022873.shtml",
+     "rrf": 0.01538,
+     "bm25_rank": null,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "【乡镇资讯】临桂区六塘镇：冬修水利正当时 文明实践暖民心",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-12/doc-inkcwvna5181598.shtml",
+     "rrf": 0.01515,
+     "bm25_rank": 6,
+     "vec_rank": null
     },
     {
      "n": 8,
-     "title": "“国补”，明年继续！",
+     "title": "兵团22个集体被命名为全国青年文明号",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-10/doc-inkcsihe6346504.shtml",
-     "rrf": 0.02797,
-     "bm25_rank": 11,
-     "vec_rank": 12
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcxfzw5027004.shtml",
+     "rrf": 0.01493,
+     "bm25_rank": 7,
+     "vec_rank": null
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
-    "bm25_only": 0,
+    "query": "2025年工信领域非常规水利用量51.7亿立方米，占全国两成",
+    "bm25_only": 2,
     "vec_only": 1,
-    "both": 6,
-    "neither_topk": 1
+    "both": 5,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "91fa86b436e3948e",
-   "label": "12月11日收盘：道指重挫近1600点创逾一个月最大单日跌幅，AI融资担忧加剧，英伟达逼近年内新",
+   "key": "74b7febcd27ab9cd",
+   "label": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降",
    "cached": false,
    "sections": {
-    "事件概述": "「12月11日收盘：道指重挫近1600点创逾一个月最大单日跌幅，AI融资担忧加剧，英伟达逼近年内新」由 11 篇报道聚合而成，覆盖 2 家媒体，热度 0.569（爆点），所属板块类目：国际市场。",
-    "关键信息": "12月11日收盘：道指重挫近1600点创逾一个月最大单日跌幅，AI融资担忧加剧，；道指收盘崩跌将近1600点，卡特彼勒等遭受AI恐惧重燃的拖累，华尔街大行陷入熊市；美股周四的大跌，对投资者意味着什么",
+    "事件概述": "「临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.607（爆点），所属板块类目：综合。",
+    "关键信息": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降；距离政府停摆截止仅剩数小时，参议院即将审议拨款法案；美国参议院通过法案避免政府停摆 伊朗战争相关博弈延后",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "12月11日收盘：道指重挫近1600点创逾一个月最大单日跌幅，AI融资担忧加剧，英伟达逼近年内新低",
+     "title": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6442119.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3258045.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "道指收盘崩跌将近1600点，卡特彼勒等遭受AI恐惧重燃的拖累，华尔街大行陷入熊市",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3213646",
-     "rrf": 0.03083,
-     "bm25_rank": 8,
+     "title": "距离政府停摆截止仅剩数小时，参议院即将审议拨款法案",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6173187.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "美股周四的大跌，对投资者意味着什么",
+     "title": "美国参议院通过法案避免政府停摆 伊朗战争相关博弈延后",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvc4787256.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
-     "vec_rank": 8
+     "url": "https://finance.sina.com.cn/tob/2026-12-12/doc-inkcvtyq5481829.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
     },
     {
      "n": 4,
-     "title": "双重利空重创全球市场风险偏好，英伟达股价逼近年内低点",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-11/doc-inkctvir4984555.shtml",
-     "rrf": 0.02844,
-     "bm25_rank": 7,
-     "vec_rank": 14
-    },
-    {
-     "n": 5,
-     "title": "AI融资担忧及美联储加息预期拖累韩国股市暴跌逾5%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctzrp4907939.shtml",
-     "rrf": 0.02837,
-     "bm25_rank": 11,
-     "vec_rank": 10
-    },
-    {
-     "n": 6,
-     "title": "盘前：纳指期货跌0.66% Nscale数据中心停工加剧AI基建担忧",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsihe6324556.shtml",
-     "rrf": 0.02797,
-     "bm25_rank": 18,
+     "title": "特朗普签署短期拨款法案 避免美国政府停摆",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954259413.html",
+     "rrf": 0.03102,
+     "bm25_rank": 3,
      "vec_rank": 6
     },
     {
-     "n": 7,
-     "title": "开盘：受AI资金融资担忧引发股市大跌后，纳指小幅反弹",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcusnx3284858.shtml",
-     "rrf": 0.02792,
-     "bm25_rank": 23,
+     "n": 5,
+     "title": "美国参议院通过短期拨款法案以避免政府停摆",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214349",
+     "rrf": 0.03102,
+     "bm25_rank": 6,
      "vec_rank": 3
     },
     {
-     "n": 8,
-     "title": "英伟达市值一夜蒸发1.16万亿元 股价跌回黄仁勋复职前",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612113952883744.html",
-     "rrf": 0.02729,
-     "bm25_rank": 24,
+     "n": 6,
+     "title": "特朗普签署临时支出法案，避免政府停摆",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-13/doc-inkcxhac5540420.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
      "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "美国众议院推动决议谋求终止对伊朗战争，与此同时美国政府濒临停摆",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctzrf3408124.shtml",
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "四川路桥：关于召开2026年第九次临时股东会的通知",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-11/doc-inkcunfm6294082.shtml",
+     "rrf": 0.02632,
+     "bm25_rank": 16,
+     "vec_rank": 16
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "12月11日收盘：道指重挫近1600点创逾一个月最大单日跌幅，AI融资担忧加剧，",
-    "bm25_only": 1,
-    "vec_only": 3,
-    "both": 3,
+    "query": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 7,
     "neither_topk": 1
    },
    "elapsed": 0.0
