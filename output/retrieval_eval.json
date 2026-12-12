@@ -2,19 +2,19 @@
  "summary": {
   "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.498,
-  "avg_rank_diff": 1.54,
-  "avg_missed_by_bm25": 1.75,
-  "avg_missed_by_vector": 1.12,
-  "conclusion": "两路召回集平均重合度仅 50%；即便重合的文档，两路名次平均相差 1.54 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.75 篇最终进入 Top8 的文档；只用向量则漏掉 1.12 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.381,
+  "avg_rank_diff": 1.38,
+  "avg_missed_by_bm25": 2.25,
+  "avg_missed_by_vector": 2.0,
+  "conclusion": "两路召回集平均重合度仅 38%；即便重合的文档，两路名次平均相差 1.38 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.25 篇最终进入 Top8 的文档；只用向量则漏掉 2.0 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
    "query": "解读中央经济工作会议｜财政政策新增“有效”二字，首提“健全增",
-   "jaccard": 0.455,
-   "rank_diff": 0.8,
-   "missed_by_bm25": 2,
+   "jaccard": 0.6,
+   "rank_diff": 1.67,
+   "missed_by_bm25": 1,
    "missed_by_vector": 2,
    "example_top1": "解读中央经济工作会议｜财政政策新增“有效”二字，首提“健全增收节支机制”，有何深意？专访李旭"
   },
@@ -22,64 +22,64 @@
    "type": "关键词式",
    "query": "解读 中央 经济 工作 会议 财政政策",
    "jaccard": 0.455,
-   "rank_diff": 2.6,
+   "rank_diff": 2.0,
    "missed_by_bm25": 2,
    "missed_by_vector": 1,
-   "example_top1": "一图看懂明年经济工作怎么做？ | 中央经济工作会议解读"
+   "example_top1": "重磅会议，券商最新解读！"
   },
   {
    "type": "原标题式",
-   "query": "世界黄金协会：黄金或创2013年以来最差年度表现，前11个月",
-   "jaccard": 0.6,
-   "rank_diff": 0.83,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 1,
-   "example_top1": "世界黄金协会：黄金或创2013年以来最差年度表现，前11个月累计下跌16.4%"
-  },
-  {
-   "type": "关键词式",
-   "query": "世界 黄金 协会 黄金 或创 以来",
-   "jaccard": 0.778,
-   "rank_diff": 2.29,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 0,
-   "example_top1": "世界黄金协会：黄金或创2013年以来最差年度表现，前11个月累计下跌16.4%"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "世界黄金协会：黄金或创年以来最差年度表现，前个月累计下跌",
-   "jaccard": 0.455,
-   "rank_diff": 0.8,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "世界黄金协会：黄金或创2013年以来最差年度表现，前11个月累计下跌16.4%"
-  },
-  {
-   "type": "原标题式",
-   "query": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图",
-   "jaccard": 0.455,
+   "query": "美联储理事沃勒：12月加息25个基点、明年1月再加息25个基",
+   "jaccard": 0.231,
    "rank_diff": 1.0,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房"
-  },
-  {
-   "type": "关键词式",
-   "query": "一文 读懂 无视 特朗普 反对 美联储",
-   "jaccard": 0.333,
-   "rank_diff": 3.0,
    "missed_by_bm25": 3,
-   "missed_by_vector": 1,
-   "example_top1": "特朗普再向美联储开炮! 怒斥加息“扼杀”美国经济 沃什会重走鲍威尔的路吗?"
+   "missed_by_vector": 3,
+   "example_top1": "美联储理事沃勒：12月加息25个基点、明年1月再加息25个基点 相当于12月一次更大幅度的加"
+  },
+  {
+   "type": "关键词式",
+   "query": "美联储 理事 沃勒 加息 基点 明年",
+   "jaccard": 0.067,
+   "rank_diff": 0.0,
+   "missed_by_bm25": 5,
+   "missed_by_vector": 3,
+   "example_top1": "美联储理事沃勒：12月加息25个基点、明年1月再加息25个基点 相当于12月一次更大幅度的加"
   },
   {
    "type": "去数字泛化",
-   "query": "一文读懂|无视特朗普反对 美联储全票通过加息基点 点阵图预示",
-   "jaccard": 0.455,
+   "query": "美联储理事沃勒：月加息个基点、明年月再加息个基点 相当于月一",
+   "jaccard": 0.333,
    "rank_diff": 1.0,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 2,
+   "example_top1": "美联储理事沃勒：12月加息25个基点、明年1月再加息25个基点 相当于12月一次更大幅度的加"
+  },
+  {
+   "type": "原标题式",
+   "query": "突发跳水！黄金跌破3800美元、白银跌超3%，美联储重心仍放",
+   "jaccard": 0.455,
+   "rank_diff": 1.6,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 2,
+   "example_top1": "突发跳水！黄金跌破3800美元、白银跌超3%，美联储重心仍放在抗通胀"
+  },
+  {
+   "type": "关键词式",
+   "query": "突发 跳水 黄金 跌破 美元 白银",
+   "jaccard": 0.455,
+   "rank_diff": 1.4,
    "missed_by_bm25": 1,
    "missed_by_vector": 2,
-   "example_top1": "一文读懂|无视特朗普反对 美联储全票通过加息25基点 点阵图预示明年还将加息两次 沃什承认房"
+   "example_top1": "突发跳水！黄金跌破3800美元、白银跌超3%，美联储重心仍放在抗通胀"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "突发跳水！黄金跌破美元、白银跌超，美联储重心仍放在抗通胀",
+   "jaccard": 0.455,
+   "rank_diff": 2.4,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
+   "example_top1": "突发跳水！黄金跌破3800美元、白银跌超3%，美联储重心仍放在抗通胀"
   }
  ]
 }
