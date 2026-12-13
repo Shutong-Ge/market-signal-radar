@@ -1,112 +1,206 @@
 {
  "engine": "template(降级)",
- "n_clusters": 50,
+ "n_clusters": 56,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.7,
+ "elapsed": 4.1,
  "reports": [
   {
-   "key": "197231d3ad65df95",
-   "label": "财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日",
+   "key": "cfdff2823a7775fe",
+   "label": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作",
    "cached": false,
    "sections": {
-    "事件概述": "「财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日」由 16 篇报道聚合而成，覆盖 2 家媒体，热度 0.78（爆点），所属板块类目：综合。",
-    "关键信息": "财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日；一个多月里四度被重磅会议提及，“稳市机制”布入宏观政策大局；吴晓求：完善稳市机制 推动资本市场平稳健康发展",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作」由 14 篇报道聚合而成，覆盖 3 家媒体，热度 0.741（爆点），所属板块类目：综合。",
+    "关键信息": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助；三部门向河南湖北湖南调拨1.5万件中央救灾物资；国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
+    "市场影响": "关联板块代码：BK0157、BK0158。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/y/2026-12-11/doc-inkctemu6061265.shtml",
+     "title": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954303621.html",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "一个多月里四度被重磅会议提及，“稳市机制”布入宏观政策大局",
+     "title": "三部门向河南湖北湖南调拨1.5万件中央救灾物资",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcunfm6283861.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcyipp3674451.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "吴晓求：完善稳市机制 推动资本市场平稳健康发展",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcweqk5349705.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 5,
-     "vec_rank": 7
+     "title": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214394",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "何立峰：健全用好资本市场稳市机制，促进资本市场平稳运行",
+     "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-11/doc-inkcufxp6281478.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 7,
-     "vec_rank": 10
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrei4269128.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
     },
     {
      "n": 5,
-     "title": "银河证券：中央经济工作会议进一步明确2027年宏观政策取向与经济工作重点",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612113952910752.html",
-     "rrf": 0.02878,
-     "bm25_rank": 10,
-     "vec_rank": 9
+     "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214366",
+     "rrf": 0.03008,
+     "bm25_rank": 6,
+     "vec_rank": 7
     },
     {
      "n": 6,
-     "title": "贺强：完善资本市场稳市机制，最重要的就是上市公司要提升业绩",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-11/doc-inkcufxc3378173.shtml",
-     "rrf": 0.02867,
-     "bm25_rank": 6,
-     "vec_rank": 14
+     "title": "湖南启动低温雨雪冰冻灾害四级应急响应",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214411",
+     "rrf": 0.02988,
+     "bm25_rank": 9,
+     "vec_rank": 5
     },
     {
      "n": 7,
-     "title": "​小螺号｜一个月内多次提及，稳市场是要“稳”什么？",
+     "title": "【应对低温雨雪，武穴在行动】万丈湖街道扎实做好低温雨雪灾害防范",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxc3380723.shtml",
-     "rrf": 0.02807,
-     "bm25_rank": 3,
-     "vec_rank": 22
+     "url": "https://finance.sina.com.cn/wm/2026-12-13/doc-inkcyuce4495182.shtml",
+     "rrf": 0.02941,
+     "bm25_rank": 8,
+     "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "2027中国经济：钱往哪里投、就业怎么增？",
+     "title": "湖北紧急下拨18万件冬春救灾物资守护群众温暖过冬",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcufxm4976780.shtml",
-     "rrf": 0.02759,
-     "bm25_rank": 12,
-     "vec_rank": 13
+     "url": "https://finance.sina.com.cn/wm/2026-12-12/doc-inkcwree5288987.shtml",
+     "rrf": 0.02932,
+     "bm25_rank": 13,
+     "vec_rank": 4
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "财经早报丨“稳市机制”写入2027年经济“任务书”丨2026年12月11日",
-    "bm25_only": 3,
-    "vec_only": 0,
-    "both": 3,
-    "neither_topk": 2
+    "query": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助",
+    "bm25_only": 0,
+    "vec_only": 2,
+    "both": 6,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "9daae254e32f56c6",
+   "key": "9d5cf066af0bb806",
+   "label": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
+   "cached": false,
+   "sections": {
+    "事件概述": "「央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放」由 12 篇报道聚合而成，覆盖 2 家媒体，热度 0.721（爆点），所属板块类目：综合。",
+    "关键信息": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放；“扩内需”居首位，中央经济工作会议定调，明年“国补”有新变化；【前瞻2027】专家：扩大内需的重心从短期刺激转向机制重构",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-12/doc-inkcuwuy5755902.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "“扩内需”居首位，中央经济工作会议定调，明年“国补”有新变化",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcypvh4621519.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 2,
+     "vec_rank": 4
+    },
+    {
+     "n": 3,
+     "title": "【前瞻2027】专家：扩大内需的重心从短期刺激转向机制重构",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxp6342050.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "人民日报评论员：培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfe5893695.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
+     "vec_rank": 5
+    },
+    {
+     "n": 5,
+     "title": "定调2027 中国经济这样干！扩大内需与就业优先协同推进",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747421.shtml",
+     "rrf": 0.0308,
+     "bm25_rank": 7,
+     "vec_rank": 3
+    },
+    {
+     "n": 6,
+     "title": "培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747449.shtml",
+     "rrf": 0.02947,
+     "bm25_rank": 5,
+     "vec_rank": 11
+    },
+    {
+     "n": 7,
+     "title": "“国补”，明年继续！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcunez3300676.shtml",
+     "rrf": 0.02879,
+     "bm25_rank": 11,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "国家发展改革委部署深入实施扩大内需战略等明年工作",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvikx4651455.shtml",
+     "rrf": 0.02867,
+     "bm25_rank": 14,
+     "vec_rank": 6
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "e2da3f8d485c705c",
    "label": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行",
    "cached": false,
    "sections": {
-    "事件概述": "「央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.693（爆点），所属板块类目：宏观政策。",
+    "事件概述": "「央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.715（爆点），所属板块类目：宏观政策。",
     "关键信息": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金；央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行；【中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准",
     "市场影响": "关联板块代码：BK000199。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -144,8 +238,8 @@
      "title": "中国人民银行明确2027年五大工作重点 坚定维护货币、债券、股票、外汇等金融市场稳定运行",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyv5973245.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
+     "rrf": 0.03077,
+     "bm25_rank": 5,
      "vec_rank": 5
     },
     {
@@ -168,312 +262,218 @@
     },
     {
      "n": 7,
-     "title": "央行：保持社会综合融资成本低位运行",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvpss5559863.shtml",
-     "rrf": 0.02924,
-     "bm25_rank": 11,
-     "vec_rank": 6
+     "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954304639.html",
+     "rrf": 0.02951,
+     "bm25_rank": 4,
+     "vec_rank": 12
     },
     {
      "n": 8,
-     "title": "中国央行：完善适应科技创新规律的金融服务模式",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214100",
-     "rrf": 0.02724,
-     "bm25_rank": 16,
-     "vec_rank": 11
+     "title": "央行：保持社会综合融资成本低位运行",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvpss5559863.shtml",
+     "rrf": 0.02944,
+     "bm25_rank": 10,
+     "vec_rank": 6
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金",
-    "bm25_only": 0,
+    "bm25_only": 1,
     "vec_only": 1,
     "both": 6,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "f1d4bc0cfdd98382",
-   "label": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
-   "cached": false,
-   "sections": {
-    "事件概述": "「国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.689（爆点），所属板块类目：综合。",
-    "关键信息": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰；今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发；安徽省启动低温雨雪冰冻灾害四级应急响应",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214394",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612113953650369.html",
-     "rrf": 0.03151,
-     "bm25_rank": 2,
-     "vec_rank": 5
-    },
-    {
-     "n": 3,
-     "title": "安徽省启动低温雨雪冰冻灾害四级应急响应",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwvna5215068.shtml",
-     "rrf": 0.03151,
-     "bm25_rank": 5,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214366",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrei4269128.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 6,
-     "title": "重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612133954258714.html",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
-    },
-    {
-     "n": 7,
-     "title": "新一轮雨雪冰冻天气即将开启 交通运输部启动低温雨雪冰冻四级防御响应",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcuwuy5755008.shtml",
-     "rrf": 0.02986,
-     "bm25_rank": 8,
-     "vec_rank": 6
-    },
-    {
-     "n": 8,
-     "title": "交通运输部启动低温雨雪冰冻三级防御响应",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcweqk5408227.shtml",
-     "rrf": 0.02942,
-     "bm25_rank": 7,
-     "vec_rank": 9
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 7,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "4e641f45668d3b8a",
-   "label": "2025年工信领域非常规水利用量51.7亿立方米，占全国两成",
+   "key": "a8374f9968235e72",
+   "label": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化拓展改革试点",
    "cached": false,
    "sections": {
-    "事件概述": "「2025年工信领域非常规水利用量51.7亿立方米，占全国两成」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.607（爆点），所属板块类目：综合。",
-    "关键信息": "2025年工信领域非常规水利用量51.7亿立方米，占全国两成；促进工信领域非常规水利用 四部门发布指南；《工业和信息化领域非常规水利用指南（2026年版）》发布",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化拓展改革试点」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.641（爆点），所属板块类目：综合。",
+    "关键信息": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化；国常会：要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点；周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
+    "市场影响": "关联板块代码：BK0481、BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "2025年工信领域非常规水利用量51.7亿立方米，占全国两成",
+     "title": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化拓展改革试点",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrem5784126.shtml",
+     "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvpsp3010099.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "促进工信领域非常规水利用 四部门发布指南",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcunez3358967.shtml",
+     "title": "国常会：要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214066",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "《工业和信息化领域非常规水利用指南（2026年版）》发布",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214084",
-     "rrf": 0.03175,
+     "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954304639.html",
+     "rrf": 0.0315,
      "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "四部门：因地制宜扩大非常规水利用规模和场景",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612113953655883.html",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "南水北调工程已累计向北方调水929亿立方米",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612123954252424.html",
-     "rrf": 0.03054,
-     "bm25_rank": 5,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "各地重大工程扎实推进",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcxfzw5022873.shtml",
-     "rrf": 0.01538,
-     "bm25_rank": null,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "【乡镇资讯】临桂区六塘镇：冬修水利正当时 文明实践暖民心",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-12/doc-inkcwvna5181598.shtml",
-     "rrf": 0.01515,
-     "bm25_rank": 6,
-     "vec_rank": null
-    },
-    {
-     "n": 8,
-     "title": "兵团22个集体被命名为全国青年文明号",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcxfzw5027004.shtml",
-     "rrf": 0.01493,
-     "bm25_rank": 7,
-     "vec_rank": null
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "2025年工信领域非常规水利用量51.7亿立方米，占全国两成",
-    "bm25_only": 2,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "74b7febcd27ab9cd",
-   "label": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降",
-   "cached": false,
-   "sections": {
-    "事件概述": "「临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.607（爆点），所属板块类目：综合。",
-    "关键信息": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降；距离政府停摆截止仅剩数小时，参议院即将审议拨款法案；美国参议院通过法案避免政府停摆 伊朗战争相关博弈延后",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuv3258045.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "距离政府停摆截止仅剩数小时，参议院即将审议拨款法案",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6173187.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "美国参议院通过法案避免政府停摆 伊朗战争相关博弈延后",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/tob/2026-12-12/doc-inkcvtyq5481829.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
      "vec_rank": 4
     },
     {
      "n": 4,
-     "title": "特朗普签署短期拨款法案 避免美国政府停摆",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612133954259413.html",
-     "rrf": 0.03102,
-     "bm25_rank": 3,
-     "vec_rank": 6
-    },
-    {
-     "n": 5,
-     "title": "美国参议院通过短期拨款法案以避免政府停摆",
+     "title": "国常会：要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的尽量往前赶",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214349",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
+     "url": "https://wallstreetcn.com/livenews/3214064",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
      "vec_rank": 3
     },
     {
-     "n": 6,
-     "title": "特朗普签署临时支出法案，避免政府停摆",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-13/doc-inkcxhac5540420.shtml",
+     "n": 5,
+     "title": "国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214058",
      "rrf": 0.03077,
      "bm25_rank": 5,
      "vec_rank": 5
     },
     {
-     "n": 7,
-     "title": "美国众议院推动决议谋求终止对伊朗战争，与此同时美国政府濒临停摆",
+     "n": 6,
+     "title": "一个多月里四度被重磅会议提及，“稳市机制”布入宏观政策大局",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctzrf3408124.shtml",
+     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcunfm6283861.shtml",
+     "rrf": 0.02904,
+     "bm25_rank": 12,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "重磅会议再提“完善稳市机制”，中信建投何海峰：稳预期方能更好地稳增长",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcyipr5207042.shtml",
+     "rrf": 0.02899,
+     "bm25_rank": 10,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747805.shtml",
+     "rrf": 0.02598,
+     "bm25_rank": 18,
+     "vec_rank": 16
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化",
+    "bm25_only": 0,
+    "vec_only": 2,
+    "both": 5,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "fb12bb7bdba32401",
+   "label": "十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）",
+   "cached": false,
+   "sections": {
+    "事件概述": "「十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.621（爆点），所属板块类目：综合。",
+    "关键信息": "十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）；湖北省原省长王晓东被“双开”；中纪委连打两虎",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214043",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "湖北省原省长王晓东被“双开”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/china/2026-12-11/doc-inkcufxh5938815.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "中纪委连打两虎",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcufxp6347817.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "中共中央批准，开除王晓东党籍",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfm6264115.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "王晓东被“双开”，朱昌杰被开除党籍",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcufxc3381480.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "对抗组织审查、大搞权钱交易、对家人失管失教……湖北省原省长王晓东被“双开”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxp6332846.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "王晓东被“双开”，湖北省委常委：坚决拥护党中央决定",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfe5894434.shtml",
      "rrf": 0.02985,
      "bm25_rank": 7,
      "vec_rank": 7
     },
     {
      "n": 8,
-     "title": "四川路桥：关于召开2026年第九次临时股东会的通知",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-11/doc-inkcunfm6294082.shtml",
-     "rrf": 0.02632,
-     "bm25_rank": 16,
-     "vec_rank": 16
+     "title": "新疆维吾尔自治区政府原党组成员、副主席朱昌杰被开除党籍。（央视）",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214044",
+     "rrf": 0.02941,
+     "bm25_rank": 8,
+     "vec_rank": 8
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "临时拨款法案在参议院闯过程序性关卡 美国政府停摆风险下降",
+    "query": "十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）",
     "bm25_only": 0,
     "vec_only": 0,
-    "both": 7,
-    "neither_topk": 1
+    "both": 8,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   }
