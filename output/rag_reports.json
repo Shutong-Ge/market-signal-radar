@@ -1,18 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 56,
+ "n_clusters": 30,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.1,
+ "elapsed": 4.7,
  "reports": [
   {
-   "key": "cfdff2823a7775fe",
+   "key": "1b21ed0bceba04a5",
    "label": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作",
    "cached": false,
    "sections": {
-    "事件概述": "「三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作」由 14 篇报道聚合而成，覆盖 3 家媒体，热度 0.741（爆点），所属板块类目：综合。",
+    "事件概述": "「三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作」由 18 篇报道聚合而成，覆盖 4 家媒体，热度 0.922（爆点），所属板块类目：综合。",
     "关键信息": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助；三部门向河南湖北湖南调拨1.5万件中央救灾物资；国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰",
     "市场影响": "关联板块代码：BK0157、BK0158。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -47,47 +47,47 @@
     },
     {
      "n": 4,
-     "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrei4269128.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 5,
+     "title": "多部门会商：本轮雨雪冰冻天气豫皖鄂湘等地部分地区雨雪日数较长，重要基础设施承压大",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214467",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
      "vec_rank": 6
     },
     {
      "n": 5,
-     "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214366",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
+     "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrei4269128.shtml",
+     "rrf": 0.03031,
+     "bm25_rank": 5,
      "vec_rank": 7
     },
     {
      "n": 6,
-     "title": "湖南启动低温雨雪冰冻灾害四级应急响应",
+     "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214411",
-     "rrf": 0.02988,
-     "bm25_rank": 9,
-     "vec_rank": 5
+     "url": "https://wallstreetcn.com/livenews/3214366",
+     "rrf": 0.02986,
+     "bm25_rank": 6,
+     "vec_rank": 8
     },
     {
      "n": 7,
-     "title": "【应对低温雨雪，武穴在行动】万丈湖街道扎实做好低温雨雪灾害防范",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-13/doc-inkcyuce4495182.shtml",
-     "rrf": 0.02941,
-     "bm25_rank": 8,
-     "vec_rank": 8
+     "title": "湖南启动低温雨雪冰冻灾害四级应急响应",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214411",
+     "rrf": 0.02967,
+     "bm25_rank": 10,
+     "vec_rank": 5
     },
     {
      "n": 8,
      "title": "湖北紧急下拨18万件冬春救灾物资守护群众温暖过冬",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/wm/2026-12-12/doc-inkcwree5288987.shtml",
-     "rrf": 0.02932,
-     "bm25_rank": 13,
+     "rrf": 0.02951,
+     "bm25_rank": 12,
      "vec_rank": 4
     }
    ],
@@ -102,200 +102,200 @@
    "elapsed": 0.0
   },
   {
-   "key": "9d5cf066af0bb806",
-   "label": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
+   "key": "734aab9d838e9db4",
+   "label": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
    "cached": false,
    "sections": {
-    "事件概述": "「央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放」由 12 篇报道聚合而成，覆盖 2 家媒体，热度 0.721（爆点），所属板块类目：综合。",
-    "关键信息": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放；“扩内需”居首位，中央经济工作会议定调，明年“国补”有新变化；【前瞻2027】专家：扩大内需的重心从短期刺激转向机制重构",
+    "事件概述": "「定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.729（爆点），所属板块类目：综合。",
+    "关键信息": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”；16部门联合发文促服务业就业 提质扩容深挖就业“蓄水池”；定调2027 中国经济这样干丨稳就业就是稳岗位、稳收入、稳预期",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
+     "title": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-12/doc-inkcuwuy5755902.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwkwc2844191.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "“扩内需”居首位，中央经济工作会议定调，明年“国补”有新变化",
+     "title": "16部门联合发文促服务业就业 提质扩容深挖就业“蓄水池”",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcypvh4621519.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrcz2796563.shtml",
      "rrf": 0.03175,
      "bm25_rank": 2,
      "vec_rank": 4
     },
     {
      "n": 3,
-     "title": "【前瞻2027】专家：扩大内需的重心从短期刺激转向机制重构",
+     "title": "定调2027 中国经济这样干丨稳就业就是稳岗位、稳收入、稳预期",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxp6342050.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvc2167418.shtml",
      "rrf": 0.03175,
      "bm25_rank": 4,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "人民日报评论员：培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfe5893695.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
      "title": "定调2027 中国经济这样干！扩大内需与就业优先协同推进",
      "media": "中新网",
      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747421.shtml",
-     "rrf": 0.0308,
-     "bm25_rank": 7,
-     "vec_rank": 3
-    },
-    {
-     "n": 6,
-     "title": "培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747449.shtml",
-     "rrf": 0.02947,
-     "bm25_rank": 5,
-     "vec_rank": 11
-    },
-    {
-     "n": 7,
-     "title": "“国补”，明年继续！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcunez3300676.shtml",
-     "rrf": 0.02879,
-     "bm25_rank": 11,
-     "vec_rank": 8
-    },
-    {
-     "n": 8,
-     "title": "国家发展改革委部署深入实施扩大内需战略等明年工作",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvikx4651455.shtml",
-     "rrf": 0.02867,
-     "bm25_rank": 14,
-     "vec_rank": 6
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "e2da3f8d485c705c",
-   "label": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行",
-   "cached": false,
-   "sections": {
-    "事件概述": "「央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.715（爆点），所属板块类目：宏观政策。",
-    "关键信息": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金；央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行；【中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准",
-    "市场影响": "关联板块代码：BK000199。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-11/doc-inkcunfe5833310.shtml",
-     "rrf": 0.03252,
-     "bm25_rank": 2,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612113953670324.html",
-     "rrf": 0.03227,
-     "bm25_rank": 1,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "【中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214096",
-     "rrf": 0.032,
+     "rrf": 0.03175,
      "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "中国人民银行明确2027年五大工作重点 坚定维护货币、债券、股票、外汇等金融市场稳定运行",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyv5973245.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
+     "vec_rank": 3
     },
     {
      "n": 5,
-     "title": "中国央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214098",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
-     "vec_rank": 4
+     "title": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrem5776751.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
     },
     {
      "n": 6,
-     "title": "中国央行：进一步加快自主可控的跨境人民币支付体系建设和发展",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214101",
-     "rrf": 0.03008,
+     "title": "秒懂2027居民增收主线",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcyuci3575418.shtml",
+     "rrf": 0.02986,
      "bm25_rank": 6,
-     "vec_rank": 7
+     "vec_rank": 8
     },
     {
      "n": 7,
-     "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612133954304639.html",
-     "rrf": 0.02951,
-     "bm25_rank": 4,
-     "vec_rank": 12
+     "title": "一图知政丨中央定调！明年经济工作这么干",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-13/doc-inkcyykx2107558.shtml",
+     "rrf": 0.02967,
+     "bm25_rank": 10,
+     "vec_rank": 5
     },
     {
      "n": 8,
-     "title": "央行：保持社会综合融资成本低位运行",
+     "title": "专家称2027年经济增长靠内需专家称稳就业促增收是关键",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvpss5559863.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 10,
-     "vec_rank": 6
+     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-12/doc-inkcwkwm4361643.shtml",
+     "rrf": 0.02881,
+     "bm25_rank": 12,
+     "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金",
-    "bm25_only": 1,
-    "vec_only": 1,
+    "query": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
+    "bm25_only": 0,
+    "vec_only": 2,
     "both": 6,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "a8374f9968235e72",
+   "key": "eb816e03fe8b60ba",
+   "label": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
+   "cached": false,
+   "sections": {
+    "事件概述": "「军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.718（爆点），所属板块类目：综合。",
+    "关键信息": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天；塞尔维亚军工厂爆炸事故已致11人死亡；塞尔维亚军工厂爆炸事故已致7人死亡",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954258176.html",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "塞尔维亚军工厂爆炸事故已致11人死亡",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612123954245553.html",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "塞尔维亚军工厂爆炸事故已致7人死亡",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214406",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "航拍直击塞尔维亚军工厂爆炸现场：建筑坍塌，浓烟升腾",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwrei4277336.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "塞尔维亚军工厂爆炸事故已致超1000人受伤",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612123954235079.html",
+     "rrf": 0.03033,
+     "bm25_rank": 4,
+     "vec_rank": 8
+    },
+    {
+     "n": 6,
+     "title": "14名中国公民受塞尔维亚军工厂爆炸波及留院治疗",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214401",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "塞尔维亚军工厂爆炸事故死亡人数升至14人",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612143954409530.html",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954267096.html",
+     "rrf": 0.02899,
+     "bm25_rank": 8,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
+    "bm25_only": 1,
+    "vec_only": 0,
+    "both": 7,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "2631b81a3df26167",
    "label": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化拓展改革试点",
    "cached": false,
    "sections": {
-    "事件概述": "「国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化拓展改革试点」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.641（爆点），所属板块类目：综合。",
-    "关键信息": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化；国常会：要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点；周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
+    "事件概述": "「国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化拓展改革试点」由 4 篇报道聚合而成，覆盖 4 家媒体，热度 0.697（高热），所属板块类目：综合。",
+    "关键信息": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化；周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行；靠前发力保持经济平稳运行，多部门部署明年工作重点",
     "市场影响": "关联板块代码：BK0481、BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -311,169 +311,169 @@
     },
     {
      "n": 2,
-     "title": "国常会：要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214066",
+     "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954304639.html",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612133954304639.html",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "国常会：要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的尽量往前赶",
+     "title": "靠前发力保持经济平稳运行，多部门部署明年工作重点",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214064",
+     "url": "https://wallstreetcn.com/livenews/3214486",
      "rrf": 0.0315,
      "bm25_rank": 4,
      "vec_rank": 3
     },
     {
+     "n": 4,
+     "title": "“稳市机制”32天里被重磅会议提及4次，多个信号值得关注",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/roll/2026-12-13/doc-inkcxwxv5344349.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 7,
+     "vec_rank": 4
+    },
+    {
      "n": 5,
-     "title": "国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214058",
-     "rrf": 0.03077,
+     "title": "视频|稳市机制四度登上高层会议，15家券商解读政策新信号",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-13/doc-inkczesy4395397.shtml",
+     "rrf": 0.03009,
      "bm25_rank": 5,
-     "vec_rank": 5
+     "vec_rank": 8
     },
     {
      "n": 6,
-     "title": "一个多月里四度被重磅会议提及，“稳市机制”布入宏观政策大局",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcunfm6283861.shtml",
-     "rrf": 0.02904,
-     "bm25_rank": 12,
-     "vec_rank": 6
-    },
-    {
-     "n": 7,
      "title": "重磅会议再提“完善稳市机制”，中信建投何海峰：稳预期方能更好地稳增长",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcyipr5207042.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 10,
-     "vec_rank": 8
+     "rrf": 0.02942,
+     "bm25_rank": 9,
+     "vec_rank": 7
+    },
+    {
+     "n": 7,
+     "title": "中青网评：不断推进要素改革，让市场起到关键的配置作用",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcyykx2094700.shtml",
+     "rrf": 0.02792,
+     "bm25_rank": 3,
+     "vec_rank": 23
     },
     {
      "n": 8,
      "title": "把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
      "media": "中新网",
      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747805.shtml",
-     "rrf": 0.02598,
-     "bm25_rank": 18,
-     "vec_rank": 16
+     "rrf": 0.02707,
+     "bm25_rank": 17,
+     "vec_rank": 11
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化",
-    "bm25_only": 0,
-    "vec_only": 2,
+    "bm25_only": 1,
+    "vec_only": 1,
     "both": 5,
     "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "fb12bb7bdba32401",
-   "label": "十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）",
+   "key": "bf72a2c069698da5",
+   "label": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营",
    "cached": false,
    "sections": {
-    "事件概述": "「十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.621（爆点），所属板块类目：综合。",
-    "关键信息": "十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）；湖北省原省长王晓东被“双开”；中纪委连打两虎",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.638（高热），所属板块类目：交运物流。",
+    "关键信息": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营；厦门空港：翔安机场计划2027年1月21日投运 高崎机场同步关闭；两岸交流门户厦门翔安国际机场将于2027年1月投用",
+    "市场影响": "关联板块代码：BK1480。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214043",
+     "title": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954314240.html",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "湖北省原省长王晓东被“双开”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-11/doc-inkcufxh5938815.shtml",
-     "rrf": 0.03226,
+     "title": "厦门空港：翔安机场计划2027年1月21日投运 高崎机场同步关闭",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612133954311583.html",
+     "rrf": 0.032,
      "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "中纪委连打两虎",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcufxp6347817.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "中共中央批准，开除王晓东党籍",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfm6264115.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
      "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "王晓东被“双开”，朱昌杰被开除党籍",
+     "n": 3,
+     "title": "两岸交流门户厦门翔安国际机场将于2027年1月投用",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747337.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "厦门要启用新机场了厦门高崎机场即将谢幕",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcufxc3381480.shtml",
+     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-12/doc-inkcwvnf4194286.shtml",
      "rrf": 0.03125,
      "bm25_rank": 4,
      "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "对抗组织审查、大搞权钱交易、对家人失管失教……湖北省原省长王晓东被“双开”",
+     "n": 5,
+     "title": "深圳新机场来了！明年底将投用",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxp6332846.shtml",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
+     "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwrei4309132.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "好消息！衡水至黄骅港高铁开通在即，计划安排9对列车",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwree5248017.shtml",
+     "rrf": 0.02944,
+     "bm25_rank": 10,
      "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "王晓东被“双开”，湖北省委常委：坚决拥护党中央决定",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcunfe5894434.shtml",
-     "rrf": 0.02985,
-     "bm25_rank": 7,
-     "vec_rank": 7
+     "title": "太原⇌海口⇌新加坡、海口⇌金边航线开通",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747524.shtml",
+     "rrf": 0.02804,
+     "bm25_rank": 8,
+     "vec_rank": 15
     },
     {
      "n": 8,
-     "title": "新疆维吾尔自治区政府原党组成员、副主席朱昌杰被开除党籍。（央视）",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214044",
-     "rrf": 0.02941,
-     "bm25_rank": 8,
-     "vec_rank": 8
+     "title": "福州新增一条至新加坡往返定期直飞航线",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747401.shtml",
+     "rrf": 0.02727,
+     "bm25_rank": 17,
+     "vec_rank": 10
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "十四届全国政协原常委、农业和农村委员会原副主任王晓东被开除党籍和公职。（央视）",
-    "bm25_only": 0,
-    "vec_only": 0,
-    "both": 8,
-    "neither_topk": 0
+    "query": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }

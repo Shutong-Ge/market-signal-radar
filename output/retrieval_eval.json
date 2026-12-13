@@ -1,20 +1,20 @@
 {
  "summary": {
-  "n_queries": 7,
+  "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.434,
-  "avg_rank_diff": 0.8,
-  "avg_missed_by_bm25": 2.57,
-  "avg_missed_by_vector": 1.86,
-  "conclusion": "两路召回集平均重合度仅 43%；即便重合的文档，两路名次平均相差 0.8 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.57 篇最终进入 Top8 的文档；只用向量则漏掉 1.86 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.575,
+  "avg_rank_diff": 0.83,
+  "avg_missed_by_bm25": 1.38,
+  "avg_missed_by_vector": 1.38,
+  "conclusion": "两路召回集平均重合度仅 57%；即便重合的文档，两路名次平均相差 0.83 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.38 篇最终进入 Top8 的文档；只用向量则漏掉 1.38 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
    "query": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好",
    "jaccard": 0.6,
-   "rank_diff": 0.83,
-   "missed_by_bm25": 2,
+   "rank_diff": 0.5,
+   "missed_by_bm25": 0,
    "missed_by_vector": 2,
    "example_top1": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作"
   },
@@ -31,46 +31,55 @@
    "type": "去数字泛化",
    "query": "三部门调拨万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨",
    "jaccard": 0.6,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 0,
+   "rank_diff": 0.0,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
    "example_top1": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作"
   },
   {
    "type": "原标题式",
-   "query": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模",
+   "query": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄",
    "jaccard": 0.455,
-   "rank_diff": 0.8,
+   "rank_diff": 1.0,
    "missed_by_bm25": 2,
    "missed_by_vector": 1,
-   "example_top1": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放"
+   "example_top1": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”"
   },
   {
    "type": "关键词式",
-   "query": "央视 财经 评论 优化 扩大内需 政策",
-   "jaccard": 0.143,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 5,
-   "missed_by_vector": 4,
-   "example_top1": "央视财经评论丨优化扩大内需政策培育和激发内需潜力我国超大规模市场潜力加快释放"
+   "query": "定调 中国 经济 这样 就业 如何",
+   "jaccard": 0.455,
+   "rank_diff": 2.0,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 2,
+   "example_top1": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "定调 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
+   "jaccard": 0.6,
+   "rank_diff": 0.83,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
+   "example_top1": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”"
   },
   {
    "type": "原标题式",
-   "query": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、",
-   "jaccard": 0.455,
-   "rank_diff": 1.2,
-   "missed_by_bm25": 2,
+   "query": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
+   "jaccard": 0.778,
+   "rank_diff": 1.29,
+   "missed_by_bm25": 0,
    "missed_by_vector": 1,
-   "example_top1": "【中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准"
+   "example_top1": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天"
   },
   {
    "type": "关键词式",
-   "query": "央行 支持 中央 汇金 发挥 平准基金",
-   "jaccard": 0.455,
-   "rank_diff": 1.8,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 2,
-   "example_top1": "【中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准"
+   "query": "军工厂 爆炸 事故 已致 上千人 死伤",
+   "jaccard": 0.778,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 0,
+   "example_top1": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天"
   }
  ]
 }
