@@ -1,29 +1,29 @@
 {
  "summary": {
-  "n_queries": 8,
+  "n_queries": 7,
   "top_k": 8,
-  "avg_jaccard": 0.575,
-  "avg_rank_diff": 0.83,
-  "avg_missed_by_bm25": 1.38,
-  "avg_missed_by_vector": 1.38,
-  "conclusion": "两路召回集平均重合度仅 57%；即便重合的文档，两路名次平均相差 0.83 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.38 篇最终进入 Top8 的文档；只用向量则漏掉 1.38 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.382,
+  "avg_rank_diff": 1.39,
+  "avg_missed_by_bm25": 2.14,
+  "avg_missed_by_vector": 2.14,
+  "conclusion": "两路召回集平均重合度仅 38%；即便重合的文档，两路名次平均相差 1.39 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.14 篇最终进入 Top8 的文档；只用向量则漏掉 2.14 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
    "query": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好",
-   "jaccard": 0.6,
+   "jaccard": 0.333,
    "rank_diff": 0.5,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 2,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 3,
    "example_top1": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作"
   },
   {
    "type": "关键词式",
    "query": "部门 调拨 万件 中央 救灾物资 支持",
-   "jaccard": 0.333,
-   "rank_diff": 0.0,
-   "missed_by_bm25": 3,
+   "jaccard": 0.455,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 2,
    "missed_by_vector": 3,
    "example_top1": "三部门向河南湖北湖南调拨1.5万件中央救灾物资"
   },
@@ -31,55 +31,46 @@
    "type": "去数字泛化",
    "query": "三部门调拨万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨",
    "jaccard": 0.6,
-   "rank_diff": 0.0,
+   "rank_diff": 0.83,
    "missed_by_bm25": 1,
    "missed_by_vector": 1,
    "example_top1": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作"
   },
   {
    "type": "原标题式",
-   "query": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄",
-   "jaccard": 0.455,
-   "rank_diff": 1.0,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”"
+   "query": "中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资",
+   "jaccard": 0.143,
+   "rank_diff": 1.5,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 3,
+   "example_top1": "中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股"
   },
   {
    "type": "关键词式",
-   "query": "定调 中国 经济 这样 就业 如何",
+   "query": "中央 财办 优化 货币 财税 国资",
+   "jaccard": 0.231,
+   "rank_diff": 2.33,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 2,
+   "example_top1": "中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股"
+  },
+  {
+   "type": "原标题式",
+   "query": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃",
+   "jaccard": 0.455,
+   "rank_diff": 1.6,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
+   "example_top1": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作"
+  },
+  {
+   "type": "关键词式",
+   "query": "国家 粮食 物资 储备 局向 甘肃",
    "jaccard": 0.455,
    "rank_diff": 2.0,
    "missed_by_bm25": 2,
    "missed_by_vector": 2,
-   "example_top1": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "定调 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
-   "jaccard": 0.6,
-   "rank_diff": 0.83,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”"
-  },
-  {
-   "type": "原标题式",
-   "query": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
-   "jaccard": 0.778,
-   "rank_diff": 1.29,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 1,
-   "example_top1": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天"
-  },
-  {
-   "type": "关键词式",
-   "query": "军工厂 爆炸 事故 已致 上千人 死伤",
-   "jaccard": 0.778,
-   "rank_diff": 1.0,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 0,
-   "example_top1": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天"
+   "example_top1": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作"
   }
  ]
 }

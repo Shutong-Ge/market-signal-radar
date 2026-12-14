@@ -1,11 +1,11 @@
 {
- "n_articles": 1233,
+ "n_articles": 1447,
  "mode": "vector",
- "edges": 452,
- "n_components": 1073,
- "n_clusters": 30,
- "n_noise_filtered": 6,
- "n_single_media_filtered": 48,
+ "edges": 430,
+ "n_components": 1286,
+ "n_clusters": 35,
+ "n_noise_filtered": 7,
+ "n_single_media_filtered": 44,
  "active_factors": [
   "burst",
   "coverage",
@@ -13,24 +13,24 @@
   "media"
  ],
  "calibration": {
-  "max_size": 18.0,
-  "max_first": 5.0,
+  "max_size": 14.0,
+  "max_first": 8.0,
   "window_days": 3,
-  "n_media_total": 4
+  "n_media_total": 5
  },
  "elapsed": 0.1,
  "level_dist": {
   "爆点": 3,
-  "高热": 6,
-  "升温中": 9,
-  "一般": 12
+  "高热": 7,
+  "升温中": 11,
+  "一般": 14
  },
  "top": [
   {
    "label": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作",
-   "heat": 0.922,
+   "heat": 0.757,
    "level": "爆点",
-   "n": 18,
+   "n": 14,
    "media": 4,
    "cat": "综合",
    "sectors": [
@@ -39,238 +39,248 @@
    ],
    "factors": {
     "coverage": 1.0,
-    "burst": 1.0,
+    "burst": 0.5,
     "duration": 0.667,
-    "media": 1.0,
+    "media": 0.8,
     "social": null
    },
    "article_ids": [
-    348833,
-    349055,
-    349056,
-    349173,
-    349203,
-    349256,
-    349464,
-    349465,
-    349517,
-    349604,
-    349642,
-    349673,
-    349692,
-    349832,
-    349923,
-    349924,
-    349925,
-    349926
+    350072,
+    350102,
+    350365,
+    350366,
+    350418,
+    350505,
+    350543,
+    350574,
+    350593,
+    350734,
+    350825,
+    350826,
+    350827,
+    350828
    ]
   },
   {
-   "label": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
-   "heat": 0.729,
+   "label": "中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股市稳",
+   "heat": 0.694,
    "level": "爆点",
-   "n": 8,
+   "n": 14,
    "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.746,
-    "burst": 1.0,
+    "coverage": 1.0,
+    "burst": 0.631,
     "duration": 0.667,
-    "media": 0.5,
+    "media": 0.4,
     "social": null
    },
    "article_ids": [
-    348717,
-    348880,
-    348911,
-    349013,
-    349037,
-    349512,
-    349579,
-    349594
+    350272,
+    350356,
+    350739,
+    351111,
+    351115,
+    351128,
+    351144,
+    351149,
+    351178,
+    351194,
+    351198,
+    351303,
+    351322,
+    351393
+   ]
+  },
+  {
+   "label": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作",
+   "heat": 0.694,
+   "level": "爆点",
+   "n": 8,
+   "media": 3,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.811,
+    "burst": 1.0,
+    "duration": 0.333,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    350810,
+    350946,
+    351181,
+    351214,
+    351221,
+    351237,
+    351331,
+    351366
+   ]
+  },
+  {
+   "label": "中国1至11月社会融资规模增量 302100亿人民币，前值 286100亿人民币",
+   "heat": 0.668,
+   "level": "高热",
+   "n": 7,
+   "media": 3,
+   "cat": "宏观政策",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.768,
+    "burst": 0.946,
+    "duration": 0.333,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    351109,
+    351112,
+    351122,
+    351125,
+    351150,
+    351152,
+    351168
    ]
   },
   {
    "label": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
-   "heat": 0.718,
-   "level": "爆点",
-   "n": 7,
+   "heat": 0.594,
+   "level": "高热",
+   "n": 5,
    "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.706,
-    "burst": 1.0,
+    "coverage": 0.662,
+    "burst": 0.631,
     "duration": 0.667,
-    "media": 0.5,
+    "media": 0.4,
     "social": null
    },
    "article_ids": [
-    348849,
-    348886,
-    349068,
-    349144,
-    349163,
-    349250,
-    349885
+    349957,
+    350042,
+    350062,
+    350150,
+    350787
    ]
   },
   {
-   "label": "国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化拓展改革试点",
-   "heat": 0.697,
+   "label": "华升股份：终止发行股份及支付现金购买资产并募集配套资金暨关联交易事项并撤回申请文件",
+   "heat": 0.594,
+   "level": "高热",
+   "n": 5,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.662,
+    "burst": 0.631,
+    "duration": 0.667,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    350450,
+    350510,
+    350631,
+    350763,
+    351275
+   ]
+  },
+  {
+   "label": "外交部：塞尔维亚爆炸军工厂附近有中企人员受伤，正在医院医治",
+   "heat": 0.59,
    "level": "高热",
    "n": 4,
-   "media": 4,
+   "media": 3,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.594,
+    "burst": 0.5,
+    "duration": 0.667,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    349995,
+    350124,
+    350163,
+    351024
+   ]
+  },
+  {
+   "label": "据报道三星正考虑对Rebellion进行3000亿韩元的股权投资",
+   "heat": 0.574,
+   "level": "高热",
+   "n": 4,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [
+    "BK0800"
+   ],
+   "factors": {
+    "coverage": 0.594,
+    "burst": 0.631,
+    "duration": 0.667,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    350357,
+    350432,
+    350434,
+    351025
+   ]
+  },
+  {
+   "label": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
+   "heat": 0.523,
+   "level": "高热",
+   "n": 3,
+   "media": 3,
    "cat": "综合",
    "sectors": [
     "BK0481",
     "BK0800"
    ],
    "factors": {
-    "coverage": 0.547,
-    "burst": 0.613,
+    "coverage": 0.512,
+    "burst": 0.315,
     "duration": 0.667,
-    "media": 1.0,
+    "media": 0.6,
     "social": null
    },
    "article_ids": [
-    348720,
-    349140,
-    349472,
-    349930
+    350038,
+    350373,
+    350832
    ]
   },
   {
-   "label": "厦门空港：翔安机场已具备投用条件 计划于2027年1月21日零时起投入运营",
-   "heat": 0.638,
+   "label": "伊朗军方称周一第四艘油轮在霍尔木兹海峡触雷。（法尔斯通讯社）",
+   "heat": 0.52,
    "level": "高热",
-   "n": 4,
-   "media": 3,
-   "cat": "交运物流",
-   "sectors": [
-    "BK1480"
-   ],
+   "n": 5,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [],
    "factors": {
-    "coverage": 0.547,
-    "burst": 0.613,
+    "coverage": 0.662,
+    "burst": 0.315,
     "duration": 0.667,
-    "media": 0.75,
+    "media": 0.4,
     "social": null
    },
    "article_ids": [
-    348831,
-    349149,
-    349539,
-    349564
-   ]
-  },
-  {
-   "label": "Anthropic早期投资方扬·塔林批AI实验室重利轻安全。（英国金融时报）",
-   "heat": 0.575,
-   "level": "高热",
-   "n": 3,
-   "media": 3,
-   "cat": "AI与大模型",
-   "sectors": [
-    "BK0800"
-   ],
-   "factors": {
-    "coverage": 0.471,
-    "burst": 0.774,
-    "duration": 0.333,
-    "media": 0.75,
-    "social": null
-   },
-   "article_ids": [
-    348864,
-    348868,
-    348901
-   ]
-  },
-  {
-   "label": "华升股份：终止发行股份及支付现金购买资产并募集配套资金暨关联交易事项并撤回申请文件",
-   "heat": 0.539,
-   "level": "高热",
-   "n": 4,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.547,
-    "burst": 0.774,
-    "duration": 0.333,
-    "media": 0.5,
-    "social": null
-   },
-   "article_ids": [
-    349549,
-    349609,
-    349730,
-    349861
-   ]
-  },
-  {
-   "label": "OpenAI据报第四季度几乎所有业务板块营收均未达标 企业产品目标落差达42%",
-   "heat": 0.517,
-   "level": "高热",
-   "n": 3,
-   "media": 2,
-   "cat": "AI与大模型",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.471,
-    "burst": 0.774,
-    "duration": 0.333,
-    "media": 0.5,
-    "social": null
-   },
-   "article_ids": [
-    348730,
-    348923,
-    348949
-   ]
-  },
-  {
-   "label": "追觅回应旗下多家公司股权冻结：正常司法程序，不直接影响日常经营",
-   "heat": 0.517,
-   "level": "高热",
-   "n": 3,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.471,
-    "burst": 0.774,
-    "duration": 0.333,
-    "media": 0.5,
-    "social": null
-   },
-   "article_ids": [
-    348836,
-    348926,
-    348944
-   ]
-  },
-  {
-   "label": "英国原子能管理局遭遇网络安全事件，微软相关服务受影响",
-   "heat": 0.517,
-   "level": "升温中",
-   "n": 3,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.471,
-    "burst": 0.774,
-    "duration": 0.333,
-    "media": 0.5,
-    "social": null
-   },
-   "article_ids": [
-    349209,
-    349223,
-    349227
+    349969,
+    350491,
+    350794,
+    351336,
+    351385
    ]
   }
  ]
