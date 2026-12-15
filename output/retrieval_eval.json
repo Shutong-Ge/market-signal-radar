@@ -2,46 +2,46 @@
  "summary": {
   "n_queries": 7,
   "top_k": 8,
-  "avg_jaccard": 0.347,
-  "avg_rank_diff": 1.17,
-  "avg_missed_by_bm25": 2.14,
-  "avg_missed_by_vector": 2.43,
-  "conclusion": "两路召回集平均重合度仅 35%；即便重合的文档，两路名次平均相差 1.17 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.14 篇最终进入 Top8 的文档；只用向量则漏掉 2.43 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.377,
+  "avg_rank_diff": 1.44,
+  "avg_missed_by_bm25": 2.29,
+  "avg_missed_by_vector": 2.57,
+  "conclusion": "两路召回集平均重合度仅 38%；即便重合的文档，两路名次平均相差 1.44 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.29 篇最终进入 Top8 的文档；只用向量则漏掉 2.57 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
    "query": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃",
-   "jaccard": 0.455,
-   "rank_diff": 1.0,
+   "jaccard": 0.333,
+   "rank_diff": 1.5,
    "missed_by_bm25": 2,
-   "missed_by_vector": 1,
+   "missed_by_vector": 2,
    "example_top1": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作"
   },
   {
    "type": "关键词式",
    "query": "国家 粮食 物资 储备 局向 甘肃",
    "jaccard": 0.333,
-   "rank_diff": 1.75,
-   "missed_by_bm25": 2,
+   "rank_diff": 2.5,
+   "missed_by_bm25": 3,
    "missed_by_vector": 2,
    "example_top1": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作"
   },
   {
    "type": "原标题式",
    "query": "国家统计局：1—11月全国网上商品和服务零售额187038亿",
-   "jaccard": 0.333,
-   "rank_diff": 1.0,
+   "jaccard": 0.455,
+   "rank_diff": 1.8,
    "missed_by_bm25": 2,
-   "missed_by_vector": 3,
+   "missed_by_vector": 2,
    "example_top1": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%"
   },
   {
    "type": "关键词式",
    "query": "国家统计局 全国 网上 商品 服务 零售额",
-   "jaccard": 0.333,
-   "rank_diff": 2.25,
-   "missed_by_bm25": 2,
+   "jaccard": 0.455,
+   "rank_diff": 1.6,
+   "missed_by_bm25": 1,
    "missed_by_vector": 2,
    "example_top1": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%"
   },
@@ -49,28 +49,28 @@
    "type": "去数字泛化",
    "query": "国家统计局：—月全国网上商品和服务零售额亿元，同比增长",
    "jaccard": 0.6,
-   "rank_diff": 1.0,
+   "rank_diff": 1.33,
    "missed_by_bm25": 2,
    "missed_by_vector": 1,
    "example_top1": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%"
   },
   {
    "type": "原标题式",
-   "query": "为应对低温雨雪冰冻天气，武汉市下周实行弹性上下学",
+   "query": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实",
    "jaccard": 0.231,
    "rank_diff": 0.67,
    "missed_by_bm25": 3,
-   "missed_by_vector": 3,
-   "example_top1": "为应对低温雨雪冰冻天气，武汉市下周实行弹性上下学"
+   "missed_by_vector": 4,
+   "example_top1": "“两个战略”并列突出有何深意"
   },
   {
    "type": "关键词式",
-   "query": "应对 低温 雨雪 冰冻 天气 武汉市",
-   "jaccard": 0.143,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 2,
+   "query": "国家统计局 实施 扩大内需 战略 就业 优先",
+   "jaccard": 0.231,
+   "rank_diff": 0.67,
+   "missed_by_bm25": 3,
    "missed_by_vector": 5,
-   "example_top1": "为应对低温雨雪冰冻天气，武汉市下周实行弹性上下学"
+   "example_top1": "“两个战略”并列突出有何深意"
   }
  ]
 }
