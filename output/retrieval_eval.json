@@ -1,12 +1,12 @@
 {
  "summary": {
-  "n_queries": 7,
+  "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.341,
-  "avg_rank_diff": 1.0,
-  "avg_missed_by_bm25": 2.14,
-  "avg_missed_by_vector": 2.71,
-  "conclusion": "两路召回集平均重合度仅 34%；即便重合的文档，两路名次平均相差 1.0 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.14 篇最终进入 Top8 的文档；只用向量则漏掉 2.71 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.314,
+  "avg_rank_diff": 0.93,
+  "avg_missed_by_bm25": 2.38,
+  "avg_missed_by_vector": 3.25,
+  "conclusion": "两路召回集平均重合度仅 31%；即便重合的文档，两路名次平均相差 0.93 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.38 篇最终进入 Top8 的文档；只用向量则漏掉 3.25 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
@@ -42,35 +42,44 @@
    "jaccard": 0.067,
    "rank_diff": 0.0,
    "missed_by_bm25": 4,
-   "missed_by_vector": 4,
+   "missed_by_vector": 5,
    "example_top1": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策"
   },
   {
    "type": "关键词式",
    "query": "国家统计局 实施 扩大内需 战略 就业 优先",
-   "jaccard": 0.143,
-   "rank_diff": 0.0,
-   "missed_by_bm25": 4,
+   "jaccard": 0.231,
+   "rank_diff": 0.67,
+   "missed_by_bm25": 3,
    "missed_by_vector": 5,
    "example_top1": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策"
   },
   {
    "type": "原标题式",
-   "query": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃",
+   "query": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪",
    "jaccard": 0.333,
-   "rank_diff": 0.5,
+   "rank_diff": 1.0,
    "missed_by_bm25": 3,
-   "missed_by_vector": 1,
-   "example_top1": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作"
+   "missed_by_vector": 3,
+   "example_top1": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高"
   },
   {
    "type": "关键词式",
-   "query": "国家 粮食 物资 储备 局向 甘肃",
-   "jaccard": 0.333,
-   "rank_diff": 1.75,
-   "missed_by_bm25": 1,
+   "query": "隔夜 要闻 美股 收跌 油价 下跌",
+   "jaccard": 0.143,
+   "rank_diff": 0.0,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 4,
+   "example_top1": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "月日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破",
+   "jaccard": 0.231,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 3,
    "missed_by_vector": 3,
-   "example_top1": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作"
+   "example_top1": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高"
   }
  ]
 }
