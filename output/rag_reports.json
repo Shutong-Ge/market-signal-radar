@@ -1,112 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 46,
+ "n_clusters": 44,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 3.9,
+ "elapsed": 5.6,
  "reports": [
   {
-   "key": "a08b1222382f6f22",
-   "label": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作",
-   "cached": false,
-   "sections": {
-    "事件概述": "「国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.783（爆点），所属板块类目：综合。",
-    "关键信息": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害；财政部、应急管理部紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作；应急管理部调派中央企业工程救援力量 驰援甘肃会宁地震抢险救援",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214883",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "财政部、应急管理部紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermr4433865.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "应急管理部调派中央企业工程救援力量 驰援甘肃会宁地震抢险救援",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkecckn7816464.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "一方有难八方支援！会宁5.8级地震，捐赠清单：现金超2600万元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeeevx2138602.shtml",
-     "rrf": 0.02991,
-     "bm25_rank": 10,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "甘肃会宁5.8级地震已造成62人遇难",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkeaxae4042451.shtml",
-     "rrf": 0.02947,
-     "bm25_rank": 5,
-     "vec_rank": 11
-    },
-    {
-     "n": 6,
-     "title": "新东方、东方甄选联合捐赠100万元物资，驰援甘肃会宁灾区",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeermp2618333.shtml",
-     "rrf": 0.02941,
-     "bm25_rank": 8,
-     "vec_rank": 8
-    },
-    {
-     "n": 7,
-     "title": "谷雨紧急采购保暖物资驰援甘肃会宁震区",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749454.shtml",
-     "rrf": 0.02908,
-     "bm25_rank": 13,
-     "vec_rank": 5
-    },
-    {
-     "n": 8,
-     "title": "甘肃会宁5.8级地震震中附近活动断层分布图出炉",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefsxf2038328.shtml",
-     "rrf": 0.02903,
-     "bm25_rank": 3,
-     "vec_rank": 16
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "d00ed71fb3dc2ae2",
+   "key": "b7f25e85219c56f2",
    "label": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%",
    "cached": false,
    "sections": {
-    "事件概述": "「国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%」由 11 篇报道聚合而成，覆盖 4 家媒体，热度 0.758（爆点），所属板块类目：宏观政策。",
+    "事件概述": "「国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%」由 12 篇报道聚合而成，覆盖 4 家媒体，热度 0.852（爆点），所属板块类目：宏观政策。",
     "关键信息": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%；国家统计局：1—11月份社会消费品零售总额增长1.0%；国家统计局：1—11月份烟酒类零售总额同比增长11.2%",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -171,8 +77,8 @@
      "title": "国家统计局：前11个月限额以上单位可穿戴智能设备零售额同比增长超过60%",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermu7481195.shtml",
-     "rrf": 0.02857,
-     "bm25_rank": 10,
+     "rrf": 0.02837,
+     "bm25_rank": 11,
      "vec_rank": 10
     },
     {
@@ -180,9 +86,9 @@
      "title": "国家统计局：11月份我国工业机器人产量同比增长17.2%",
      "media": "中新网",
      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748802.shtml",
-     "rrf": 0.02748,
-     "bm25_rank": 9,
-     "vec_rank": 17
+     "rrf": 0.02744,
+     "bm25_rank": 10,
+     "vec_rank": 16
     }
    ],
    "degraded": 1,
@@ -196,12 +102,12 @@
    "elapsed": 0.0
   },
   {
-   "key": "5169bfa4c2c8a5a6",
+   "key": "4cb88809f8869bbf",
    "label": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策",
    "cached": false,
    "sections": {
-    "事件概述": "「国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策」由 12 篇报道聚合而成，覆盖 3 家媒体，热度 0.703（爆点），所属板块类目：宏观政策。",
-    "关键信息": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策；中央财办有关负责同志：今年会议首次在财政政策、货币政策后单独强调就业优先政策；适度加力、结构优化 提高宏观政策实施效能",
+    "事件概述": "「国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.796（爆点），所属板块类目：宏观政策。",
+    "关键信息": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策；适度加力、结构优化 提高宏观政策实施效能；时报论坛丨财政“有效”不在多花钱而在花对钱",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -217,263 +123,357 @@
     },
     {
      "n": 2,
-     "title": "中央财办有关负责同志：今年会议首次在财政政策、货币政策后单独强调就业优先政策",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214784",
-     "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
      "title": "适度加力、结构优化 提高宏观政策实施效能",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeeevt2665021.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "明年实施积极有为的宏观政策，“积极有为”体现在哪些方面？中央财办解读",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-14/doc-inkeawzz1719023.shtml",
-     "rrf": 0.03083,
-     "bm25_rank": 2,
-     "vec_rank": 8
-    },
-    {
-     "n": 5,
-     "title": "时报论坛丨财政“有效”不在多花钱而在花对钱",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeemcw7515720.shtml",
-     "rrf": 0.02586,
-     "bm25_rank": 9,
-     "vec_rank": 28
-    },
-    {
-     "n": 6,
-     "title": "沪市公司响应中央经济工作会议部署：消费、基建、外贸谋新局",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-14/doc-inkeasuh4036747.shtml",
-     "rrf": 0.01562,
-     "bm25_rank": null,
-     "vec_rank": 4
-    },
-    {
-     "n": 7,
-     "title": "BP公布新版战略，计划重启股票回购",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefxfk1397733.shtml",
-     "rrf": 0.01538,
-     "bm25_rank": 5,
-     "vec_rank": null
-    },
-    {
-     "n": 8,
-     "title": "一财社论：稳就业惠民生让发展成果可感可及",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-15/doc-inkefsxn1454125.shtml",
-     "rrf": 0.01538,
-     "bm25_rank": null,
-     "vec_rank": 5
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 4,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "634c04a41d4f958c",
-   "label": "中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股市稳",
-   "cached": false,
-   "sections": {
-    "事件概述": "「中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股市稳」由 12 篇报道聚合而成，覆盖 2 家媒体，热度 0.68（爆点），所属板块类目：综合。",
-    "关键信息": "中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动；中央财办：合力营造股市稳定的良好环境；中央财办有关负责同志：加力发挥“国家队”稳市作用，充分发挥中央汇金公司类“平准基",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkeaxai3018749.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "中央财办：合力营造股市稳定的良好环境",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkecckm2307925.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "中央财办有关负责同志：加力发挥“国家队”稳市作用，充分发挥中央汇金公司类“平准基金”功能",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214782",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
+     "title": "时报论坛丨财政“有效”不在多花钱而在花对钱",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeemcw7515720.shtml",
+     "rrf": 0.02721,
+     "bm25_rank": 8,
+     "vec_rank": 20
     },
     {
      "n": 4,
-     "title": "和谐汇一林鹏：政策兼顾稳增长与促转型 资本市场或迎结构性利好",
+     "title": "陕西发布就业补助资金管理实施办法",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefsxn1441555.shtml",
-     "rrf": 0.02985,
-     "bm25_rank": 7,
-     "vec_rank": 7
+     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeimhm1871142.shtml",
+     "rrf": 0.02675,
+     "bm25_rank": 5,
+     "vec_rank": 28
     },
     {
      "n": 5,
-     "title": "中央财办有关负责同志：依法加强大企业拖欠中小企业账款、平台过高抽成和强制压价等问题治理",
+     "title": "读懂“稳就业”释放的民生信号（财米油盐）",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermt2100599.shtml",
+     "rrf": 0.02343,
+     "bm25_rank": 29,
+     "vec_rank": 22
+    },
+    {
+     "n": 6,
+     "title": "新闻发布会 | “十五五”期间陕西全链发力做强农业重点产业链",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-15/doc-inkeermt2120099.shtml",
+     "rrf": 0.01587,
+     "bm25_rank": 3,
+     "vec_rank": null
+    },
+    {
+     "n": 7,
+     "title": "一财社论：稳就业惠民生让发展成果可感可及",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-15/doc-inkefsxn1454125.shtml",
+     "rrf": 0.01587,
+     "bm25_rank": null,
+     "vec_rank": 3
+    },
+    {
+     "n": 8,
+     "title": "BP公布新版战略，计划重启股票回购",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefxfk1397733.shtml",
+     "rrf": 0.01562,
+     "bm25_rank": 4,
+     "vec_rank": null
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策",
+    "bm25_only": 4,
+    "vec_only": 1,
+    "both": 2,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "b0fa1327073b6927",
+   "label": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作",
+   "cached": false,
+   "sections": {
+    "事件概述": "「国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作」由 12 篇报道聚合而成，覆盖 3 家媒体，热度 0.674（爆点），所属板块类目：综合。",
+    "关键信息": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害；财政部、应急管理部紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作；应急管理部调派中央企业工程救援力量 驰援甘肃会宁地震抢险救援",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214791",
-     "rrf": 0.02885,
-     "bm25_rank": 13,
+     "url": "https://wallstreetcn.com/livenews/3214883",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "财政部、应急管理部紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermr4433865.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "应急管理部调派中央企业工程救援力量 驰援甘肃会宁地震抢险救援",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkecckn7816464.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "视频丨超40万件生活类救灾物资汇聚会宁 记者探访保障仓库",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeirqq1219978.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 5,
+     "title": "一方有难八方支援！会宁5.8级地震，捐赠清单：现金超2600万元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeeevx2138602.shtml",
+     "rrf": 0.02964,
+     "bm25_rank": 9,
      "vec_rank": 6
     },
     {
      "n": 6,
-     "title": "中央财办有关负责同志：房地产发展新模式相关制度政策文件已全部出齐",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214793",
-     "rrf": 0.02861,
-     "bm25_rank": 4,
-     "vec_rank": 17
+     "title": "新东方、东方甄选联合捐赠100万元物资，驰援甘肃会宁灾区",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeermp2618333.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 7,
+     "vec_rank": 9
     },
     {
      "n": 7,
-     "title": "中国证监会：全力守护资本市场安全稳定大局",
+     "title": "甘肃会宁5.8级地震震中附近活动断层分布图出炉",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkecisi2326083.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefsxf2038328.shtml",
+     "rrf": 0.02939,
+     "bm25_rank": 3,
+     "vec_rank": 14
+    },
+    {
+     "n": 8,
+     "title": "截至12月16日上午10时，甘肃国库部门累计向会宁拨付抗震救灾资金6500万元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeimhn6933192.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 15,
+     "vec_rank": 3
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害",
+    "bm25_only": 2,
+    "vec_only": 2,
+    "both": 4,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "42969a8eb671045a",
+   "label": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高官再",
+   "cached": false,
+   "sections": {
+    "事件概述": "「12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高官再」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.658（爆点），所属板块类目：半导体。",
+    "关键信息": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰；12月16日外盘头条：英伟达股价自高位腰斩 OpenAI呼吁出台联邦层面AI监管；12月15日隔夜要闻：伊朗将组建经济安全委员会以应对封锁 甲骨文财报超预期 谷歌",
+    "市场影响": "关联板块代码：BK1161。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高官再接触",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehqax9243934.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "12月16日外盘头条：英伟达股价自高位腰斩 OpenAI呼吁出台联邦层面AI监管 大众薪酬谈判破裂",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehiuz9339332.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "12月15日隔夜要闻：伊朗将组建经济安全委员会以应对封锁 甲骨文财报超预期 谷歌进军消费级AI智能体市场",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecypx4454472.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 5,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "大众薪酬谈判破裂，1月工会罢工风险上升",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-16/doc-inkefxfe7275494.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
+     "vec_rank": 5
+    },
+    {
+     "n": 5,
+     "title": "美国股市：标普500指数收跌 市场关注通胀数据 甲骨文盘后上涨",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeeevt2645855.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 7,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "美国债市：国债上涨 甲骨文公布业绩前美股下跌刺激避险需求",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeeevt2635629.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 9,
+     "vec_rank": 8
+    },
+    {
+     "n": 7,
+     "title": "美国债市：普京言论引发美股下跌 短期国债守住涨幅",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehiuz9342852.shtml",
+     "rrf": 0.02879,
+     "bm25_rank": 8,
+     "vec_rank": 11
+    },
+    {
+     "n": 8,
+     "title": "12月15日收盘：标普500指数反弹未能持续，科技股与银行股拖累美股",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecyqa7623974.shtml",
+     "rrf": 0.02831,
+     "bm25_rank": 6,
+     "vec_rank": 16
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "b4e316d7aadecd86",
+   "label": "上证指数开盘报3615.52点，跌0.47%。 深证成指开盘报10690.60点",
+   "cached": false,
+   "sections": {
+    "事件概述": "「上证指数开盘报3615.52点，跌0.47%。 深证成指开盘报10690.60点」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.589（高热），所属板块类目：金融市场。",
+    "关键信息": "上证指数开盘报3615.52点，跌0.47%。 深证成指开盘报10690.60点；日韩股市低开 韩国综合股价指数开盘下跌0.5%；A股开盘：超3900只个股飘绿，三大指数集体低开",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "上证指数开盘报3615.52点，跌0.47%。 深证成指开盘报10690.60点",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3215244",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "日韩股市低开 韩国综合股价指数开盘下跌0.5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeemcw7459786.shtml",
+     "rrf": 0.02976,
+     "bm25_rank": 3,
+     "vec_rank": 12
+    },
+    {
+     "n": 3,
+     "title": "A股开盘：超3900只个股飘绿，三大指数集体低开",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748756.shtml",
+     "rrf": 0.02924,
+     "bm25_rank": 6,
+     "vec_rank": 11
+    },
+    {
+     "n": 4,
+     "title": "今天A股，有点反常",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-16/doc-inkeimhn6935623.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 10,
+     "vec_rank": 7
+    },
+    {
+     "n": 5,
+     "title": "尾盘异动！603040，直线封涨停！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeimhs1225574.shtml",
+     "rrf": 0.02895,
+     "bm25_rank": 2,
+     "vec_rank": 18
+    },
+    {
+     "n": 6,
+     "title": "牛市早报｜国家统计局：11月社零同比增长0.5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkehqav1883446.shtml",
+     "rrf": 0.02847,
+     "bm25_rank": 21,
+     "vec_rank": 2
+    },
+    {
+     "n": 7,
+     "title": "中证转债指数开盘下跌0.18%。微导转债、联瑞转债、声迅转债、鼎龙转债、澳弘转债",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3215250",
      "rrf": 0.02837,
      "bm25_rank": 11,
      "vec_rank": 10
     },
     {
      "n": 8,
-     "title": "管涛：财政金融协同促内需，钱将流向哪里？四个方向被重点“点名”",
+     "title": "开盘：经历一周下跌后 三大股指高开",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/stockzmt/2026-12-16/doc-inkehukt1867447.shtml",
-     "rrf": 0.02804,
-     "bm25_rank": 5,
-     "vec_rank": 19
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "中央财办：要优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动",
-    "bm25_only": 2,
-    "vec_only": 1,
-    "both": 4,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "a84de7227cfb3876",
-   "label": "中国1至11月社会融资规模增量 302100亿人民币，前值 286100亿人民币",
-   "cached": false,
-   "sections": {
-    "事件概述": "「中国1至11月社会融资规模增量 302100亿人民币，前值 286100亿人民币」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.655（高热），所属板块类目：宏观政策。",
-    "关键信息": "中国1至11月社会融资规模增量 302100亿人民币，前值 286100亿人民币；央行：前十一个月人民币贷款增加11.64万亿元 11月末M2同比增长7.1%；（经济观察）中国民企发债规模走高 企业积蓄发展动力",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "中国1至11月社会融资规模增量 302100亿人民币，前值 286100亿人民币",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214771",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "央行：前十一个月人民币贷款增加11.64万亿元 11月末M2同比增长7.1%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-14/doc-inkeawzz1711012.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "（经济观察）中国民企发债规模走高 企业积蓄发展动力",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749328.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 3,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecisf4665154.shtml",
+     "rrf": 0.02831,
+     "bm25_rank": 16,
      "vec_rank": 6
-    },
-    {
-     "n": 4,
-     "title": "11月末社融增速7% 民企债券融资规模增长较快",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkecuhc2255229.shtml",
-     "rrf": 0.02957,
-     "bm25_rank": 13,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "【中国央行：前十一个月人民币存款增加23.03万亿元】11月末，本外币存款余额3",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214779",
-     "rrf": 0.02942,
-     "bm25_rank": 9,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "中国11月社会消费品零售总额同比 0.5%，前值 0.4%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3215273",
-     "rrf": 0.02932,
-     "bm25_rank": 4,
-     "vec_rank": 13
-    },
-    {
-     "n": 7,
-     "title": "融信中国11月合约销售额1.926亿元人民币，1-11月累计合约销售额22.7亿",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3214849",
-     "rrf": 0.02924,
-     "bm25_rank": 6,
-     "vec_rank": 11
-    },
-    {
-     "n": 8,
-     "title": "中国11月规模以上工业增加值同比 4.6%，前值 4.8%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3215270",
-     "rrf": 0.0289,
-     "bm25_rank": 5,
-     "vec_rank": 14
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "中国1至11月社会融资规模增量 302100亿人民币，前值 286100亿人民币",
+    "query": "上证指数开盘报3615.52点，跌0.47%。 深证成指开盘报10690.60点",
     "bm25_only": 3,
-    "vec_only": 2,
-    "both": 3,
-    "neither_topk": 0
+    "vec_only": 3,
+    "both": 1,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }
