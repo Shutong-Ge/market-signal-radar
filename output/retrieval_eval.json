@@ -2,11 +2,11 @@
  "summary": {
   "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.372,
-  "avg_rank_diff": 1.12,
+  "avg_jaccard": 0.373,
+  "avg_rank_diff": 1.37,
   "avg_missed_by_bm25": 2.5,
-  "avg_missed_by_vector": 2.38,
-  "conclusion": "两路召回集平均重合度仅 37%；即便重合的文档，两路名次平均相差 1.12 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.5 篇最终进入 Top8 的文档；只用向量则漏掉 2.38 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_missed_by_vector": 2.25,
+  "conclusion": "两路召回集平均重合度仅 37%；即便重合的文档，两路名次平均相差 1.37 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.5 篇最终进入 Top8 的文档；只用向量则漏掉 2.25 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
@@ -22,64 +22,64 @@
    "type": "关键词式",
    "query": "财经 早报 最新 一轮 融资 完成",
    "jaccard": 0.143,
-   "rank_diff": 0.0,
+   "rank_diff": 0.5,
    "missed_by_bm25": 6,
    "missed_by_vector": 3,
    "example_top1": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金入市丨202"
   },
   {
    "type": "原标题式",
-   "query": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶",
-   "jaccard": 0.333,
-   "rank_diff": 1.25,
-   "missed_by_bm25": 1,
+   "query": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘",
+   "jaccard": 0.231,
+   "rank_diff": 1.33,
+   "missed_by_bm25": 3,
    "missed_by_vector": 3,
-   "example_top1": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超"
+   "example_top1": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点"
   },
   {
    "type": "关键词式",
-   "query": "商品 期货 开盘 原油 主力 合约",
-   "jaccard": 0.778,
-   "rank_diff": 1.0,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 1,
-   "example_top1": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超"
+   "query": "上证指数 开盘 深证 成指 开盘",
+   "jaccard": 0.333,
+   "rank_diff": 2.0,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 2,
+   "example_top1": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点"
   },
   {
    "type": "去数字泛化",
-   "query": "商品期货开盘，原油主力合约涨超，燃料油涨超，BR橡胶、LU燃",
-   "jaccard": 0.455,
-   "rank_diff": 1.8,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超"
+   "query": "上证指数开盘报点，涨。 深证成指开盘报点",
+   "jaccard": 0.333,
+   "rank_diff": 2.0,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 3,
+   "example_top1": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点"
   },
   {
    "type": "原标题式",
-   "query": "德国DAX 30指数初步收跌1.41%，报24786.33点",
-   "jaccard": 0.333,
-   "rank_diff": 0.75,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 2,
-   "example_top1": "德国DAX 30指数初步收跌1.41%，报24786.33点。 法国股指初步收跌"
+   "query": "Anthropic拟融资170亿美元购买英伟达芯片，5000",
+   "jaccard": 0.6,
+   "rank_diff": 0.83,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交"
   },
   {
    "type": "关键词式",
-   "query": "德国 指数 初步 收跌 法国 股指",
-   "jaccard": 0.455,
-   "rank_diff": 1.2,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 2,
-   "example_top1": "德国DAX 30指数初步收跌1.41%，报24786.33点。 法国股指初步收跌"
+   "query": "融资 亿美元 购买 伟达 芯片 亿美元",
+   "jaccard": 0.6,
+   "rank_diff": 1.33,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交"
   },
   {
    "type": "去数字泛化",
-   "query": "德国DAX 指数初步收跌，报点。 法国股指初步收跌",
-   "jaccard": 0.333,
+   "query": "Anthropic拟融资亿美元购买英伟达芯片，亿美元AI融资",
+   "jaccard": 0.6,
    "rank_diff": 1.0,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 3,
-   "example_top1": "德国DAX 30指数初步收跌1.41%，报24786.33点。 法国股指初步收跌"
+   "missed_by_bm25": 1,
+   "missed_by_vector": 1,
+   "example_top1": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交"
   }
  ]
 }
