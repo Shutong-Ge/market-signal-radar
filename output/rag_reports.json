@@ -1,394 +1,206 @@
 {
  "engine": "template(降级)",
- "n_clusters": 56,
+ "n_clusters": 58,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.5,
+ "elapsed": 4.4,
  "reports": [
   {
-   "key": "e33283ca4b5fa5c8",
-   "label": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%",
+   "key": "07e7e78395ea5277",
+   "label": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金入市丨2026年",
    "cached": false,
    "sections": {
-    "事件概述": "「国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%」由 12 篇报道聚合而成，覆盖 4 家媒体，热度 0.852（爆点），所属板块类目：宏观政策。",
-    "关键信息": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%；国家统计局：1—11月份社会消费品零售总额增长1.0%；国家统计局：1—11月份烟酒类零售总额同比增长11.2%",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermp2571217.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "国家统计局：1—11月份社会消费品零售总额增长1.0%",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748784.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "国家统计局：1—11月份烟酒类零售总额同比增长11.2%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612153955598130.html",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "11月国民经济“成绩单”出炉",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermr4364676.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "国家统计局：11月全国服务业生产指数同比增长4.3％",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermp2578631.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 5,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "前11个月，旅游类服务零售额增长超10%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-15/doc-inkefnrf4445435.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 7,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "国家统计局：前11个月限额以上单位可穿戴智能设备零售额同比增长超过60%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermu7481195.shtml",
-     "rrf": 0.02837,
-     "bm25_rank": 11,
-     "vec_rank": 10
-    },
-    {
-     "n": 8,
-     "title": "国家统计局：前11月在线教育、远程医疗等新服务模式加速发展 即时配送平台交易额同比增长17.1%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermr4429100.shtml",
-     "rrf": 0.02736,
-     "bm25_rank": 19,
-     "vec_rank": 8
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "国家统计局：1—11月全国网上商品和服务零售额187038亿元，同比增长3.4%",
-    "bm25_only": 0,
-    "vec_only": 1,
-    "both": 6,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "0137c80fee1eb54b",
-   "label": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策",
-   "cached": false,
-   "sections": {
-    "事件概述": "「国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.81（爆点），所属板块类目：宏观政策。",
-    "关键信息": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策；适度加力、结构优化 提高宏观政策实施效能；定了！明年上调！",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3215283",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "适度加力、结构优化 提高宏观政策实施效能",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeeevt2665021.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "定了！明年上调！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeivwh6889675.shtml",
-     "rrf": 0.02996,
-     "bm25_rank": 3,
-     "vec_rank": 11
-    },
-    {
-     "n": 4,
-     "title": "黄强在长春调研",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkekaeq1025709.shtml",
-     "rrf": 0.02996,
-     "bm25_rank": 11,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "时报论坛丨财政“有效”不在多花钱而在花对钱",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeemcw7515720.shtml",
-     "rrf": 0.02663,
-     "bm25_rank": 10,
-     "vec_rank": 21
-    },
-    {
-     "n": 6,
-     "title": "陕西发布就业补助资金管理实施办法",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeimhm1871142.shtml",
-     "rrf": 0.02639,
-     "bm25_rank": 6,
-     "vec_rank": 29
-    },
-    {
-     "n": 7,
-     "title": "新闻发布会 | “十五五”期间陕西全链发力做强农业重点产业链",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-15/doc-inkeermt2120099.shtml",
-     "rrf": 0.01562,
-     "bm25_rank": 4,
-     "vec_rank": null
-    },
-    {
-     "n": 8,
-     "title": "一财社论：稳就业惠民生让发展成果可感可及",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-15/doc-inkefsxn1454125.shtml",
-     "rrf": 0.01562,
-     "bm25_rank": null,
-     "vec_rank": 4
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "国家统计局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策",
-    "bm25_only": 3,
-    "vec_only": 2,
-    "both": 2,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "e7eca258364294dd",
-   "label": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高官再",
-   "cached": false,
-   "sections": {
-    "事件概述": "「12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高官再」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.745（爆点），所属板块类目：半导体。",
-    "关键信息": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰；12月16日外盘头条：英伟达股价自高位腰斩 OpenAI呼吁出台联邦层面AI监管；12月15日隔夜要闻：伊朗将组建经济安全委员会以应对封锁 甲骨文财报超预期 谷歌",
+    "事件概述": "「财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金入市丨2026年」由 27 篇报道聚合而成，覆盖 3 家媒体，热度 0.827（爆点），所属板块类目：半导体。",
+    "关键信息": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金；四大证券报头版头条内容精华摘要_2026年12月17日_财经新闻；沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
     "市场影响": "关联板块代码：BK1161。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰会期间美俄高官再接触",
+     "title": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金入市丨2026年12月17日",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehqax9243934.shtml",
+     "url": "https://finance.sina.com.cn/stock/y/2026-12-17/doc-inkekxit1563452.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "12月16日外盘头条：英伟达股价自高位腰斩 OpenAI呼吁出台联邦层面AI监管 大众薪酬谈判破裂",
+     "title": "四大证券报头版头条内容精华摘要_2026年12月17日_财经新闻",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehiuz9339332.shtml",
+     "url": "https://finance.sina.com.cn/stock/y/2026-12-17/doc-inkektai7451791.shtml",
      "rrf": 0.032,
      "bm25_rank": 2,
      "vec_rank": 3
     },
     {
      "n": 3,
-     "title": "12月15日隔夜要闻：伊朗将组建经济安全委员会以应对封锁 甲骨文财报超预期 谷歌进军消费级AI智能体市场",
+     "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecypx4454472.shtml",
-     "rrf": 0.03151,
-     "bm25_rank": 5,
+     "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-17/doc-inkekszw6582887.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "大众薪酬谈判破裂，1月工会罢工风险上升",
+     "title": "财经早报丨资金大出逃加密货币 全球半导体设备销售额有望创新高丨2026年12月16日",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-16/doc-inkefxfe7275494.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "美国股市：标普500指数收跌 市场关注通胀数据 甲骨文盘后上涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeeevt2645855.shtml",
-     "rrf": 0.02991,
-     "bm25_rank": 10,
+     "url": "https://finance.sina.com.cn/stock/y/2026-12-16/doc-inkehqav1884640.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
      "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "美国债市：国债上涨 甲骨文公布业绩前美股下跌刺激避险需求",
+     "n": 5,
+     "title": "融资榜丨居同类基金首位！创业板ETF汇添富（159247）融资净买入103.6万元",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeeevt2635629.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 9,
-     "vec_rank": 8
+     "url": "https://finance.sina.com.cn/china/2026-12-16/doc-inkehukv9260166.shtml",
+     "rrf": 0.02516,
+     "bm25_rank": 19,
+     "vec_rank": 20
+    },
+    {
+     "n": 6,
+     "title": "融资榜丨居同类基金首位！黄金股ETF永赢（517520）融资净买入712.4万元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/china/2026-12-16/doc-inkehuku7022251.shtml",
+     "rrf": 0.02506,
+     "bm25_rank": 24,
+     "vec_rank": 16
     },
     {
      "n": 7,
-     "title": "美国债市：普京言论引发美股下跌 短期国债守住涨幅",
+     "title": "融资榜丨居同类基金首位！港股科技ETF国泰（513020）融资净买入464.0万元",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehiuz9342852.shtml",
-     "rrf": 0.02901,
-     "bm25_rank": 7,
-     "vec_rank": 11
+     "url": "https://finance.sina.com.cn/china/2026-12-16/doc-inkehukt1856985.shtml",
+     "rrf": 0.02261,
+     "bm25_rank": 27,
+     "vec_rank": 30
     },
     {
      "n": 8,
-     "title": "12月15日收盘：标普500指数反弹未能持续，科技股与银行股拖累美股",
+     "title": "中信建投期货：12月16日黑色系早报",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkecyqa7623974.shtml",
-     "rrf": 0.02831,
-     "bm25_rank": 6,
-     "vec_rank": 16
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehuky1243186.shtml",
+     "rrf": 0.01562,
+     "bm25_rank": 4,
+     "vec_rank": null
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "12月16日隔夜要闻：美股收跌 油价下跌 甲骨文大涨 大众薪酬谈判破裂 G20峰",
-    "bm25_only": 2,
-    "vec_only": 2,
+    "query": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金",
+    "bm25_only": 1,
+    "vec_only": 0,
     "both": 4,
-    "neither_topk": 0
+    "neither_topk": 3
    },
    "elapsed": 0.0
   },
   {
-   "key": "7b768fa8ebe6badb",
-   "label": "截至12月16日上午10时，甘肃国库部门累计向会宁拨付抗震救灾资金6500万元",
+   "key": "82ad9edfb8f6c91f",
+   "label": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
    "cached": false,
    "sections": {
-    "事件概述": "「截至12月16日上午10时，甘肃国库部门累计向会宁拨付抗震救灾资金6500万元」由 13 篇报道聚合而成，覆盖 2 家媒体，热度 0.715（爆点），所属板块类目：综合。",
-    "关键信息": "截至12月16日上午10时，甘肃国库部门累计向会宁拨付抗震救灾资金6500万元；甘肃省总工会紧急拨付200万元支援抗震救灾；财政部、应急管理部紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.674（爆点），所属板块类目：大宗与能化。",
+    "关键信息": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超；开盘|国内期货主力合约涨跌不一，燃料油跌超3%；原油系期货主力合约涨幅持续扩大",
+    "市场影响": "关联板块代码：BK1361。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "截至12月16日上午10时，甘肃国库部门累计向会宁拨付抗震救灾资金6500万元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeimhn6933192.shtml",
+     "title": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216532",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "甘肃省总工会紧急拨付200万元支援抗震救灾",
+     "title": "开盘|国内期货主力合约涨跌不一，燃料油跌超3%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkecypv2743151.shtml",
-     "rrf": 0.032,
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehuku6971702.shtml",
+     "rrf": 0.03226,
      "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "财政部、应急管理部紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeermr4433865.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 3,
      "vec_rank": 2
     },
     {
+     "n": 3,
+     "title": "原油系期货主力合约涨幅持续扩大",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173957782976.html",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
      "n": 4,
-     "title": "一方有难八方支援！会宁5.8级地震，捐赠清单：现金超2600万元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeeevx2138602.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
-     "vec_rank": 4
+     "title": "国内部分商品期货夜盘收盘 主力合约涨跌相间",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612153956128386.html",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
+     "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "新东方、东方甄选联合捐赠100万元物资，驰援甘肃会宁灾区",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeermp2618333.shtml",
-     "rrf": 0.03031,
+     "title": "多晶硅期货主力合约涨超7%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612163956710186.html",
+     "rrf": 0.02988,
      "bm25_rank": 5,
-     "vec_rank": 7
+     "vec_rank": 9
     },
     {
      "n": 6,
-     "title": "【新闻快报】甘肃省慈善联合总会已收到爱心捐赠超2400万元",
+     "title": "收评：主力合约涨跌不一 红枣、苹果跌超3%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkehukt1885405.shtml",
-     "rrf": 0.02896,
-     "bm25_rank": 4,
-     "vec_rank": 15
+     "url": "https://finance.sina.com.cn/money/future/2026-12-15/doc-inkeezzp2094619.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 6,
+     "vec_rank": 8
     },
     {
      "n": 7,
-     "title": "甘肃向全社会发起抗震救灾支援倡议",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefsxf2053524.shtml",
-     "rrf": 0.02837,
-     "bm25_rank": 10,
-     "vec_rank": 11
+     "title": "能化期货大爆发 乙二醇、甲醇、纯苯期货触及涨停",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173957796143.html",
+     "rrf": 0.02971,
+     "bm25_rank": 11,
+     "vec_rank": 4
     },
     {
      "n": 8,
-     "title": "会宁已全部恢复供电",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefnrf4442060.shtml",
-     "rrf": 0.02819,
+     "title": "能化板块期货持续走强 沥青期货主力合约日内大涨6%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173957795798.html",
+     "rrf": 0.02942,
      "bm25_rank": 9,
-     "vec_rank": 13
+     "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "截至12月16日上午10时，甘肃国库部门累计向会宁拨付抗震救灾资金6500万元",
+    "query": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
     "bm25_only": 1,
-    "vec_only": 0,
+    "vec_only": 2,
     "both": 5,
-    "neither_topk": 2
+    "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "315f0aaeac078c7c",
+   "key": "3c7f0d3225f44756",
    "label": "德国DAX 30指数初步收跌1.41%，报24786.33点。 法国股指初步收跌",
    "cached": false,
    "sections": {
-    "事件概述": "「德国DAX 30指数初步收跌1.41%，报24786.33点。 法国股指初步收跌」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.619（爆点），所属板块类目：综合。",
+    "事件概述": "「德国DAX 30指数初步收跌1.41%，报24786.33点。 法国股指初步收跌」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.638（爆点），所属板块类目：综合。",
     "关键信息": "德国DAX 30指数初步收跌1.41%，报24786.33点。 法国股指初步收跌；欧洲STOXX 600指数初步收跌0.91%，报628.92点。 欧元STOXX；欧洲主要股指集体收跌 德国DAX30指数跌1.12%",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -435,8 +247,8 @@
      "title": "道琼斯指数年内收益转负",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxff9493359.shtml",
-     "rrf": 0.02985,
-     "bm25_rank": 7,
+     "rrf": 0.02963,
+     "bm25_rank": 8,
      "vec_rank": 7
     },
     {
@@ -444,36 +256,224 @@
      "title": "欧元区经济活动放缓 德法两大经济体表现不及预期",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3216180",
-     "rrf": 0.02801,
+     "rrf": 0.02838,
      "bm25_rank": 9,
-     "vec_rank": 14
+     "vec_rank": 12
     },
     {
      "n": 7,
      "title": "欧洲股市四连跌 建筑及银行股表现落后",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxff9507909.shtml",
-     "rrf": 0.02778,
+     "rrf": 0.02817,
      "bm25_rank": 12,
-     "vec_rank": 12
+     "vec_rank": 10
     },
     {
      "n": 8,
-     "title": "两年期德债收益率跌约5个基点",
+     "title": "美股期货涨幅扩大，纳斯达克100指数期货涨0.9%，标普500指数期货涨0.6%",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216393",
-     "rrf": 0.01562,
-     "bm25_rank": null,
-     "vec_rank": 4
+     "url": "https://wallstreetcn.com/livenews/3216568",
+     "rrf": 0.02504,
+     "bm25_rank": 17,
+     "vec_rank": 23
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "德国DAX 30指数初步收跌1.41%，报24786.33点。 法国股指初步收跌",
     "bm25_only": 0,
-    "vec_only": 1,
+    "vec_only": 0,
     "both": 5,
-    "neither_topk": 2
+    "neither_topk": 3
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "ca64ef8f2875dbc3",
+   "label": "11月国民经济向新向优态势明显 实现全年预期目标有较好基础",
+   "cached": false,
+   "sections": {
+    "事件概述": "「11月国民经济向新向优态势明显 实现全年预期目标有较好基础」由 9 篇报道聚合而成，覆盖 2 家媒体，热度 0.636（爆点），所属板块类目：综合。",
+    "关键信息": "11月国民经济向新向优态势明显 实现全年预期目标有较好基础；国民经济动能向新结构向优态势明显；11月份经济成绩单有底气更有亮色",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "11月国民经济向新向优态势明显 实现全年预期目标有较好基础",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkefsxn1445742.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "国民经济动能向新结构向优态势明显",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkefxfc2022592.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 2,
+     "vec_rank": 5
+    },
+    {
+     "n": 3,
+     "title": "11月份经济成绩单有底气更有亮色",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkekhnh1106821.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 5,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "十一月经济运行总体平稳，向新向优态势明显",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749798.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "11月国民经济成绩单公布 “新”在哪里？“优”在何处？",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749411.shtml",
+     "rrf": 0.03058,
+     "bm25_rank": 3,
+     "vec_rank": 8
+    },
+    {
+     "n": 6,
+     "title": "2026年11月份我国经济运行总体平稳、向新向优态势明显",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749292.shtml",
+     "rrf": 0.03008,
+     "bm25_rank": 7,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "11月份经济数据解读：外需高增、消费回暖、投资仍待企稳",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkekxit1575126.shtml",
+     "rrf": 0.02963,
+     "bm25_rank": 8,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "11月我国经济向新向优态势明显 AI赋能作用多点显现",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkehiuz9329265.shtml",
+     "rrf": 0.02914,
+     "bm25_rank": 4,
+     "vec_rank": 14
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "11月国民经济向新向优态势明显 实现全年预期目标有较好基础",
+    "bm25_only": 1,
+    "vec_only": 0,
+    "both": 7,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "c503534760372ca0",
+   "label": "报道：高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
+   "cached": false,
+   "sections": {
+    "事件概述": "「报道：高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.613（爆点），所属板块类目：AI与大模型。",
+    "关键信息": "报道：高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资；高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议；Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "报道：高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216365",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173957238772.html",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaee6851975.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "阿波罗与高盛设计创新融资架构，助力英伟达5000亿美元芯片计划落地",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxit1534391.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "Apollo、高盛商讨构建新结构来帮助AI公司融资",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxiu6529189.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "英伟达据悉为甲骨文提供157亿美元设备融资",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehqav1842597.shtml",
+     "rrf": 0.03009,
+     "bm25_rank": 5,
+     "vec_rank": 8
+    },
+    {
+     "n": 7,
+     "title": "高盛斩获1.34亿美元并购服务费，创下新纪录",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefhii4386353.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 9,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资。 日本贸易",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216378",
+     "rrf": 0.02862,
+     "bm25_rank": 7,
+     "vec_rank": 13
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "报道：高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 6,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   }
