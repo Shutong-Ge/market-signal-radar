@@ -1,112 +1,112 @@
 {
  "engine": "template(降级)",
- "n_clusters": 75,
+ "n_clusters": 71,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.2,
+ "elapsed": 3.9,
  "reports": [
   {
-   "key": "aa637c5b39878069",
-   "label": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金入市丨2026年",
+   "key": "8c0300818a3c1dc9",
+   "label": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
    "cached": false,
    "sections": {
-    "事件概述": "「财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金入市丨2026年」由 30 篇报道聚合而成，覆盖 3 家媒体，热度 0.774（爆点），所属板块类目：国际市场。",
-    "关键信息": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金；四大证券报头版头条内容精华摘要_2026年12月17日_财经新闻；沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
-    "市场影响": "关联板块代码：BK1161。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超」由 17 篇报道聚合而成，覆盖 3 家媒体，热度 0.797（爆点），所属板块类目：大宗与能化。",
+    "关键信息": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超；收评：国内期货主力合约涨多跌少 原油系普涨；商品期货开盘，液化气主力合约涨超4%，聚乙烯、原油、纯苯、甲醇、聚乙烯、瓦楞原纸",
+    "市场影响": "关联板块代码：BK1361、BK0815。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金入市丨2026年12月17日",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/y/2026-12-17/doc-inkekxit1563452.shtml",
+     "title": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216532",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "四大证券报头版头条内容精华摘要_2026年12月17日_财经新闻",
+     "title": "收评：国内期货主力合约涨多跌少 原油系普涨",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/y/2026-12-17/doc-inkektai7451791.shtml",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-17/doc-inkemqfz3727756.shtml",
      "rrf": 0.03175,
-     "bm25_rank": 2,
-     "vec_rank": 4
+     "bm25_rank": 4,
+     "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-17/doc-inkekszw6582887.shtml",
+     "title": "商品期货开盘，液化气主力合约涨超4%，聚乙烯、原油、纯苯、甲醇、聚乙烯、瓦楞原纸",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217188",
      "rrf": 0.03175,
      "bm25_rank": 3,
      "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "财经早报丨资金大出逃加密货币 全球半导体设备销售额有望创新高丨2026年12月16日",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/y/2026-12-16/doc-inkehqav1884640.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
+     "title": "国内商品期货夜盘开盘 主力合约大面积飘红",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173958142283.html",
+     "rrf": 0.03151,
+     "bm25_rank": 2,
      "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "融资榜丨居同类基金首位！黄金股ETF永赢（517520）融资净买入712.4万元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-16/doc-inkehuku7022251.shtml",
-     "rrf": 0.02506,
-     "bm25_rank": 24,
-     "vec_rank": 16
+     "title": "原油系期货主力合约涨幅持续扩大",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173957782976.html",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
     },
     {
      "n": 6,
-     "title": "融资榜丨居同类基金首位！创业板ETF汇添富（159247）融资净买入103.6万元",
+     "title": "开盘|国内期货主力合约涨多跌少，液化石油气（LPG）涨超4%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-16/doc-inkehukv9260166.shtml",
-     "rrf": 0.02455,
-     "bm25_rank": 23,
-     "vec_rank": 20
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkephqw0645271.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "德勤：2026年A股IPO融资额增长80% 北交所新股数居首",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612173958162168.html",
-     "rrf": 0.01613,
-     "bm25_rank": null,
-     "vec_rank": 2
+     "title": "华泰期货：能源板块近期上涨，短期地缘驱动未形成有效趋势",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkephqw0677839.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 9,
+     "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "中信建投期货：12月16日黑色系早报",
+     "title": "尾盘，爆量成交！这一板块，掀起涨停潮！",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehuky1243186.shtml",
-     "rrf": 0.01562,
-     "bm25_rank": 4,
-     "vec_rank": null
+     "url": "https://finance.sina.com.cn/money/future/2026-12-17/doc-inkemqhc0436528.shtml",
+     "rrf": 0.02858,
+     "bm25_rank": 11,
+     "vec_rank": 9
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金",
-    "bm25_only": 1,
+    "query": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
+    "bm25_only": 0,
     "vec_only": 1,
-    "both": 4,
-    "neither_topk": 2
+    "both": 6,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "d9f16084efd84c4f",
+   "key": "4814183f44771ab8",
    "label": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点",
    "cached": false,
    "sections": {
-    "事件概述": "「上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点」由 12 篇报道聚合而成，覆盖 3 家媒体，热度 0.738（爆点），所属板块类目：金融市场。",
+    "事件概述": "「上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点」由 15 篇报道聚合而成，覆盖 4 家媒体，热度 0.763（爆点），所属板块类目：金融市场。",
     "关键信息": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点；明天凌晨，关注一件大事；上证指数翻绿",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -126,175 +126,269 @@
      "title": "明天凌晨，关注一件大事",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkemupq0985175.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
+     "rrf": 0.03102,
+     "bm25_rank": 3,
+     "vec_rank": 6
     },
     {
      "n": 3,
      "title": "上证指数翻绿",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202612173957783382.html",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
+     "rrf": 0.03101,
+     "bm25_rank": 5,
      "vec_rank": 4
     },
     {
      "n": 4,
-     "title": "尾盘异动！603040，直线封涨停！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeimhs1225574.shtml",
-     "rrf": 0.02895,
-     "bm25_rank": 2,
-     "vec_rank": 18
+     "title": "香港恒生指数开盘涨0.78%，报22043.61点；恒生科技指数涨0.92%。禾",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217198",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
+     "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "今天A股，有点反常",
+     "title": "尾盘异动！603040，直线封涨停！",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-16/doc-inkeimhn6935623.shtml",
-     "rrf": 0.02808,
-     "bm25_rank": 16,
-     "vec_rank": 7
+     "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkeimhs1225574.shtml",
+     "rrf": 0.02847,
+     "bm25_rank": 2,
+     "vec_rank": 21
     },
     {
      "n": 6,
-     "title": "A股开盘：超4400只个股飘绿，三大指数集体低开",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749455.shtml",
-     "rrf": 0.02801,
-     "bm25_rank": 9,
-     "vec_rank": 14
+     "title": "今天A股，有点反常",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-16/doc-inkeimhn6935623.shtml",
+     "rrf": 0.02804,
+     "bm25_rank": 15,
+     "vec_rank": 8
     },
     {
      "n": 7,
-     "title": "603893，涨停后炸板，巨量资金涌入！",
+     "title": "牛市早报｜核技术应用产业发展指导意见印发",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-17/doc-inkemupq0921747.shtml",
-     "rrf": 0.02764,
-     "bm25_rank": 3,
-     "vec_rank": 25
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahu6138612.shtml",
+     "rrf": 0.02724,
+     "bm25_rank": 30,
+     "vec_rank": 2
     },
     {
      "n": 8,
-     "title": "【12.16 ETF综述】物理AI 7连涨，沪指7连阳！源杰大单落地，CPO原地起飞！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-16/doc-inkeimhn6963624.shtml",
-     "rrf": 0.02731,
-     "bm25_rank": 18,
-     "vec_rank": 9
+     "title": "A股开盘：超3300只个股飘红，三大指数集体高开",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750115.shtml",
+     "rrf": 0.02691,
+     "bm25_rank": 11,
+     "vec_rank": 18
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点",
-    "bm25_only": 2,
-    "vec_only": 1,
-    "both": 3,
-    "neither_topk": 2
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 4,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "15b9180e1395ea8e",
-   "label": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交易",
+   "key": "dd1739042b586bc5",
+   "label": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 ",
    "cached": false,
    "sections": {
-    "事件概述": "「Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交易」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.633（爆点），所属板块类目：半导体。",
-    "关键信息": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有；Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商；高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
+    "事件概述": "「12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 」由 24 篇报道聚合而成，覆盖 3 家媒体，热度 0.74（爆点），所属板块类目：国际市场。",
+    "关键信息": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta；昨夜今晨，集体飙涨！美联储官员“放鹰”，特朗普：非常失望！霍尔木兹海峡，最新消息；美股全线上涨！特朗普：美联储应降息",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交易",
+     "title": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 欧央行考虑进一步加息",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfm1537301.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyw6195075.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商",
+     "title": "昨夜今晨，集体飙涨！美联储官员“放鹰”，特朗普：非常失望！霍尔木兹海峡，最新消息→",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaee6851975.shtml",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkepaht1302121.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "美股全线上涨！特朗普：美联储应降息",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkephqw0635534.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "12月17日隔夜要闻：美股三大指数收涨 油价上涨 铜价反弹 德科斯正式获任欧洲央行新任行长",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkektaa1050010.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 5,
+     "title": "利好突袭！清晨，全线拉升！芯片巨头，重大宣布",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-17/doc-inkektaa1058277.shtml",
+     "rrf": 0.02727,
+     "bm25_rank": 21,
+     "vec_rank": 7
+    },
+    {
+     "n": 6,
+     "title": "牛市早报｜核技术应用产业发展指导意见印发",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahu6138612.shtml",
+     "rrf": 0.02703,
+     "bm25_rank": 15,
+     "vec_rank": 13
+    },
+    {
+     "n": 7,
+     "title": "12月18日收盘：三大指数年内收益转正 纳指大涨4.1% 英伟达涨超11%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvzs3251863.shtml",
+     "rrf": 0.02703,
+     "bm25_rank": 14,
+     "vec_rank": 14
+    },
+    {
+     "n": 8,
+     "title": "清晨！美股大涨，英伟达拉升近12%，VIX恐慌指数跳水",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-18/doc-inkepahy0716759.shtml",
+     "rrf": 0.02679,
+     "bm25_rank": 20,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 4,
+    "neither_topk": 3
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "199c5c78fe0396f5",
+   "label": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
+   "cached": false,
+   "sections": {
+    "事件概述": "「【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.」由 19 篇报道聚合而成，覆盖 2 家媒体，热度 0.625（爆点），所属板块类目：宏观政策。",
+    "关键信息": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.；欧洲央行将存款机制利率上调25个基点至2.75% 符合预期；欧元区欧洲央行存款便利利率 2.75%，预期 2.75%，前值 2.5%。",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216906",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "欧洲央行将存款机制利率上调25个基点至2.75% 符合预期",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcw6817733.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612173957238772.html",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "报道：高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
+     "title": "欧元区欧洲央行存款便利利率 2.75%，预期 2.75%，前值 2.5%。",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216365",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
+     "url": "https://wallstreetcn.com/livenews/3216905",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
      "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "英伟达据悉为甲骨文提供157亿美元设备融资",
+     "n": 4,
+     "title": "欧洲央行跟随美联储加息，英国央行意外按兵不动",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehqav1842597.shtml",
-     "rrf": 0.03055,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfce6410856.shtml",
+     "rrf": 0.03125,
      "bm25_rank": 4,
-     "vec_rank": 7
+     "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "阿波罗与高盛设计创新融资架构，助力英伟达5000亿美元芯片计划落地",
+     "n": 5,
+     "title": "突然，加息25个基点！集体拉升！欧美股市，什么情况？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxit1534391.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
+     "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-17/doc-inkenfcc1557729.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
      "vec_rank": 5
     },
     {
-     "n": 7,
-     "title": "Apollo、高盛商讨构建新结构来帮助AI公司融资",
+     "n": 6,
+     "title": "欧洲央行年内第三次加息 以遏制因伊朗战争而加剧的通胀",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxiu6529189.shtml",
-     "rrf": 0.02924,
-     "bm25_rank": 11,
+     "url": "https://finance.sina.com.cn/world/2026-12-17/doc-inkenfce6357550.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 6,
+     "vec_rank": 8
+    },
+    {
+     "n": 7,
+     "title": "欧央行年内第三次加息！英国央行意外按兵不动，释放什么信号",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenmkz1436639.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
      "vec_rank": 6
     },
     {
      "n": 8,
-     "title": "阿波罗与高盛设计新型结构，推动5000亿美元英伟达芯片计划落地",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupz0405850.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 8,
-     "vec_rank": 10
+     "title": "欧元兑美元短线小幅拉升，现报1.0715。此前欧洲央行加息25个基点，符合预期。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216910",
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 6,
+    "query": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 8,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "2847e77f723c8ce5",
+   "key": "aa1536a1198f3c2d",
    "label": "现货黄金失守3660美元/盎司，日内跌1.17%。 现货白银跌破42美元/盎司，",
    "cached": false,
    "sections": {
-    "事件概述": "「现货黄金失守3660美元/盎司，日内跌1.17%。 现货白银跌破42美元/盎司，」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.622（爆点），所属板块类目：国际市场。",
+    "事件概述": "「现货黄金失守3660美元/盎司，日内跌1.17%。 现货白银跌破42美元/盎司，」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.603（爆点），所属板块类目：国际市场。",
     "关键信息": "现货黄金失守3660美元/盎司，日内跌1.17%。 现货白银跌破42美元/盎司，；现货黄金日内跌幅达1%，报3665.86美元/盎司。；现货白银日内跌幅扩大至2%",
     "市场影响": "关联板块代码：BK0732、BK1617。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -359,8 +453,8 @@
      "title": "纽约银日内跌幅达4.0%，报41.6美元/盎司。",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3216368",
-     "rrf": 0.02921,
-     "bm25_rank": 10,
+     "rrf": 0.02942,
+     "bm25_rank": 9,
      "vec_rank": 7
     },
     {
@@ -368,108 +462,14 @@
      "title": "现货白银日内涨幅扩大至3% 纽约期银日内涨5%",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202612173958148688.html",
-     "rrf": 0.02872,
+     "rrf": 0.02908,
      "bm25_rank": 5,
-     "vec_rank": 15
+     "vec_rank": 13
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "现货黄金失守3660美元/盎司，日内跌1.17%。 现货白银跌破42美元/盎司，",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 6,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "ac9748fd1812ae03",
-   "label": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
-   "cached": false,
-   "sections": {
-    "事件概述": "「商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.62（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超；收评：国内期货主力合约涨多跌少 原油系普涨；国内商品期货夜盘开盘 主力合约大面积飘红",
-    "市场影响": "关联板块代码：BK1361。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216532",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "收评：国内期货主力合约涨多跌少 原油系普涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-17/doc-inkemqfz3727756.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "国内商品期货夜盘开盘 主力合约大面积飘红",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612173958142283.html",
-     "rrf": 0.03151,
-     "bm25_rank": 2,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "开盘|国内期货主力合约涨跌不一，燃料油跌超3%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehuku6971702.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "原油系期货主力合约涨幅持续扩大",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612173957782976.html",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
-     "vec_rank": 4
-    },
-    {
-     "n": 6,
-     "title": "国内部分商品期货夜盘收盘 主力合约涨跌相间",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612153956128386.html",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
-    },
-    {
-     "n": 7,
-     "title": "尾盘，爆量成交！这一板块，掀起涨停潮！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/2026-12-17/doc-inkemqhc0436528.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 10,
-     "vec_rank": 8
-    },
-    {
-     "n": 8,
-     "title": "多晶硅期货主力合约涨超7%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612163956710186.html",
-     "rrf": 0.02881,
-     "bm25_rank": 7,
-     "vec_rank": 12
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
     "bm25_only": 1,
     "vec_only": 1,
     "both": 6,
