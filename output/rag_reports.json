@@ -1,112 +1,112 @@
 {
  "engine": "template(降级)",
- "n_clusters": 76,
+ "n_clusters": 72,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.5,
+ "elapsed": 4.1,
  "reports": [
   {
-   "key": "d8e6242812197639",
-   "label": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
+   "key": "9cdec4471be4ad13",
+   "label": "乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 甲醇主力合约触及涨停",
    "cached": false,
    "sections": {
-    "事件概述": "「商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超」由 19 篇报道聚合而成，覆盖 3 家媒体，热度 0.797（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超；收评：国内期货主力合约涨多跌少 原油系普涨；商品期货开盘，液化气主力合约涨超4%，聚乙烯、原油、纯苯、甲醇、聚乙烯、瓦楞原纸",
+    "事件概述": "「乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 甲醇主力合约触及涨停」由 18 篇报道聚合而成，覆盖 3 家媒体，热度 0.827（爆点），所属板块类目：大宗与能化。",
+    "关键信息": "乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 甲醇主力合约触及涨停；能化期货大爆发 乙二醇、甲醇、纯苯期货触及涨停；快讯：大商所乙二醇主力合约触及涨停",
     "市场影响": "关联板块代码：BK1361、BK0815。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
+     "title": "乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 甲醇主力合约触及涨停",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216532",
+     "url": "https://wallstreetcn.com/livenews/3216588",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "收评：国内期货主力合约涨多跌少 原油系普涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-17/doc-inkemqfz3727756.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "商品期货开盘，液化气主力合约涨超4%，聚乙烯、原油、纯苯、甲醇、聚乙烯、瓦楞原纸",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217188",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
+     "title": "能化期货大爆发 乙二醇、甲醇、纯苯期货触及涨停",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173957796143.html",
+     "rrf": 0.032,
+     "bm25_rank": 2,
      "vec_rank": 3
     },
     {
-     "n": 4,
-     "title": "国内商品期货夜盘开盘 主力合约大面积飘红",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612173958142283.html",
-     "rrf": 0.03151,
-     "bm25_rank": 2,
-     "vec_rank": 5
+     "n": 3,
+     "title": "快讯：大商所乙二醇主力合约触及涨停",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-17/doc-inkemcrs6544218.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
     },
     {
-     "n": 5,
-     "title": "原油系期货主力合约涨幅持续扩大",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612173957782976.html",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
+     "n": 4,
+     "title": "收评：国内期货主力合约涨多跌少 原油系普涨",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-17/doc-inkemqfz3727756.shtml",
+     "rrf": 0.03033,
+     "bm25_rank": 8,
      "vec_rank": 4
     },
     {
+     "n": 5,
+     "title": "商品期货开盘，液化气主力合约涨超4%，聚乙烯、原油、纯苯、甲醇、聚乙烯、瓦楞原纸",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217188",
+     "rrf": 0.02927,
+     "bm25_rank": 12,
+     "vec_rank": 5
+    },
+    {
      "n": 6,
-     "title": "开盘|国内期货主力合约涨多跌少，液化石油气（LPG）涨超4%",
+     "title": "能化板块“深蹲起跳” 期现市场共振走强",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkephqw0645271.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 5,
-     "vec_rank": 6
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkenvzs3227999.shtml",
+     "rrf": 0.02885,
+     "bm25_rank": 6,
+     "vec_rank": 13
     },
     {
      "n": 7,
-     "title": "华泰期货：能源板块近期上涨，短期地缘驱动未形成有效趋势",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkephqw0677839.shtml",
-     "rrf": 0.02941,
-     "bm25_rank": 8,
-     "vec_rank": 8
+     "title": "原油系期货主力合约涨幅持续扩大",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173957782976.html",
+     "rrf": 0.02862,
+     "bm25_rank": 13,
+     "vec_rank": 7
     },
     {
      "n": 8,
-     "title": "尾盘，爆量成交！这一板块，掀起涨停潮！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/2026-12-17/doc-inkemqhc0436528.shtml",
-     "rrf": 0.02878,
+     "title": "国内商品期货夜盘开盘 主力合约大面积飘红",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173958142283.html",
+     "rrf": 0.02857,
      "bm25_rank": 10,
-     "vec_rank": 9
+     "vec_rank": 10
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "商品期货开盘，原油主力合约涨超5%，燃料油涨超4%，BR橡胶、LU燃油、纯苯涨超",
-    "bm25_only": 0,
-    "vec_only": 0,
-    "both": 7,
+    "query": "乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 甲醇主力合约触及涨停",
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 4,
     "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "18a229204a7ba666",
+   "key": "66a103ca4b19ee5e",
    "label": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
    "cached": false,
    "sections": {
-    "事件概述": "「【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.」由 18 篇报道聚合而成，覆盖 2 家媒体，热度 0.762（爆点），所属板块类目：宏观政策。",
+    "事件概述": "「【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.」由 13 篇报道聚合而成，覆盖 2 家媒体，热度 0.733（爆点），所属板块类目：宏观政策。",
     "关键信息": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.；欧洲央行将存款机制利率上调25个基点至2.75% 符合预期；欧元区欧洲央行存款便利利率 2.75%，预期 2.75%，前值 2.5%。",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -180,14 +180,202 @@
      "title": "欧央行年内第三次加息！英国央行意外按兵不动，释放什么信号",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenmkz1436639.shtml",
-     "rrf": 0.02963,
-     "bm25_rank": 8,
+     "rrf": 0.02942,
+     "bm25_rank": 9,
      "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 6,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "0a4335d1bdf035eb",
+   "label": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超50%",
+   "cached": false,
+   "sections": {
+    "事件概述": "「港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超50%」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.714（爆点），所属板块类目：金融市场。",
+    "关键信息": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上；快讯：恒指高开0.78% 恒科指涨0.92% 科网股活跃 晶存科技上市首日涨超2；港股收评：恒指跌0.38% 科指跌0.08% 科网股普跌 智谱涨超7%",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超50%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-18/doc-inkepnwu0698981.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "快讯：恒指高开0.78% 恒科指涨0.92% 科网股活跃 晶存科技上市首日涨超28%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-18/doc-inkephqr1260806.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "港股收评：恒指跌0.38% 科指跌0.08% 科网股普跌 智谱涨超7%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-17/doc-inkemqfm1617755.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "存储芯片企业晶存科技登陆港交所",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217625",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
+    },
+    {
+     "n": 5,
+     "title": "A股半导体芯片股早盘走强，晶升股份涨超10%，天岳先进、华虹宏力、炬光科技、先锋",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217206",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "半年净利超40亿却现负现金流 独立嵌入式存储器厂商晶存科技（6800.HK）今登港股",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/hkyx/2026-12-18/doc-inkephrn3166153.shtml",
+     "rrf": 0.02908,
+     "bm25_rank": 5,
+     "vec_rank": 13
+    },
+    {
+     "n": 7,
+     "title": "香港恒生指数开盘涨0.78%，报22043.61点；恒生科技指数涨0.92%。禾",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217198",
+     "rrf": 0.02896,
+     "bm25_rank": 15,
+     "vec_rank": 4
+    },
+    {
+     "n": 8,
+     "title": "“国模配国芯”正加速实现商业闭环，港股通信息ETF华富(520750)跟踪指数连续3日上涨",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612183958847545.html",
+     "rrf": 0.02885,
+     "bm25_rank": 13,
+     "vec_rank": 6
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上",
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "8b83d3221925a671",
+   "label": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察",
+   "cached": false,
+   "sections": {
+    "事件概述": "「开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.707（爆点），所属板块类目：综合。",
+    "关键信息": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察；海南自由贸易港封关一周年 跨境金融制度创新红利释放；封关一年，中外学者建言海南自贸港提速开放",
+    "市场影响": "关联板块代码：BK1193。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-18/doc-inkenrsx1376518.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "海南自由贸易港封关一周年 跨境金融制度创新红利释放",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequry5806217.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "封关一年，中外学者建言海南自贸港提速开放",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 2,
+     "vec_rank": 6
+    },
+    {
+     "n": 4,
+     "title": "封关一年，海南国际旅游消费中心建设加速推进",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkak0612484.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
+     "vec_rank": 5
+    },
+    {
+     "n": 5,
+     "title": "封关一年，海南自贸港开放活力持续涌动",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenfcc1468395.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
+    },
+    {
+     "n": 6,
+     "title": "政策红利加速释放 海口开放动能跃升",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750642.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
+    },
+    {
+     "n": 7,
+     "title": "封关以来 海南自贸港培育形成24项制度集成创新成果",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612173957794665.html",
+     "rrf": 0.02941,
+     "bm25_rank": 8,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkeqqiz1193089.shtml",
+     "rrf": 0.02881,
+     "bm25_rank": 7,
+     "vec_rank": 12
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察",
     "bm25_only": 1,
     "vec_only": 0,
     "both": 7,
@@ -196,284 +384,96 @@
    "elapsed": 0.0
   },
   {
-   "key": "dd667b6ee6cf1a92",
-   "label": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点",
+   "key": "371d5fd2343aeb29",
+   "label": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
    "cached": false,
    "sections": {
-    "事件概述": "「上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.722（爆点），所属板块类目：金融市场。",
-    "关键信息": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点；揭秘涨停 | 端侧AI龙头，三连板；上证指数翻绿",
+    "事件概述": "「江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.668（爆点），所属板块类目：综合。",
+    "关键信息": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型；尊界V800等车型召回方案已制定；江淮汽车将召回尊界V800等车型",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点",
+     "title": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216542",
+     "url": "https://wallstreetcn.com/livenews/3217898",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "揭秘涨停 | 端侧AI龙头，三连板",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-18/doc-inkeqcvf6021043.shtml",
-     "rrf": 0.03062,
-     "bm25_rank": 2,
-     "vec_rank": 9
-    },
-    {
-     "n": 3,
-     "title": "上证指数翻绿",
+     "title": "尊界V800等车型召回方案已制定",
      "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612173957783382.html",
-     "rrf": 0.03058,
-     "bm25_rank": 8,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "明天凌晨，关注一件大事",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkemupq0985175.shtml",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
-     "vec_rank": 6
-    },
-    {
-     "n": 5,
-     "title": "香港恒生指数开盘涨0.78%，报22043.61点；恒生科技指数涨0.92%。禾",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217198",
-     "rrf": 0.02988,
-     "bm25_rank": 9,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "源达策略周报：短期仍以结构轮动为主",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-18/doc-inkeqcun0662776.shtml",
-     "rrf": 0.02837,
-     "bm25_rank": 3,
-     "vec_rank": 20
-    },
-    {
-     "n": 7,
-     "title": "沪指收涨0.10% 交通运输行业涨幅居首",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqcvf5973609.shtml",
-     "rrf": 0.02797,
-     "bm25_rank": 21,
-     "vec_rank": 4
-    },
-    {
-     "n": 8,
-     "title": "A股指数“半日游”！3600点成关键支撑→",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-18/doc-inkeqcun0617591.shtml",
-     "rrf": 0.02778,
-     "bm25_rank": 13,
-     "vec_rank": 11
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "上证指数开盘报3627.66点，涨0.15%。 深证成指开盘报10853.66点",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 3,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "2306edd648f926f3",
-   "label": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 ",
-   "cached": false,
-   "sections": {
-    "事件概述": "「12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 」由 22 篇报道聚合而成，覆盖 3 家媒体，热度 0.651（爆点），所属板块类目：半导体。",
-    "关键信息": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta；昨夜今晨，集体飙涨！美联储官员“放鹰”，特朗普：非常失望！霍尔木兹海峡，最新消息；美股全线上涨！特朗普：美联储应降息",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 欧央行考虑进一步加息",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvyw6195075.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "昨夜今晨，集体飙涨！美联储官员“放鹰”，特朗普：非常失望！霍尔木兹海峡，最新消息→",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkepaht1302121.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 6,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "美股全线上涨！特朗普：美联储应降息",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkephqw0635534.shtml",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "12月17日隔夜要闻：美股三大指数收涨 油价上涨 铜价反弹 德科斯正式获任欧洲央行新任行长",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkektaa1050010.shtml",
-     "rrf": 0.02986,
-     "bm25_rank": 8,
-     "vec_rank": 6
-    },
-    {
-     "n": 5,
-     "title": "财经早报丨OpenAI最新一轮融资仍未完成 沪深北交易所齐发声积极推动中长期资金入市丨2026年12月17日",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/y/2026-12-17/doc-inkekxit1563452.shtml",
-     "rrf": 0.0264,
-     "bm25_rank": 24,
-     "vec_rank": 9
-    },
-    {
-     "n": 6,
-     "title": "牛市早报｜核技术应用产业发展指导意见印发",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepahu6138612.shtml",
-     "rrf": 0.02633,
-     "bm25_rank": 18,
-     "vec_rank": 14
-    },
-    {
-     "n": 7,
-     "title": "利好突袭！清晨，全线拉升！芯片巨头，重大宣布",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-17/doc-inkektaa1058277.shtml",
-     "rrf": 0.02633,
-     "bm25_rank": 26,
-     "vec_rank": 8
-    },
-    {
-     "n": 8,
-     "title": "12月18日收盘：三大指数年内收益转正 纳指大涨4.1% 英伟达涨超11%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenvzs3251863.shtml",
-     "rrf": 0.02599,
-     "bm25_rank": 19,
-     "vec_rank": 15
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta",
-    "bm25_only": 0,
-    "vec_only": 1,
-    "both": 4,
-    "neither_topk": 3
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "f7489bb3d896cb14",
-   "label": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交易",
-   "cached": false,
-   "sections": {
-    "事件概述": "「Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交易」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.591（爆点），所属板块类目：半导体。",
-    "关键信息": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有；Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商；高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有望迎来首笔交易",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemqfm1537301.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaee6851975.shtml",
+     "url": "https://finance.eastmoney.com/a/202612193959699493.html",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612173957238772.html",
-     "rrf": 0.0315,
+     "title": "江淮汽车将召回尊界V800等车型",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermpr0967462.shtml",
+     "rrf": 0.03175,
      "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "报道：高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216365",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
      "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "阿波罗与高盛设计创新融资架构，助力英伟达5000亿美元芯片计划落地",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxit1534391.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
+     "n": 4,
+     "title": "尊界汽车发布召回补偿方案",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959703741.html",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
      "vec_rank": 5
     },
     {
+     "n": 5,
+     "title": "江淮汽车：诚恳接受调查结论，立即启动召回工作",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959701347.html",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
      "n": 6,
-     "title": "Apollo、高盛商讨构建新结构来帮助AI公司融资",
+     "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxiu6529189.shtml",
-     "rrf": 0.02986,
-     "bm25_rank": 8,
-     "vec_rank": 6
+     "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8912393.shtml",
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
     },
     {
      "n": 7,
-     "title": "Anduril据悉洽谈新一轮融资，估值有望超1050亿美元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepaht1281016.shtml",
-     "rrf": 0.02914,
-     "bm25_rank": 4,
-     "vec_rank": 14
+     "title": "人民日报：尊界的“个案”中 有中国汽车高质量发展的共识",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959706798.html",
+     "rrf": 0.02924,
+     "bm25_rank": 6,
+     "vec_rank": 11
     },
     {
      "n": 8,
-     "title": "阿波罗与高盛设计新型结构，推动5000亿美元英伟达芯片计划落地",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupz0405850.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 10,
-     "vec_rank": 8
+     "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959704665.html",
+     "rrf": 0.02878,
+     "bm25_rank": 9,
+     "vec_rank": 10
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "Anthropic拟融资170亿美元购买英伟达芯片，5000亿美元AI融资计划有",
+    "query": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
     "bm25_only": 1,
-    "vec_only": 1,
+    "vec_only": 0,
     "both": 6,
-    "neither_topk": 0
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }
