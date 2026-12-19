@@ -1,41 +1,14 @@
 {
  "summary": {
-  "n_queries": 9,
+  "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.426,
-  "avg_rank_diff": 0.91,
-  "avg_missed_by_bm25": 1.78,
-  "avg_missed_by_vector": 1.67,
-  "conclusion": "两路召回集平均重合度仅 43%；即便重合的文档，两路名次平均相差 0.91 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.78 篇最终进入 Top8 的文档；只用向量则漏掉 1.67 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.657,
+  "avg_rank_diff": 1.07,
+  "avg_missed_by_bm25": 0.25,
+  "avg_missed_by_vector": 1.5,
+  "conclusion": "两路召回集平均重合度仅 66%；即便重合的文档，两路名次平均相差 1.07 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 0.25 篇最终进入 Top8 的文档；只用向量则漏掉 1.5 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
-  {
-   "type": "原标题式",
-   "query": "乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 ",
-   "jaccard": 0.333,
-   "rank_diff": 1.25,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 2,
-   "example_top1": "乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 甲醇主力合约触及涨停"
-  },
-  {
-   "type": "关键词式",
-   "query": "乙二醇 主力 合约 触及 涨停 涨幅",
-   "jaccard": 0.333,
-   "rank_diff": 1.0,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 3,
-   "example_top1": "乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 甲醇主力合约触及涨停"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "乙二醇主力合约触及涨停，涨幅，报元/吨。 甲醇主力合约触及涨",
-   "jaccard": 0.333,
-   "rank_diff": 1.25,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 1,
-   "example_top1": "乙二醇主力合约触及涨停，涨幅5.98%，报5191元/吨。 甲醇主力合约触及涨停"
-  },
   {
    "type": "原标题式",
    "query": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2",
@@ -57,38 +30,56 @@
   {
    "type": "去数字泛化",
    "query": "【欧洲央行加息个基点，符合预期】欧洲央行存款便利利率 ，预期",
-   "jaccard": 0.6,
-   "rank_diff": 1.17,
-   "missed_by_bm25": 1,
+   "jaccard": 0.778,
+   "rank_diff": 1.43,
+   "missed_by_bm25": 0,
    "missed_by_vector": 1,
    "example_top1": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2."
   },
   {
    "type": "原标题式",
-   "query": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内",
-   "jaccard": 0.333,
-   "rank_diff": 0.25,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 2,
-   "example_top1": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超5"
+   "query": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V80",
+   "jaccard": 0.778,
+   "rank_diff": 0.86,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 1,
+   "example_top1": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型"
   },
   {
    "type": "关键词式",
-   "query": "港股 午评 恒指 科指涨 科网 低迷",
-   "jaccard": 0.333,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 3,
+   "query": "江淮 汽车 召回 尊界 汽车 涉及",
+   "jaccard": 0.778,
+   "rank_diff": 1.14,
+   "missed_by_bm25": 0,
    "missed_by_vector": 1,
-   "example_top1": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超5"
+   "example_top1": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型"
   },
   {
    "type": "去数字泛化",
-   "query": "港股午评：恒指涨 科指涨 科网股低迷 内银股走强 晶存科技上",
-   "jaccard": 0.333,
-   "rank_diff": 0.75,
-   "missed_by_bm25": 2,
+   "query": "江淮汽车将召回辆尊界汽车，涉及尊界S、V、V三款车型",
+   "jaccard": 0.778,
+   "rank_diff": 0.71,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 1,
+   "example_top1": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型"
+  },
+  {
+   "type": "原标题式",
+   "query": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供",
+   "jaccard": 0.455,
+   "rank_diff": 1.2,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 3,
+   "example_top1": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给"
+  },
+  {
+   "type": "关键词式",
+   "query": "农业 农村部 毫不放松 抓好 粮食 生产",
+   "jaccard": 0.455,
+   "rank_diff": 1.2,
+   "missed_by_bm25": 1,
    "missed_by_vector": 2,
-   "example_top1": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超5"
+   "example_top1": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给"
   }
  ]
 }
