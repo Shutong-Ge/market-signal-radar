@@ -1,11 +1,11 @@
 {
- "n_articles": 2083,
+ "n_articles": 1751,
  "mode": "vector",
- "edges": 730,
- "n_components": 1791,
- "n_clusters": 71,
+ "edges": 518,
+ "n_components": 1535,
+ "n_clusters": 61,
  "n_noise_filtered": 6,
- "n_single_media_filtered": 89,
+ "n_single_media_filtered": 74,
  "active_factors": [
   "burst",
   "coverage",
@@ -13,80 +13,50 @@
   "media"
  ],
  "calibration": {
-  "max_size": 12.0,
+  "max_size": 10.0,
   "max_first": 10.0,
   "window_days": 3,
   "n_media_total": 5
  },
  "elapsed": 0.1,
  "level_dist": {
-  "爆点": 7,
-  "高热": 14,
-  "升温中": 21,
-  "一般": 29
+  "爆点": 6,
+  "高热": 12,
+  "升温中": 18,
+  "一般": 25
  },
  "top": [
   {
-   "label": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
-   "heat": 0.761,
-   "level": "爆点",
-   "n": 12,
-   "media": 2,
-   "cat": "宏观政策",
-   "sectors": [],
-   "factors": {
-    "coverage": 1.0,
-    "burst": 0.916,
-    "duration": 0.667,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    373490,
-    373491,
-    373492,
-    373493,
-    373517,
-    373577,
-    373657,
-    373692,
-    373748,
-    373915,
-    374198,
-    374986
-   ]
-  },
-  {
    "label": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
-   "heat": 0.73,
+   "heat": 0.749,
    "level": "爆点",
    "n": 10,
    "media": 3,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.935,
+    "coverage": 1.0,
     "burst": 1.0,
     "duration": 0.333,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    375135,
-    375136,
-    375137,
-    375145,
-    375148,
-    375149,
-    375154,
-    375155,
-    375165,
-    375235
+    376601,
+    376602,
+    376603,
+    376611,
+    376614,
+    376615,
+    376620,
+    376621,
+    376631,
+    376702
    ]
   },
   {
    "label": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给",
-   "heat": 0.696,
+   "heat": 0.713,
    "level": "爆点",
    "n": 7,
    "media": 4,
@@ -96,190 +66,200 @@
     "BK000034"
    ],
    "factors": {
-    "coverage": 0.811,
+    "coverage": 0.867,
     "burst": 0.812,
     "duration": 0.333,
     "media": 0.8,
     "social": null
    },
    "article_ids": [
-    374599,
-    374686,
-    374687,
-    374724,
-    374917,
-    374928,
-    375522
+    376064,
+    376151,
+    376152,
+    376189,
+    376382,
+    376393,
+    376998
    ]
   },
   {
-   "label": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超50%",
-   "heat": 0.587,
+   "label": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%",
+   "heat": 0.626,
    "level": "爆点",
    "n": 6,
    "media": 2,
-   "cat": "金融市场",
+   "cat": "宏观政策",
    "sectors": [],
    "factors": {
-    "coverage": 0.759,
-    "burst": 0.812,
-    "duration": 0.333,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    373903,
-    373972,
-    373975,
-    373977,
-    373983,
-    374151
-   ]
-  },
-  {
-   "label": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报92300元/吨，",
-   "heat": 0.565,
-   "level": "爆点",
-   "n": 3,
-   "media": 3,
-   "cat": "新能源",
-   "sectors": [
-    "BK1033"
-   ],
-   "factors": {
-    "coverage": 0.54,
-    "burst": 0.458,
-    "duration": 0.667,
-    "media": 0.6,
-    "social": null
-   },
-   "article_ids": [
-    373766,
-    374128,
-    375112
-   ]
-  },
-  {
-   "label": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察",
-   "heat": 0.557,
-   "level": "爆点",
-   "n": 7,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.811,
-    "burst": 0.289,
+    "coverage": 0.812,
+    "burst": 0.578,
     "duration": 0.667,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    373498,
-    373759,
-    374602,
-    374960,
-    375004,
-    375125,
-    375434
-   ]
-  },
-  {
-   "label": "12月18日隔夜要闻：三大股指大涨 布油涨4% 特朗普对美联储感到失望 Meta公布AI路线图 ",
-   "heat": 0.557,
-   "level": "爆点",
-   "n": 7,
-   "media": 2,
-   "cat": "半导体",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.811,
-    "burst": 0.289,
-    "duration": 0.667,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    373641,
-    373816,
-    373831,
-    373857,
-    373942,
-    375038,
-    375083
+    375697,
+    376128,
+    376183,
+    376440,
+    376608,
+    377219
    ]
   },
   {
    "label": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
-   "heat": 0.554,
-   "level": "高热",
-   "n": 5,
+   "heat": 0.602,
+   "level": "爆点",
+   "n": 6,
    "media": 2,
    "cat": "AI与大模型",
    "sectors": [
     "BK0800"
    ],
    "factors": {
-    "coverage": 0.699,
-    "burst": 0.747,
+    "coverage": 0.812,
+    "burst": 0.812,
     "duration": 0.333,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    375296,
-    375394,
-    375400,
-    375510,
-    375531
+    376767,
+    376867,
+    376873,
+    376986,
+    377008,
+    377016
    ]
   },
   {
-   "label": "涉及中转、医疗等场景，海南出入境新政操作规则明确",
-   "heat": 0.543,
-   "level": "高热",
+   "label": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回后仍被监管追责",
+   "heat": 0.563,
+   "level": "爆点",
+   "n": 4,
+   "media": 3,
+   "cat": "金融市场",
+   "sectors": [
+    "BK0697"
+   ],
+   "factors": {
+    "coverage": 0.671,
+    "burst": 0.289,
+    "duration": 0.667,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    375911,
+    376566,
+    376579,
+    377188
+   ]
+  },
+  {
+   "label": "美国三季度经常帐 -3614亿美元，预期 -3350亿美元，前值 -2460亿美",
+   "heat": 0.528,
+   "level": "爆点",
    "n": 4,
    "media": 2,
+   "cat": "国际市场",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.671,
+    "burst": 0.671,
+    "duration": 0.333,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    376272,
+    376282,
+    376284,
+    376290
+   ]
+  },
+  {
+   "label": "万科A：全资子公司广州万科拟签署广信资产包合作补充协议",
+   "heat": 0.526,
+   "level": "高热",
+   "n": 3,
+   "media": 3,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.627,
-    "burst": 0.458,
-    "duration": 0.667,
-    "media": 0.4,
+    "coverage": 0.578,
+    "burst": 0.578,
+    "duration": 0.333,
+    "media": 0.6,
     "social": null
    },
    "article_ids": [
-    373726,
-    373739,
-    375290,
-    375306
+    375923,
+    375995,
+    376281
    ]
   },
   {
-   "label": "日本央行加息至1.5%创31年新高：一次\"无人意外\"的决议为何仍牵动全球",
-   "heat": 0.542,
+   "label": "控股股东遭证监会立案！扬帆新材突发公告，年内股价跌逾23%",
+   "heat": 0.526,
    "level": "高热",
-   "n": 6,
-   "media": 2,
-   "cat": "宏观政策",
-   "sectors": [
-    "BK000199"
-   ],
+   "n": 3,
+   "media": 3,
+   "cat": "金融市场",
+   "sectors": [],
    "factors": {
-    "coverage": 0.759,
-    "burst": 0.289,
-    "duration": 0.667,
-    "media": 0.4,
+    "coverage": 0.578,
+    "burst": 0.578,
+    "duration": 0.333,
+    "media": 0.6,
     "social": null
    },
    "article_ids": [
-    373655,
-    373810,
-    373892,
-    374148,
-    374197,
-    375106
+    375999,
+    376005,
+    376171
+   ]
+  },
+  {
+   "label": "白宫经济顾问哈塞特：将“很快”为特朗普准备好关于莉萨·库克的报告。 特朗普将就美",
+   "heat": 0.526,
+   "level": "高热",
+   "n": 3,
+   "media": 3,
+   "cat": "国际市场",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.578,
+    "burst": 0.578,
+    "duration": 0.333,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    376259,
+    376260,
+    376312
+   ]
+  },
+  {
+   "label": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+   "heat": 0.526,
+   "level": "高热",
+   "n": 3,
+   "media": 3,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.578,
+    "burst": 0.578,
+    "duration": 0.333,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    376756,
+    377037,
+    377038
    ]
   }
  ]

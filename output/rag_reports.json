@@ -1,112 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 71,
+ "n_clusters": 61,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.4,
+ "elapsed": 4.1,
  "reports": [
   {
-   "key": "a5ae61dde9c61569",
-   "label": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
-   "cached": false,
-   "sections": {
-    "事件概述": "「【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.」由 12 篇报道聚合而成，覆盖 2 家媒体，热度 0.761（爆点），所属板块类目：宏观政策。",
-    "关键信息": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.；欧洲央行将存款机制利率上调25个基点至2.75% 符合预期；欧元区欧洲央行存款便利利率 2.75%，预期 2.75%，前值 2.5%。",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216906",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "欧洲央行将存款机制利率上调25个基点至2.75% 符合预期",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfcw6817733.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "欧元区欧洲央行存款便利利率 2.75%，预期 2.75%，前值 2.5%。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216905",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "欧洲央行跟随美联储加息，英国央行意外按兵不动",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfce6410856.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "突然，加息25个基点！集体拉升！欧美股市，什么情况？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-17/doc-inkenfcc1557729.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 5,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "欧洲央行年内第三次加息 以遏制因伊朗战争而加剧的通胀",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/world/2026-12-17/doc-inkenfce6357550.shtml",
-     "rrf": 0.02964,
-     "bm25_rank": 6,
-     "vec_rank": 9
-    },
-    {
-     "n": 7,
-     "title": "欧元兑美元短线小幅拉升，现报1.0715。此前欧洲央行加息25个基点，符合预期。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3216910",
-     "rrf": 0.02963,
-     "bm25_rank": 7,
-     "vec_rank": 8
-    },
-    {
-     "n": 8,
-     "title": "欧央行年内第三次加息！英国央行意外按兵不动，释放什么信号",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenmkz1436639.shtml",
-     "rrf": 0.02963,
-     "bm25_rank": 8,
-     "vec_rank": 7
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "【欧洲央行加息25个基点，符合预期】欧洲央行存款便利利率 2.75%，预期 2.",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 7,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "731706649c929e52",
+   "key": "28f7f38d8657980f",
    "label": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
    "cached": false,
    "sections": {
-    "事件概述": "「江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.73（爆点），所属板块类目：综合。",
+    "事件概述": "「江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.749（爆点），所属板块类目：综合。",
     "关键信息": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型；尊界V800等车型召回方案已制定；江淮汽车将召回尊界V800等车型",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -196,12 +102,12 @@
    "elapsed": 0.0
   },
   {
-   "key": "1813241ae6b1cd7c",
+   "key": "3dfb8c6f9055d294",
    "label": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给",
    "cached": false,
    "sections": {
-    "事件概述": "「农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给」由 7 篇报道聚合而成，覆盖 4 家媒体，热度 0.696（爆点），所属板块类目：综合。",
-    "关键信息": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给；持续筑牢粮食安全屏障；农业农村部：要大力发展乡村富民产业 多渠道促进农民稳定增收",
+    "事件概述": "「农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给」由 7 篇报道聚合而成，覆盖 4 家媒体，热度 0.713（爆点），所属板块类目：综合。",
+    "关键信息": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给；农业农村部：要大力发展乡村富民产业 多渠道促进农民稳定增收；战雨雪、保民生 多地联动保障“菜篮子”供应不断档",
     "市场影响": "关联板块代码：BK000026、BK000034。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -217,263 +123,357 @@
     },
     {
      "n": 2,
-     "title": "持续筑牢粮食安全屏障",
+     "title": "农业农村部：要大力发展乡村富民产业 多渠道促进农民稳定增收",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenfck0882304.shtml",
+     "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkeqkcc5932534.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "农业农村部：要大力发展乡村富民产业 多渠道促进农民稳定增收",
+     "title": "战雨雪、保民生 多地联动保障“菜篮子”供应不断档",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkeqkcc5932534.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkae5932748.shtml",
      "rrf": 0.0315,
      "bm25_rank": 3,
      "vec_rank": 4
     },
     {
      "n": 4,
-     "title": "「新思想引领新征程」我国不断提升农业综合产能和质量效益",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkephqr1310987.shtml",
-     "rrf": 0.03126,
+     "title": "专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml",
+     "rrf": 0.03077,
      "bm25_rank": 5,
-     "vec_rank": 3
+     "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "战雨雪、保民生 多地联动保障“菜篮子”供应不断档",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkae5932748.shtml",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
      "title": "今年我国高标准农田建设任务已开工约九成",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3217881",
-     "rrf": 0.02942,
-     "bm25_rank": 7,
-     "vec_rank": 9
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
+    },
+    {
+     "n": 6,
+     "title": "总产量达2015.22万吨！2026年云南粮食再获丰收",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuwe3704024.shtml",
+     "rrf": 0.02781,
+     "bm25_rank": 6,
+     "vec_rank": 19
     },
     {
      "n": 7,
-     "title": "视频丨“数”说丰收！一组“三农”成绩单请查收",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenfck0883925.shtml",
-     "rrf": 0.02878,
-     "bm25_rank": 4,
-     "vec_rank": 16
+     "title": "全国农业农村厅局长会议在京召开",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612183959290367.html",
+     "rrf": 0.02764,
+     "bm25_rank": 25,
+     "vec_rank": 3
     },
     {
      "n": 8,
-     "title": "我国粮食亩产首次突破400公斤端牢中国饭碗底气十足",
+     "title": "【应对低温雨雪，武穴在行动】迎战低温雨雪！武穴农技力量扎进田间守护农业生产",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-17/doc-inkenfcc1496270.shtml",
-     "rrf": 0.02721,
+     "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkespau4133107.shtml",
+     "rrf": 0.02647,
      "bm25_rank": 8,
-     "vec_rank": 20
+     "vec_rank": 25
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给",
-    "bm25_only": 3,
-    "vec_only": 0,
+    "bm25_only": 2,
+    "vec_only": 1,
     "both": 5,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "22168cb564a0f2fe",
-   "label": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超50%",
+   "key": "d2a9ef83181feaba",
+   "label": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%",
    "cached": false,
    "sections": {
-    "事件概述": "「港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超50%」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.587（爆点），所属板块类目：金融市场。",
-    "关键信息": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上；快讯：恒指高开0.78% 恒科指涨0.92% 科网股活跃 晶存科技上市首日涨超2；A股半导体芯片股早盘走强，晶升股份涨超10%，天岳先进、华虹宏力、炬光科技、先锋",
+    "事件概述": "「财政部：1-11月证券交易印花税2675亿元，同比增长44.2%」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.626（爆点），所属板块类目：宏观政策。",
+    "关键信息": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%；前十一个月科学技术支出8904亿元；1—11月税收增速回升至5.6% “有效”财政为明年经济发展蓄力",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上市首日涨超50%",
+     "title": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-18/doc-inkepnwu0698981.shtml",
+     "url": "https://finance.sina.com.cn/china/2026-12-18/doc-inkepxpf9432417.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "快讯：恒指高开0.78% 恒科指涨0.92% 科网股活跃 晶存科技上市首日涨超28%",
+     "title": "前十一个月科学技术支出8904亿元",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-18/doc-inkephqr1260806.shtml",
+     "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkeqkcc5947511.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "1—11月税收增速回升至5.6% “有效”财政为明年经济发展蓄力",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuut9786977.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 5,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "前11月全国一般公共预算收入同比增长4.5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkermps5611265.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "前11个月全国一般公共预算收入 同比增长4.5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequsz2358381.shtml",
+     "rrf": 0.03102,
+     "bm25_rank": 3,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "今年1-11月中国财政收入同比增长4.5%",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751329.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "顺丰控股：2026年11月快递物流业务收入同比增长7.85%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-18/doc-inkeqcun0670100.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 7,
+     "vec_rank": 10
+    },
+    {
+     "n": 8,
+     "title": "国家能源局：2026年11月份全社会用电量同比增长4.3%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217946",
+     "rrf": 0.02878,
+     "bm25_rank": 10,
+     "vec_rank": 9
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%",
+    "bm25_only": 1,
+    "vec_only": 0,
+    "both": 6,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "720a00e32493a89f",
+   "label": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
+   "cached": false,
+   "sections": {
+    "事件概述": "「世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.602（爆点），所属板块类目：AI与大模型。",
+    "关键信息": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石；王毅：促进人工智能技术和服务的可及性；王毅出席世界人工智能合作组织理事会全体会议",
+    "市场影响": "关联板块代码：BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217999",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "王毅：促进人工智能技术和服务的可及性",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217972",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "A股半导体芯片股早盘走强，晶升股份涨超10%，天岳先进、华虹宏力、炬光科技、先锋",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217206",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
+     "title": "王毅出席世界人工智能合作组织理事会全体会议",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959767334.html",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "存储芯片企业晶存科技登陆港交所",
+     "title": "世界人工智能合作组织进入实体化运行新阶段。（新华社）",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217625",
+     "url": "https://wallstreetcn.com/livenews/3217994",
      "rrf": 0.03102,
      "bm25_rank": 3,
      "vec_rank": 6
     },
     {
      "n": 5,
-     "title": "香港恒生指数开盘涨0.78%，报22043.61点；恒生科技指数涨0.92%。禾",
+     "title": "世界人工智能合作组织进入实体化运行新阶段",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217198",
-     "rrf": 0.02957,
-     "bm25_rank": 13,
-     "vec_rank": 3
-    },
-    {
-     "n": 6,
-     "title": "半年净利超40亿却现负现金流 独立嵌入式存储器厂商晶存科技（6800.HK）今登港股",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/hkyx/2026-12-18/doc-inkephrn3166153.shtml",
-     "rrf": 0.02927,
-     "bm25_rank": 5,
-     "vec_rank": 12
-    },
-    {
-     "n": 7,
-     "title": "“国模配国芯”正加速实现商业闭环，港股通信息ETF华富(520750)跟踪指数连续3日上涨",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612183958847545.html",
-     "rrf": 0.02927,
-     "bm25_rank": 12,
+     "url": "https://wallstreetcn.com/livenews/3217962",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
      "vec_rank": 5
     },
     {
-     "n": 8,
-     "title": "恒指涨幅扩大至1.1%，恒生科技指数涨1.5%。",
+     "n": 6,
+     "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217204",
-     "rrf": 0.02921,
+     "url": "https://wallstreetcn.com/livenews/3218003",
+     "rrf": 0.03055,
      "bm25_rank": 7,
-     "vec_rank": 10
+     "vec_rank": 4
+    },
+    {
+     "n": 7,
+     "title": "早读｜世界人工智能合作组织在上海实体化运行，中国将提供六项支持",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/t/2026-12-20/doc-inketqqh3768138.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 6,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "新华财经早报：12月20日",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuut9778950.shtml",
+     "rrf": 0.02963,
+     "bm25_rank": 8,
+     "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "港股午评：恒指涨0.83% 科指涨0.02% 科网股低迷 内银股走强 晶存科技上",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
+    "query": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 8,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "c2b98de191dd2208",
-   "label": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报92300元/吨，",
+   "key": "5b056da5b9a063dd",
+   "label": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回后仍被监管追责",
    "cached": false,
    "sections": {
-    "事件概述": "「上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报92300元/吨，」由 3 篇报道聚合而成，覆盖 3 家媒体，热度 0.565（爆点），所属板块类目：新能源。",
-    "关键信息": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报92300元/吨，；电池级碳酸锂价格迎阶段性修复；碳酸锂供给收缩预期升温 价格止跌回升！",
-    "市场影响": "关联板块代码：BK1033。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回后仍被监管追责」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.563（爆点），所属板块类目：金融市场。",
+    "关键信息": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回；年内94家企业终止IPO：北交所占比近六成，有企业主动撤回后仍被监管追责；A股IPO项目“年关”加速撤回",
+    "市场影响": "关联板块代码：BK0697。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报92300元/吨，",
+     "title": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回后仍被监管追责",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217232",
+     "url": "https://wallstreetcn.com/livenews/3217605",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "电池级碳酸锂价格迎阶段性修复",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959693870.html",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "碳酸锂供给收缩预期升温 价格止跌回升！",
+     "title": "年内94家企业终止IPO：北交所占比近六成，有企业主动撤回后仍被监管追责",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkenrsx1380241.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 3,
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketqqe9260327.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
      "vec_rank": 2
     },
     {
+     "n": 3,
+     "title": "A股IPO项目“年关”加速撤回",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959513883.html",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
      "n": 4,
-     "title": "碳酸锂期货大涨 库存下降改善价格前景",
+     "title": "年内90家企业终止A股IPO，央企也撤单",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepnwu0730236.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkermps5555006.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
     },
     {
      "n": 5,
-     "title": "人民币兑美元中间价报6.7060，上调27点；上一交易日中间价6.7087，上一",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217194",
-     "rrf": 0.02921,
-     "bm25_rank": 7,
-     "vec_rank": 10
+     "title": "收盘跌破1元面值，*ST华西业绩变脸索赔启动",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-18/doc-inkepten6077600.shtml",
+     "rrf": 0.02662,
+     "bm25_rank": 5,
+     "vec_rank": 29
     },
     {
      "n": 6,
-     "title": "郭君：上海钢联大宗商品行业“数据和AI生产力双中心”正式发布",
+     "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-19/doc-inkesant8835539.shtml",
-     "rrf": 0.02845,
-     "bm25_rank": 4,
-     "vec_rank": 18
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqcun0653197.shtml",
+     "rrf": 0.01538,
+     "bm25_rank": null,
+     "vec_rank": 5
     },
     {
      "n": 7,
-     "title": "国产大模型早盘继续走高 智谱涨近6%MINIMAX-W涨超4%",
+     "title": "锦富技术：赛尔新能源终止4.03亿元转让5%公司股份",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-18/doc-inkephqr1322146.shtml",
-     "rrf": 0.02707,
-     "bm25_rank": 17,
-     "vec_rank": 11
+     "url": "https://finance.sina.com.cn/china/2026-12-18/doc-inkeqcvf6021082.shtml",
+     "rrf": 0.01515,
+     "bm25_rank": 6,
+     "vec_rank": null
     },
     {
      "n": 8,
-     "title": "SK海力士发布新一代HBM设计平台STCO，科创芯片ETF博时跟踪指数早盘最高涨超2%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612183958858692.html",
-     "rrf": 0.02479,
-     "bm25_rank": 16,
-     "vec_rank": 26
+     "title": "深交所本周对10起重大事项开展核查",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217596",
+     "rrf": 0.01515,
+     "bm25_rank": null,
+     "vec_rank": 6
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报92300元/吨，",
+    "query": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回",
     "bm25_only": 2,
-    "vec_only": 0,
+    "vec_only": 2,
     "both": 4,
-    "neither_topk": 2
+    "neither_topk": 0
    },
    "elapsed": 0.0
   }
