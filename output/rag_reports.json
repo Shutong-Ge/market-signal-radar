@@ -1,14 +1,108 @@
 {
  "engine": "template(降级)",
- "n_clusters": 61,
+ "n_clusters": 55,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.1,
+ "elapsed": 4.4,
  "reports": [
   {
-   "key": "28f7f38d8657980f",
+   "key": "1241e193d1852a7b",
+   "label": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
+   "cached": false,
+   "sections": {
+    "事件概述": "「外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升」由 8 篇报道聚合而成，覆盖 4 家媒体，热度 0.806（爆点），所属板块类目：综合。",
+    "关键信息": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升；海南自贸港封关一年，市场监管“国家力量”护航制度创新；海南：封关一年“零关税”综合受惠面78.9%",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkeqqiz1193089.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8143040.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "海南：封关一年“零关税”综合受惠面78.9%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketkhh9283331.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "海南自由贸易港封关一周年 跨境金融制度创新红利释放",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequry5806217.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 7,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "外媒：海南自贸港持续释放高水平开放红利",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751684.shtml",
+     "rrf": 0.03041,
+     "bm25_rank": 2,
+     "vec_rank": 10
+    },
+    {
+     "n": 6,
+     "title": "海南自贸港封关一年：封关展新程 开放向未来",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "封关一年，中外学者建言海南自贸港提速开放",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
+     "rrf": 0.02988,
+     "bm25_rank": 5,
+     "vec_rank": 9
+    },
+    {
+     "n": 8,
+     "title": "突破180万人次！“想来就来”的海南欢迎您~",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuut9836271.shtml",
+     "rrf": 0.02947,
+     "bm25_rank": 11,
+     "vec_rank": 5
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "5f1cda4c7b237785",
    "label": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
    "cached": false,
    "sections": {
@@ -77,220 +171,220 @@
      "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8912393.shtml",
-     "rrf": 0.02941,
+     "rrf": 0.0292,
      "bm25_rank": 8,
-     "vec_rank": 8
+     "vec_rank": 9
     },
     {
      "n": 8,
-     "title": "人民日报：尊界的“个案”中 有中国汽车高质量发展的共识",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959706798.html",
-     "rrf": 0.02881,
-     "bm25_rank": 7,
-     "vec_rank": 12
+     "title": "一块制动踏板从设计到量产要过多少关？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuwe3737549.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 9,
+     "vec_rank": 8
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
     "bm25_only": 1,
-    "vec_only": 0,
-    "both": 7,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "3dfb8c6f9055d294",
-   "label": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给",
-   "cached": false,
-   "sections": {
-    "事件概述": "「农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给」由 7 篇报道聚合而成，覆盖 4 家媒体，热度 0.713（爆点），所属板块类目：综合。",
-    "关键信息": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给；农业农村部：要大力发展乡村富民产业 多渠道促进农民稳定增收；战雨雪、保民生 多地联动保障“菜篮子”供应不断档",
-    "市场影响": "关联板块代码：BK000026、BK000034。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217666",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "农业农村部：要大力发展乡村富民产业 多渠道促进农民稳定增收",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkeqkcc5932534.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "战雨雪、保民生 多地联动保障“菜篮子”供应不断档",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqkae5932748.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "今年我国高标准农田建设任务已开工约九成",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217881",
-     "rrf": 0.03055,
-     "bm25_rank": 4,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "总产量达2015.22万吨！2026年云南粮食再获丰收",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuwe3704024.shtml",
-     "rrf": 0.02781,
-     "bm25_rank": 6,
-     "vec_rank": 19
-    },
-    {
-     "n": 7,
-     "title": "全国农业农村厅局长会议在京召开",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612183959290367.html",
-     "rrf": 0.02764,
-     "bm25_rank": 25,
-     "vec_rank": 3
-    },
-    {
-     "n": 8,
-     "title": "【应对低温雨雪，武穴在行动】迎战低温雨雪！武穴农技力量扎进田间守护农业生产",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkespau4133107.shtml",
-     "rrf": 0.02647,
-     "bm25_rank": 8,
-     "vec_rank": 25
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "农业农村部：要毫不放松抓好粮食生产 促进“菜篮子”产品优质供给",
-    "bm25_only": 2,
     "vec_only": 1,
-    "both": 5,
+    "both": 6,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "d2a9ef83181feaba",
-   "label": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%",
+   "key": "544f0e2b3f7343fb",
+   "label": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军",
    "cached": false,
    "sections": {
-    "事件概述": "「财政部：1-11月证券交易印花税2675亿元，同比增长44.2%」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.626（爆点），所属板块类目：宏观政策。",
-    "关键信息": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%；前十一个月科学技术支出8904亿元；1—11月税收增速回升至5.6% “有效”财政为明年经济发展蓄力",
+    "事件概述": "「特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.631（爆点），所属板块类目：国际市场。",
+    "关键信息": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军；特朗普暗示韩国应承担更多驻韩美军费用；特朗普：若美韩不能达成贸易协议 将撤出驻韩美军",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-18/doc-inkepxpf9432417.shtml",
+     "title": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217857",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "前十一个月科学技术支出8904亿元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkeqkcc5947511.shtml",
-     "rrf": 0.032,
+     "title": "特朗普暗示韩国应承担更多驻韩美军费用",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959688121.html",
+     "rrf": 0.03226,
      "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "1—11月税收增速回升至5.6% “有效”财政为明年经济发展蓄力",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuut9786977.shtml",
-     "rrf": 0.03151,
-     "bm25_rank": 5,
      "vec_rank": 2
     },
     {
-     "n": 4,
-     "title": "前11月全国一般公共预算收入同比增长4.5%",
+     "n": 3,
+     "title": "特朗普：若美韩不能达成贸易协议 将撤出驻韩美军",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkermps5611265.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0367281.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "特朗普威胁从韩国撤军 要求解决美韩贸易逆差问题",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeumtw3530766.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "韩国总统李在明：所有国家都必须为自身防务承担责任。 韩国计划将国防开支提高到GD",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217860",
+     "rrf": 0.03008,
+     "bm25_rank": 6,
+     "vec_rank": 7
+    },
+    {
+     "n": 6,
+     "title": "特朗普政府绕过国会 向以色列推进近70亿美元军售",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0963884.shtml",
+     "rrf": 0.02701,
+     "bm25_rank": 26,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "报告即将出炉 特朗普再度批评美联储理事库克",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermqu8838881.shtml",
+     "rrf": 0.02686,
+     "bm25_rank": 16,
+     "vec_rank": 13
+    },
+    {
+     "n": 8,
+     "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959762026.html",
+     "rrf": 0.02674,
+     "bm25_rank": 11,
+     "vec_rank": 19
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 2
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "d50c07d41722c256",
+   "label": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+   "cached": false,
+   "sections": {
+    "事件概述": "「乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.631（爆点），所属板块类目：综合。",
+    "关键信息": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）；乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统；消息称扎卢日内有意竞选乌克兰总统",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218018",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkq9516365.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "消息称扎卢日内有意竞选乌克兰总统",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612203959868361.html",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959755758.html",
      "rrf": 0.03125,
      "bm25_rank": 4,
      "vec_rank": 4
     },
     {
      "n": 5,
-     "title": "前11个月全国一般公共预算收入 同比增长4.5%",
+     "title": "英伟达董事会：恢复黄仁勋职务是因为“别无选择”",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequsz2358381.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 3,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "今年1-11月中国财政收入同比增长4.5%",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751329.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inkeufkp9691619.shtml",
+     "rrf": 0.02927,
+     "bm25_rank": 12,
      "vec_rank": 5
     },
     {
-     "n": 7,
-     "title": "顺丰控股：2026年11月快递物流业务收入同比增长7.85%",
+     "n": 6,
+     "title": "美媒曝泽连斯基对特朗普失去耐心，欧洲盟友担忧美援生变",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-18/doc-inkeqcun0670100.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 7,
-     "vec_rank": 10
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmy3634289.shtml",
+     "rrf": 0.02879,
+     "bm25_rank": 8,
+     "vec_rank": 11
+    },
+    {
+     "n": 7,
+     "title": "俄官员：乌克兰问题谈判前景仍不明朗",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612203959874159.html",
+     "rrf": 0.0284,
+     "bm25_rank": 13,
+     "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "国家能源局：2026年11月份全社会用电量同比增长4.3%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217946",
-     "rrf": 0.02878,
-     "bm25_rank": 10,
-     "vec_rank": 9
+     "title": "卢比奥据悉倾向放弃2028年大选",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkcc5936452.shtml",
+     "rrf": 0.02814,
+     "bm25_rank": 17,
+     "vec_rank": 6
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2%",
+    "query": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
     "bm25_only": 1,
-    "vec_only": 0,
-    "both": 6,
-    "neither_topk": 1
+    "vec_only": 3,
+    "both": 4,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "720a00e32493a89f",
+   "key": "852a738b7142c006",
    "label": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
    "cached": false,
    "sections": {
@@ -379,100 +473,6 @@
     "bm25_only": 0,
     "vec_only": 0,
     "both": 8,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "5b056da5b9a063dd",
-   "label": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回后仍被监管追责",
-   "cached": false,
-   "sections": {
-    "事件概述": "「年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回后仍被监管追责」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.563（爆点），所属板块类目：金融市场。",
-    "关键信息": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回；年内94家企业终止IPO：北交所占比近六成，有企业主动撤回后仍被监管追责；A股IPO项目“年关”加速撤回",
-    "市场影响": "关联板块代码：BK0697。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回后仍被监管追责",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217605",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "年内94家企业终止IPO：北交所占比近六成，有企业主动撤回后仍被监管追责",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketqqe9260327.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "A股IPO项目“年关”加速撤回",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959513883.html",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "年内90家企业终止A股IPO，央企也撤单",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkermps5555006.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "收盘跌破1元面值，*ST华西业绩变脸索赔启动",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-18/doc-inkepten6077600.shtml",
-     "rrf": 0.02662,
-     "bm25_rank": 5,
-     "vec_rank": 29
-    },
-    {
-     "n": 6,
-     "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqcun0653197.shtml",
-     "rrf": 0.01538,
-     "bm25_rank": null,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "锦富技术：赛尔新能源终止4.03亿元转让5%公司股份",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-18/doc-inkeqcvf6021082.shtml",
-     "rrf": 0.01515,
-     "bm25_rank": 6,
-     "vec_rank": null
-    },
-    {
-     "n": 8,
-     "title": "深交所本周对10起重大事项开展核查",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217596",
-     "rrf": 0.01515,
-     "bm25_rank": null,
-     "vec_rank": 6
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "年内94家企业终止IPO：北交所占比近六成；有企业审核期间业绩“变脸”；主动撤回",
-    "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
     "neither_topk": 0
    },
    "elapsed": 0.0
