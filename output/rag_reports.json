@@ -1,287 +1,193 @@
 {
  "engine": "template(降级)",
- "n_clusters": 55,
+ "n_clusters": 53,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.2,
+ "elapsed": 4.3,
  "reports": [
   {
-   "key": "5162d5f27973e176",
-   "label": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
+   "key": "5f916cab5d8a777a",
+   "label": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
    "cached": false,
    "sections": {
-    "事件概述": "「也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.76（爆点），所属板块类目：综合。",
-    "关键信息": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路；胡塞武装称袭击沙特贾赞三座发电站；胡塞武装称袭击沙特吉赞地区三座电站",
-    "市场影响": "关联板块代码：BK1481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217998",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "胡塞武装称袭击沙特贾赞三座发电站",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218004",
-     "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "胡塞武装称袭击沙特吉赞地区三座电站",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkm8720237.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 2,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218128",
-     "rrf": 0.0308,
-     "bm25_rank": 7,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "互袭持续 胡塞武装威胁袭击沙特所有红海港口",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612203959855049.html",
-     "rrf": 0.03055,
-     "bm25_rank": 4,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "沙特领导的联军：胡塞武装袭击吉赞港",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxve3064993.shtml",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
-     "vec_rank": 6
-    },
-    {
-     "n": 7,
-     "title": "沙特主导联军称吉达一天然气公司遭胡塞武装袭击",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218064",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
-     "vec_rank": 8
-    },
-    {
-     "n": 8,
-     "title": "也门胡塞武装对沙特吉达港等地发出袭击警告",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218027",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
-     "vec_rank": 5
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
-    "bm25_only": 0,
-    "vec_only": 0,
-    "both": 8,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "7bdd87afaca4e27d",
-   "label": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
-   "cached": false,
-   "sections": {
-    "事件概述": "「乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.693（爆点），所属板块类目：综合。",
-    "关键信息": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）；乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统；消息称扎卢日内有意竞选乌克兰总统",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218018",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkq9516365.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "消息称扎卢日内有意竞选乌克兰总统",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612203959868361.html",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959755758.html",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "美媒曝泽连斯基对特朗普失去耐心，欧洲盟友担忧美援生变",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmy3634289.shtml",
-     "rrf": 0.02963,
-     "bm25_rank": 7,
-     "vec_rank": 8
-    },
-    {
-     "n": 6,
-     "title": "万斯遭共和党活动人士嘘声，2028 年影子竞选升温",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8612461.shtml",
-     "rrf": 0.02908,
-     "bm25_rank": 5,
-     "vec_rank": 13
-    },
-    {
-     "n": 7,
-     "title": "英伟达董事会：恢复黄仁勋职务是因为“别无选择”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inkeufkp9691619.shtml",
-     "rrf": 0.02908,
-     "bm25_rank": 13,
-     "vec_rank": 5
-    },
-    {
-     "n": 8,
-     "title": "俄官员：乌克兰问题谈判前景仍不明朗",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612203959874159.html",
-     "rrf": 0.02867,
-     "bm25_rank": 14,
-     "vec_rank": 6
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "695c5dc824f5dfc5",
-   "label": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%",
-   "cached": false,
-   "sections": {
-    "事件概述": "「快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.69（爆点），所属板块类目：汽车出行。",
-    "关键信息": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6；港股高开高走，恒生科技指数涨超1%；蔚来-SW早盘高开逾7% 全新ET5T正式发布并开启预订",
+    "事件概述": "「纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.788（爆点），所属板块类目：AI与大模型。",
+    "关键信息": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌；纳斯达克100指数转跌 此前曾上涨0.6%；纳斯达克100指数跌幅扩大至0.5%",
     "市场影响": "关联板块代码：BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkevxve3161691.shtml",
+     "title": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218580",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "港股高开高走，恒生科技指数涨超1%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-21/doc-inkeweay8585025.shtml",
+     "title": "纳斯达克100指数转跌 此前曾上涨0.6%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960554826.html",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "蔚来-SW早盘高开逾7% 全新ET5T正式发布并开启预订",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkewece1205069.shtml",
-     "rrf": 0.03102,
+     "title": "纳斯达克100指数跌幅扩大至0.5%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960564617.html",
+     "rrf": 0.03175,
      "bm25_rank": 3,
-     "vec_rank": 6
-    },
-    {
-     "n": 4,
-     "title": "香港恒生指数开盘涨0.14%，恒生科技指数涨0.49%。蔚来涨6%，小鹏集团涨4",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218170",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
      "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "恒生科技指数涨超2% 汽车股强势拉升 小鹏涨超9%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-21/doc-inkewece1226418.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
+     "n": 4,
+     "title": "Anthropic跌幅扩大至10%，结束之前连续六个交易日上涨的趋势，创11月2",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218588",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
      "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "创业板指涨超1%，沪指涨0.32%，深成指涨0.78%，网络安全、量子科技、影视",
+     "n": 5,
+     "title": "美股开盘：纳斯达克100指数涨0.5%",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218185",
-     "rrf": 0.02901,
-     "bm25_rank": 7,
-     "vec_rank": 11
+     "url": "https://wallstreetcn.com/livenews/3218570",
+     "rrf": 0.03009,
+     "bm25_rank": 8,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "Anthropic股价终结六日连涨 恐创上市以来最大单日跌幅",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexmwk8502188.shtml",
+     "rrf": 0.02924,
+     "bm25_rank": 11,
+     "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "港股人工智能股走强 深演智能涨超22%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612213960021272.html",
-     "rrf": 0.02633,
-     "bm25_rank": 26,
-     "vec_rank": 8
+     "title": "纳斯达克100指数调样在即 多只跨境ETF将跟随调仓",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtpk1323962.shtml",
+     "rrf": 0.02881,
+     "bm25_rank": 7,
+     "vec_rank": 12
     },
     {
      "n": 8,
-     "title": "心动上线AI游戏平台，AI重塑游戏与视频创作，港股通互联网ETF永赢盘中涨超3%！",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612213960051184.html",
-     "rrf": 0.02535,
-     "bm25_rank": 16,
-     "vec_rank": 22
+     "title": "美股期货，走高！科技股盘前反弹，英伟达一度涨超3%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkexfqs1212324.shtml",
+     "rrf": 0.02854,
+     "bm25_rank": 5,
+     "vec_rank": 16
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6",
+    "query": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "234345c68d7021c1",
+   "label": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份",
+   "cached": false,
+   "sections": {
+    "事件概述": "「已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.78（爆点），所属板块类目：综合。",
+    "关键信息": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份；广田集团：深投控拟购买公司股份 金额不低于1亿元且不超过2亿元；深圳国资再次驰援！广田集团：深投控拟购买最高2亿元股份",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqq2964037.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "广田集团：深投控拟购买公司股份 金额不低于1亿元且不超过2亿元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkexfqq2904405.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "深圳国资再次驰援！广田集团：深投控拟购买最高2亿元股份",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkexfqi7540733.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "股价仅剩0.88元！广田集团控股股东拟出手增持：最高2.66亿元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-20/doc-inkeurzp8158795.shtml",
+     "rrf": 0.0308,
+     "bm25_rank": 7,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "广田集团：控股股东拟增持1.33亿元至2.66亿元股份",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612203959855477.html",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "两连涨停！002368，最新提示！前三季度亏损近4.6亿元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeumsm9706593.shtml",
+     "rrf": 0.02971,
+     "bm25_rank": 4,
+     "vec_rank": 11
+    },
+    {
+     "n": 7,
+     "title": "002482，控股股东拟大手笔增持，股价仅剩0.88元！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeurzs8992179.shtml",
+     "rrf": 0.02797,
+     "bm25_rank": 21,
+     "vec_rank": 4
+    },
+    {
+     "n": 8,
+     "title": "股价首次跌破1元！002024，紧急宣布大额回购计划",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/china/2026-12-21/doc-inkexfqn8592580.shtml",
+     "rrf": 0.02759,
+     "bm25_rank": 12,
+     "vec_rank": 13
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份",
     "bm25_only": 1,
     "vec_only": 1,
     "both": 5,
@@ -290,190 +196,284 @@
    "elapsed": 0.0
   },
   {
-   "key": "4a73fbab7a5493cf",
-   "label": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026",
+   "key": "0240358b18c887ba",
+   "label": "哈尔滨市政府被约谈后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问",
    "cached": false,
    "sections": {
-    "事件概述": "「财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.689（爆点），所属板块类目：综合。",
-    "关键信息": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳；周末要闻汇总：证监会召开座谈会，“尊界V800事件”调查结果公布；韩文秀：要扎实有序化解地方政府债务风险",
+    "事件概述": "「哈尔滨市政府被约谈后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.765（爆点），所属板块类目：综合。",
+    "关键信息": "哈尔滨市政府被约谈后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪；黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施；国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026年12218日",
+     "title": "哈尔滨市政府被约谈后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问责",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/y/2026-12-21/doc-inkevxux7684025.shtml",
+     "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketqnv9895147.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "周末要闻汇总：证监会召开座谈会，“尊界V800事件”调查结果公布",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeumtu9087048.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
-    },
-    {
-     "n": 3,
-     "title": "韩文秀：要扎实有序化解地方政府债务风险",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218047",
-     "rrf": 0.03037,
-     "bm25_rank": 9,
+     "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612203959862774.html",
+     "rrf": 0.032,
+     "bm25_rank": 2,
      "vec_rank": 3
     },
     {
-     "n": 4,
-     "title": "韩文秀：打通住房卖旧买新通道",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218052",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
-    },
-    {
-     "n": 5,
-     "title": "早安，沭阳 || 事关养老金，明年将适当提高→",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-21/doc-inkevxvh1257378.shtml",
-     "rrf": 0.03002,
-     "bm25_rank": 2,
-     "vec_rank": 12
-    },
-    {
-     "n": 6,
-     "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 8,
-     "vec_rank": 9
-    },
-    {
-     "n": 7,
-     "title": "财联社汽车早报12月21日",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevxve3146056.shtml",
-     "rrf": 0.02896,
-     "bm25_rank": 4,
-     "vec_rank": 15
-    },
-    {
-     "n": 8,
-     "title": "韩文秀：制定实施以高质量发展促进居民增收政策措施",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218050",
-     "rrf": 0.0274,
-     "bm25_rank": 12,
-     "vec_rank": 14
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳",
-    "bm25_only": 3,
-    "vec_only": 1,
-    "both": 3,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "c4df2119a546412c",
-   "label": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
-   "cached": false,
-   "sections": {
-    "事件概述": "「海南自贸港封关一年，市场监管“国家力量”护航制度创新」由 5 篇报道聚合而成，覆盖 4 家媒体，热度 0.688（爆点），所属板块类目：综合。",
-    "关键信息": "海南自贸港封关一年，市场监管“国家力量”护航制度创新；自贸港封关一年，海南体育加速拥抱世界；经济聚焦：海南自贸港努力落地细化配套政策 全岛封关运作一年，企业更有获得感",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8143040.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "自贸港封关一年，海南体育加速拥抱世界",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuryi9654939.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
      "n": 3,
-     "title": "经济聚焦：海南自贸港努力落地细化配套政策 全岛封关运作一年，企业更有获得感",
+     "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtpk1315074.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "海南：封关一年“零关税”综合受惠面78.9%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketkhh9283331.shtml",
-     "rrf": 0.03128,
-     "bm25_rank": 2,
-     "vec_rank": 6
-    },
-    {
-     "n": 5,
-     "title": "海南自贸港封关一年：封关展新程 开放向未来",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevxve3083738.shtml",
      "rrf": 0.03128,
      "bm25_rank": 6,
      "vec_rank": 2
     },
     {
-     "n": 6,
-     "title": "突破180万人次！“想来就来”的海南欢迎您~",
+     "n": 4,
+     "title": "主播说联播丨严守“四个最严”，呵护“舌尖安全”！",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuut9836271.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketcyn3923823.shtml",
+     "rrf": 0.02878,
+     "bm25_rank": 16,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "市场监管总局：做好重要民生商品稳价保质等工作 维护市场秩序和消费者合法权益",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqq2988433.shtml",
+     "rrf": 0.02697,
+     "bm25_rank": 7,
+     "vec_rank": 23
+    },
+    {
+     "n": 6,
+     "title": "【听】12月21日鹤岗新闻联播",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-21/doc-inkexfqs1169326.shtml",
+     "rrf": 0.02683,
+     "bm25_rank": 24,
+     "vec_rank": 7
     },
     {
      "n": 7,
-     "title": "海南自贸港：免签“朋友圈”扩容 人员往来更便利",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959772174.html",
-     "rrf": 0.02941,
-     "bm25_rank": 8,
-     "vec_rank": 8
+     "title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml",
+     "rrf": 0.02648,
+     "bm25_rank": 22,
+     "vec_rank": 10
     },
     {
      "n": 8,
-     "title": "“中国洋浦港”入籍船舶，再+2！",
+     "title": "杜国明参加萝北县第十九届人民代表大会第一次会议第八代表团审议",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkespap8757494.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 7,
-     "vec_rank": 10
+     "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inkeuryi9641045.shtml",
+     "rrf": 0.02528,
+     "bm25_rank": 25,
+     "vec_rank": 14
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
+    "query": "哈尔滨市政府被约谈后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪",
     "bm25_only": 1,
-    "vec_only": 0,
-    "both": 7,
+    "vec_only": 2,
+    "both": 3,
+    "neither_topk": 2
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "cf1db32b421c0fa7",
+   "label": "胡塞武装加大对关键设施的袭击力度 沙特重要港口遇袭",
+   "cached": false,
+   "sections": {
+    "事件概述": "「胡塞武装加大对关键设施的袭击力度 沙特重要港口遇袭」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.734（爆点），所属板块类目：交运物流。",
+    "关键信息": "胡塞武装加大对关键设施的袭击力度 沙特重要港口遇袭；互袭持续 胡塞武装威胁袭击沙特所有红海港口；也门胡塞武装对沙特吉达港等地发出袭击警告",
+    "市场影响": "关联板块代码：BK1481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "胡塞武装加大对关键设施的袭击力度 沙特重要港口遇袭",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyp7668545.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "互袭持续 胡塞武装威胁袭击沙特所有红海港口",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612203959855049.html",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "也门胡塞武装对沙特吉达港等地发出袭击警告",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218027",
+     "rrf": 0.03128,
+     "bm25_rank": 6,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "沙特领导的联军：胡塞武装袭击吉赞港",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxve3064993.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
+     "vec_rank": 5
+    },
+    {
+     "n": 5,
+     "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218128",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "油价延续涨势 伊朗在中东地区加大对油轮袭击力度",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1248858.shtml",
+     "rrf": 0.03062,
+     "bm25_rank": 2,
+     "vec_rank": 9
+    },
+    {
+     "n": 7,
+     "title": "沙特主导联军称吉达一天然气公司遭胡塞武装袭击",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218064",
+     "rrf": 0.03008,
+     "bm25_rank": 7,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "90天！以防长下“最后通牒”！胡塞武装称袭击沙特天然气公司、港口及输油泵站！霍尔木兹海峡，最新消息→",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkevxux7694529.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 9,
+     "vec_rank": 7
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "胡塞武装加大对关键设施的袭击力度 沙特重要港口遇袭",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 6,
     "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "34533db499535f42",
+   "label": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100%",
+   "cached": false,
+   "sections": {
+    "事件概述": "「港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100%」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.728（爆点），所属板块类目：汽车出行。",
+    "关键信息": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智；港股人工智能股走强 深演智能涨超22%；港股高开高走，恒生科技指数涨超1%",
+    "市场影响": "关联板块代码：BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkewqsr7701808.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "港股人工智能股走强 深演智能涨超22%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960021272.html",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "港股高开高走，恒生科技指数涨超1%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-21/doc-inkeweay8585025.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkevxve3161691.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "心动上线AI游戏平台，AI重塑游戏与视频创作，港股通互联网ETF永赢盘中涨超3%！",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960051184.html",
+     "rrf": 0.02996,
+     "bm25_rank": 3,
+     "vec_rank": 11
+    },
+    {
+     "n": 6,
+     "title": "恒生科技指数涨超2% 汽车股强势拉升 小鹏涨超9%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-21/doc-inkewece1226418.shtml",
+     "rrf": 0.02924,
+     "bm25_rank": 11,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "AI安全走强叠加超节点集采扩容！云计算ETF永赢（517230）盘中涨超3%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960049391.html",
+     "rrf": 0.02538,
+     "bm25_rank": 15,
+     "vec_rank": 23
+    },
+    {
+     "n": 8,
+     "title": "香港恒生指数开盘涨0.14%，恒生科技指数涨0.49%。蔚来涨6%，小鹏集团涨4",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218170",
+     "rrf": 0.01538,
+     "bm25_rank": null,
+     "vec_rank": 5
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智",
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 4,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }

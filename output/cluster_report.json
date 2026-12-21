@@ -1,11 +1,11 @@
 {
- "n_articles": 1446,
+ "n_articles": 1725,
  "mode": "vector",
- "edges": 390,
- "n_components": 1284,
- "n_clusters": 55,
- "n_noise_filtered": 1,
- "n_single_media_filtered": 52,
+ "edges": 556,
+ "n_components": 1499,
+ "n_clusters": 53,
+ "n_noise_filtered": 7,
+ "n_single_media_filtered": 72,
  "active_factors": [
   "burst",
   "coverage",
@@ -13,164 +13,212 @@
   "media"
  ],
  "calibration": {
-  "max_size": 7.0,
-  "max_first": 6.0,
-  "window_days": 3,
+  "max_size": 8.0,
+  "max_first": 8.0,
+  "window_days": 2,
   "n_media_total": 5
  },
  "elapsed": 0.1,
  "level_dist": {
   "爆点": 5,
-  "高热": 11,
-  "升温中": 17,
+  "高热": 10,
+  "升温中": 16,
   "一般": 22
  },
  "top": [
   {
-   "label": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
-   "heat": 0.76,
+   "label": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
+   "heat": 0.788,
    "level": "爆点",
-   "n": 7,
+   "n": 8,
    "media": 3,
-   "cat": "综合",
+   "cat": "AI与大模型",
    "sectors": [
-    "BK1481"
+    "BK0800"
    ],
    "factors": {
     "coverage": 1.0,
-    "burst": 0.712,
-    "duration": 0.667,
+    "burst": 1.0,
+    "duration": 0.5,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    379106,
-    379124,
-    379151,
-    379199,
-    379518,
-    379856,
-    379901
+    381792,
+    381823,
+    381826,
+    381856,
+    381861,
+    381862,
+    381884,
+    381902
    ]
   },
   {
-   "label": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
-   "heat": 0.693,
+   "label": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份",
+   "heat": 0.78,
    "level": "爆点",
-   "n": 4,
+   "n": 7,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.946,
+    "burst": 0.732,
+    "duration": 1.0,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    380603,
+    380662,
+    380713,
+    380830,
+    381517,
+    381626,
+    381781
+   ]
+  },
+  {
+   "label": "哈尔滨市政府被约谈后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问",
+   "heat": 0.765,
+   "level": "爆点",
+   "n": 5,
    "media": 3,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.774,
-    "burst": 0.712,
-    "duration": 0.667,
+    "coverage": 0.815,
+    "burst": 0.631,
+    "duration": 1.0,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    378850,
-    379141,
-    379142,
-    379575
+    380240,
+    380362,
+    380606,
+    381014,
+    381813
    ]
   },
   {
-   "label": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%",
-   "heat": 0.69,
+   "label": "胡塞武装加大对关键设施的袭击力度 沙特重要港口遇袭",
+   "heat": 0.734,
    "level": "爆点",
    "n": 5,
+   "media": 3,
+   "cat": "交运物流",
+   "sectors": [
+    "BK1481"
+   ],
+   "factors": {
+    "coverage": 0.815,
+    "burst": 0.5,
+    "duration": 1.0,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    380270,
+    380597,
+    380937,
+    380984,
+    381429
+   ]
+  },
+  {
+   "label": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100%",
+   "heat": 0.728,
+   "level": "爆点",
+   "n": 6,
    "media": 3,
    "cat": "汽车出行",
    "sectors": [
     "BK0800"
    ],
    "factors": {
-    "coverage": 0.862,
-    "burst": 0.921,
-    "duration": 0.333,
+    "coverage": 0.886,
+    "burst": 0.886,
+    "duration": 0.5,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    380108,
-    380111,
-    380144,
-    380148,
-    380161
+    381193,
+    381196,
+    381230,
+    381234,
+    381247,
+    381386
    ]
   },
   {
    "label": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026",
-   "heat": 0.689,
-   "level": "爆点",
+   "heat": 0.692,
+   "level": "高热",
    "n": 6,
    "media": 3,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.936,
-    "burst": 0.827,
-    "duration": 0.333,
+    "coverage": 0.886,
+    "burst": 0.732,
+    "duration": 0.5,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    379455,
-    379458,
-    379474,
-    379630,
-    379903,
-    379965
+    380533,
+    380536,
+    380553,
+    380710,
+    380986,
+    381049
    ]
   },
   {
-   "label": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
-   "heat": 0.688,
-   "level": "爆点",
-   "n": 5,
-   "media": 4,
-   "cat": "综合",
+   "label": "商品期货开盘，烧碱、国际铜主力合约涨超1%。聚乙烯跌超2%，短线、聚丙烯、丙烯、",
+   "heat": 0.647,
+   "level": "高热",
+   "n": 4,
+   "media": 3,
+   "cat": "大宗与能化",
    "sectors": [],
    "factors": {
-    "coverage": 0.862,
-    "burst": 0.712,
-    "duration": 0.333,
-    "media": 0.8,
+    "coverage": 0.732,
+    "burst": 0.732,
+    "duration": 0.5,
+    "media": 0.6,
     "social": null
    },
    "article_ids": [
-    379008,
-    379026,
-    379032,
-    379386,
-    379654
+    381153,
+    381163,
+    381846,
+    381897
    ]
   },
   {
-   "label": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
-   "heat": 0.683,
+   "label": "帝国烟草拒绝了奥驰亚集团与日本烟草提出的经提高后的现金收购报价 报价为每股38.50英镑",
+   "heat": 0.647,
    "level": "高热",
-   "n": 6,
-   "media": 2,
-   "cat": "AI与大模型",
-   "sectors": [
-    "BK0800"
-   ],
+   "n": 4,
+   "media": 3,
+   "cat": "国际市场",
+   "sectors": [],
    "factors": {
-    "coverage": 0.936,
-    "burst": 1.0,
-    "duration": 0.333,
-    "media": 0.4,
+    "coverage": 0.732,
+    "burst": 0.732,
+    "duration": 0.5,
+    "media": 0.6,
     "social": null
    },
    "article_ids": [
-    378861,
-    378964,
-    378972,
-    379089,
-    379112,
-    379120
+    381417,
+    381808,
+    381809,
+    381837
    ]
   },
   {
@@ -186,87 +234,40 @@
     "BK0465"
    ],
    "factors": {
-    "coverage": 0.862,
-    "burst": 0.921,
-    "duration": 0.333,
+    "coverage": 0.815,
+    "burst": 0.815,
+    "duration": 0.5,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    380149,
-    380150,
-    380167,
-    380169,
-    380191
+    381235,
+    381236,
+    381253,
+    381255,
+    381277
    ]
   },
   {
-   "label": "哈尔滨市政府被约谈后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问",
-   "heat": 0.637,
-   "level": "高热",
-   "n": 5,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.862,
-    "burst": 0.565,
-    "duration": 0.667,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    378803,
-    379115,
-    379173,
-    379288,
-    379527
-   ]
-  },
-  {
-   "label": "股价仅剩0.88元！广田集团控股股东拟出手增持：最高2.66亿元",
-   "heat": 0.595,
+   "label": "微软CEO警告：AI可能给企业网络防御带来“永久性税负”",
+   "heat": 0.6,
    "level": "高热",
    "n": 4,
    "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.774,
-    "burst": 0.827,
-    "duration": 0.333,
+    "coverage": 0.732,
+    "burst": 0.732,
+    "duration": 0.5,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    379524,
-    379583,
-    379633,
-    379749
-   ]
-  },
-  {
-   "label": "汇丰银行、宜家等178个机构官网被注入恶意代码，攻击者钱包已收到加密货币，国安部：警惕正牌官网藏",
-   "heat": 0.583,
-   "level": "高热",
-   "n": 3,
-   "media": 3,
-   "cat": "综合",
-   "sectors": [
-    "BK0475",
-    "BK1283"
-   ],
-   "factors": {
-    "coverage": 0.667,
-    "burst": 0.712,
-    "duration": 0.333,
-    "media": 0.6,
-    "social": null
-   },
-   "article_ids": [
-    379312,
-    379322,
-    379760
+    380912,
+    381360,
+    381785,
+    381854
    ]
   }
  ]
