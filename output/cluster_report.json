@@ -1,11 +1,11 @@
 {
- "n_articles": 1505,
+ "n_articles": 1446,
  "mode": "vector",
- "edges": 380,
- "n_components": 1343,
+ "edges": 390,
+ "n_components": 1284,
  "n_clusters": 55,
- "n_noise_filtered": 2,
- "n_single_media_filtered": 50,
+ "n_noise_filtered": 1,
+ "n_single_media_filtered": 52,
  "active_factors": [
   "burst",
   "coverage",
@@ -13,8 +13,8 @@
   "media"
  ],
  "calibration": {
-  "max_size": 10.0,
-  "max_first": 10.0,
+  "max_size": 7.0,
+  "max_first": 6.0,
   "window_days": 3,
   "n_media_total": 5
  },
@@ -27,107 +27,130 @@
  },
  "top": [
   {
-   "label": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
-   "heat": 0.806,
+   "label": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
+   "heat": 0.76,
    "level": "爆点",
-   "n": 8,
-   "media": 4,
+   "n": 7,
+   "media": 3,
    "cat": "综合",
-   "sectors": [],
+   "sectors": [
+    "BK1481"
+   ],
    "factors": {
-    "coverage": 0.916,
-    "burst": 0.812,
+    "coverage": 1.0,
+    "burst": 0.712,
     "duration": 0.667,
-    "media": 0.8,
+    "media": 0.6,
     "social": null
    },
    "article_ids": [
-    377522,
-    377567,
-    377690,
-    378015,
-    378033,
-    378039,
-    378389,
-    378648
+    379106,
+    379124,
+    379151,
+    379199,
+    379518,
+    379856,
+    379901
    ]
   },
   {
-   "label": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
-   "heat": 0.749,
+   "label": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
+   "heat": 0.693,
    "level": "爆点",
-   "n": 10,
+   "n": 4,
    "media": 3,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 1.0,
-    "burst": 1.0,
+    "coverage": 0.774,
+    "burst": 0.712,
+    "duration": 0.667,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    378850,
+    379141,
+    379142,
+    379575
+   ]
+  },
+  {
+   "label": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%",
+   "heat": 0.69,
+   "level": "爆点",
+   "n": 5,
+   "media": 3,
+   "cat": "汽车出行",
+   "sectors": [
+    "BK0800"
+   ],
+   "factors": {
+    "coverage": 0.862,
+    "burst": 0.921,
     "duration": 0.333,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    377700,
-    377701,
-    377702,
-    377710,
-    377713,
-    377714,
-    377719,
-    377720,
-    377731,
-    377806
+    380108,
+    380111,
+    380144,
+    380148,
+    380161
    ]
   },
   {
-   "label": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军",
-   "heat": 0.631,
+   "label": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026",
+   "heat": 0.689,
    "level": "爆点",
-   "n": 4,
-   "media": 3,
-   "cat": "国际市场",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.671,
-    "burst": 0.578,
-    "duration": 0.667,
-    "media": 0.6,
-    "social": null
-   },
-   "article_ids": [
-    377600,
-    377631,
-    377667,
-    378504
-   ]
-  },
-  {
-   "label": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
-   "heat": 0.631,
-   "level": "爆点",
-   "n": 4,
+   "n": 6,
    "media": 3,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.671,
-    "burst": 0.578,
-    "duration": 0.667,
+    "coverage": 0.936,
+    "burst": 0.827,
+    "duration": 0.333,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    377861,
-    378146,
-    378147,
-    378577
+    379455,
+    379458,
+    379474,
+    379630,
+    379903,
+    379965
+   ]
+  },
+  {
+   "label": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
+   "heat": 0.688,
+   "level": "爆点",
+   "n": 5,
+   "media": 4,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.862,
+    "burst": 0.712,
+    "duration": 0.333,
+    "media": 0.8,
+    "social": null
+   },
+   "article_ids": [
+    379008,
+    379026,
+    379032,
+    379386,
+    379654
    ]
   },
   {
    "label": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
-   "heat": 0.602,
-   "level": "爆点",
+   "heat": 0.683,
+   "level": "高热",
    "n": 6,
    "media": 2,
    "cat": "AI与大模型",
@@ -135,132 +158,115 @@
     "BK0800"
    ],
    "factors": {
-    "coverage": 0.812,
-    "burst": 0.812,
+    "coverage": 0.936,
+    "burst": 1.0,
     "duration": 0.333,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    377872,
-    377974,
-    377981,
-    378095,
-    378117,
-    378125
+    378861,
+    378964,
+    378972,
+    379089,
+    379112,
+    379120
+   ]
+  },
+  {
+   "label": "四部门：加快推动人工智能、区块链等先进技术应用，培育“人工智能+”联运新场景",
+   "heat": 0.643,
+   "level": "高热",
+   "n": 5,
+   "media": 2,
+   "cat": "交运物流",
+   "sectors": [
+    "BK0800",
+    "BK0830",
+    "BK0465"
+   ],
+   "factors": {
+    "coverage": 0.862,
+    "burst": 0.921,
+    "duration": 0.333,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    380149,
+    380150,
+    380167,
+    380169,
+    380191
    ]
   },
   {
    "label": "哈尔滨市政府被约谈后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问",
-   "heat": 0.579,
+   "heat": 0.637,
    "level": "高热",
    "n": 5,
    "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.747,
-    "burst": 0.458,
+    "coverage": 0.862,
+    "burst": 0.565,
     "duration": 0.667,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    377815,
-    378120,
-    378176,
-    378291,
-    378530
+    378803,
+    379115,
+    379173,
+    379288,
+    379527
    ]
   },
   {
-   "label": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
-   "heat": 0.575,
+   "label": "股价仅剩0.88元！广田集团控股股东拟出手增持：最高2.66亿元",
+   "heat": 0.595,
    "level": "高热",
-   "n": 5,
+   "n": 4,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.774,
+    "burst": 0.827,
+    "duration": 0.333,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    379524,
+    379583,
+    379633,
+    379749
+   ]
+  },
+  {
+   "label": "汇丰银行、宜家等178个机构官网被注入恶意代码，攻击者钱包已收到加密货币，国安部：警惕正牌官网藏",
+   "heat": 0.583,
+   "level": "高热",
+   "n": 3,
    "media": 3,
    "cat": "综合",
    "sectors": [
-    "BK1481"
+    "BK0475",
+    "BK1283"
    ],
    "factors": {
-    "coverage": 0.747,
-    "burst": 0.578,
+    "coverage": 0.667,
+    "burst": 0.712,
     "duration": 0.333,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    378112,
-    378129,
-    378156,
-    378202,
-    378521
-   ]
-  },
-  {
-   "label": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-   "heat": 0.575,
-   "level": "高热",
-   "n": 4,
-   "media": 3,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.671,
-    "burst": 0.671,
-    "duration": 0.333,
-    "media": 0.6,
-    "social": null
-   },
-   "article_ids": [
-    378458,
-    378461,
-    378477,
-    378627
-   ]
-  },
-  {
-   "label": "ST华谊：华人文化拟不低于1亿元增持公司股份",
-   "heat": 0.556,
-   "level": "高热",
-   "n": 4,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.671,
-    "burst": 0.458,
-    "duration": 0.667,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    377305,
-    377405,
-    378061,
-    378457
-   ]
-  },
-  {
-   "label": "美联储威廉姆斯：需求因素成为通胀\"新变量\"",
-   "heat": 0.529,
-   "level": "高热",
-   "n": 3,
-   "media": 2,
-   "cat": "国际市场",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.578,
-    "burst": 0.458,
-    "duration": 0.667,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    377393,
-    377403,
-    378466
+    379312,
+    379322,
+    379760
    ]
   }
  ]

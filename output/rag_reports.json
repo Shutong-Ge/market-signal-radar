@@ -5,296 +5,108 @@
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.4,
+ "elapsed": 4.2,
  "reports": [
   {
-   "key": "1241e193d1852a7b",
-   "label": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
+   "key": "5162d5f27973e176",
+   "label": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
    "cached": false,
    "sections": {
-    "事件概述": "「外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升」由 8 篇报道聚合而成，覆盖 4 家媒体，热度 0.806（爆点），所属板块类目：综合。",
-    "关键信息": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升；海南自贸港封关一年，市场监管“国家力量”护航制度创新；海南：封关一年“零关税”综合受惠面78.9%",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.76（爆点），所属板块类目：综合。",
+    "关键信息": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路；胡塞武装称袭击沙特贾赞三座发电站；胡塞武装称袭击沙特吉赞地区三座电站",
+    "市场影响": "关联板块代码：BK1481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkeqqiz1193089.shtml",
+     "title": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217998",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8143040.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
+     "title": "胡塞武装称袭击沙特贾赞三座发电站",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218004",
+     "rrf": 0.032,
+     "bm25_rank": 3,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "海南：封关一年“零关税”综合受惠面78.9%",
+     "title": "胡塞武装称袭击沙特吉赞地区三座电站",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketkhh9283331.shtml",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkestkm8720237.shtml",
      "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "海南自由贸易港封关一周年 跨境金融制度创新红利释放",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequry5806217.shtml",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
+     "bm25_rank": 2,
      "vec_rank": 4
     },
     {
+     "n": 4,
+     "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218128",
+     "rrf": 0.0308,
+     "bm25_rank": 7,
+     "vec_rank": 3
+    },
+    {
      "n": 5,
-     "title": "外媒：海南自贸港持续释放高水平开放红利",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751684.shtml",
-     "rrf": 0.03041,
-     "bm25_rank": 2,
-     "vec_rank": 10
+     "title": "互袭持续 胡塞武装威胁袭击沙特所有红海港口",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612203959855049.html",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
     },
     {
      "n": 6,
-     "title": "海南自贸港封关一年：封关展新程 开放向未来",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
+     "title": "沙特领导的联军：胡塞武装袭击吉赞港",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxve3064993.shtml",
      "rrf": 0.0303,
      "bm25_rank": 6,
      "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "封关一年，中外学者建言海南自贸港提速开放",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
-     "rrf": 0.02988,
-     "bm25_rank": 5,
-     "vec_rank": 9
-    },
-    {
-     "n": 8,
-     "title": "突破180万人次！“想来就来”的海南欢迎您~",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuut9836271.shtml",
-     "rrf": 0.02947,
-     "bm25_rank": 11,
-     "vec_rank": 5
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
-    "bm25_only": 2,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "5f1cda4c7b237785",
-   "label": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
-   "cached": false,
-   "sections": {
-    "事件概述": "「江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.749（爆点），所属板块类目：综合。",
-    "关键信息": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型；尊界V800等车型召回方案已制定；江淮汽车将召回尊界V800等车型",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
+     "title": "沙特主导联军称吉达一天然气公司遭胡塞武装袭击",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217898",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "尊界V800等车型召回方案已制定",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959699493.html",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "江淮汽车将召回尊界V800等车型",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermpr0967462.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "尊界汽车发布召回补偿方案",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959703741.html",
-     "rrf": 0.03078,
-     "bm25_rank": 4,
-     "vec_rank": 6
-    },
-    {
-     "n": 5,
-     "title": "江淮汽车：诚恳接受调查结论，立即启动召回工作",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959701347.html",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
-     "vec_rank": 4
-    },
-    {
-     "n": 6,
-     "title": "江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrwx8911219.shtml",
-     "rrf": 0.03077,
+     "url": "https://wallstreetcn.com/livenews/3218064",
+     "rrf": 0.03009,
      "bm25_rank": 5,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8912393.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 8,
-     "vec_rank": 9
-    },
-    {
-     "n": 8,
-     "title": "一块制动踏板从设计到量产要过多少关？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuwe3737549.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 9,
      "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "也门胡塞武装对沙特吉达港等地发出袭击警告",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218027",
+     "rrf": 0.03009,
+     "bm25_rank": 8,
+     "vec_rank": 5
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 6,
+    "query": "也门胡塞武装称其袭击了沙特阿拉伯吉赞地区的三座发电厂，沙特方面尚未予以证实。（路",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 8,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "544f0e2b3f7343fb",
-   "label": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军",
-   "cached": false,
-   "sections": {
-    "事件概述": "「特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.631（爆点），所属板块类目：国际市场。",
-    "关键信息": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军；特朗普暗示韩国应承担更多驻韩美军费用；特朗普：若美韩不能达成贸易协议 将撤出驻韩美军",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217857",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "特朗普暗示韩国应承担更多驻韩美军费用",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959688121.html",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "特朗普：若美韩不能达成贸易协议 将撤出驻韩美军",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0367281.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "特朗普威胁从韩国撤军 要求解决美韩贸易逆差问题",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeumtw3530766.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "韩国总统李在明：所有国家都必须为自身防务承担责任。 韩国计划将国防开支提高到GD",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217860",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "特朗普政府绕过国会 向以色列推进近70亿美元军售",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0963884.shtml",
-     "rrf": 0.02701,
-     "bm25_rank": 26,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "报告即将出炉 特朗普再度批评美联储理事库克",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermqu8838881.shtml",
-     "rrf": 0.02686,
-     "bm25_rank": 16,
-     "vec_rank": 13
-    },
-    {
-     "n": 8,
-     "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959762026.html",
-     "rrf": 0.02674,
-     "bm25_rank": 11,
-     "vec_rank": 19
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "特朗普威胁韩国：除非支付更多费用，否则将撤出驻韩美军",
-    "bm25_only": 0,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "d50c07d41722c256",
+   "key": "7bdd87afaca4e27d",
    "label": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
    "cached": false,
    "sections": {
-    "事件概述": "「乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.631（爆点），所属板块类目：综合。",
+    "事件概述": "「乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.693（爆点），所属板块类目：综合。",
     "关键信息": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）；乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统；消息称扎卢日内有意竞选乌克兰总统",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -338,38 +150,38 @@
     },
     {
      "n": 5,
-     "title": "英伟达董事会：恢复黄仁勋职务是因为“别无选择”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inkeufkp9691619.shtml",
-     "rrf": 0.02927,
-     "bm25_rank": 12,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
      "title": "美媒曝泽连斯基对特朗普失去耐心，欧洲盟友担忧美援生变",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufmy3634289.shtml",
-     "rrf": 0.02879,
-     "bm25_rank": 8,
-     "vec_rank": 11
-    },
-    {
-     "n": 7,
-     "title": "俄官员：乌克兰问题谈判前景仍不明朗",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612203959874159.html",
-     "rrf": 0.0284,
-     "bm25_rank": 13,
+     "rrf": 0.02963,
+     "bm25_rank": 7,
      "vec_rank": 8
     },
     {
-     "n": 8,
-     "title": "卢比奥据悉倾向放弃2028年大选",
+     "n": 6,
+     "title": "万斯遭共和党活动人士嘘声，2028 年影子竞选升温",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkeqkcc5936452.shtml",
-     "rrf": 0.02814,
-     "bm25_rank": 17,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8612461.shtml",
+     "rrf": 0.02908,
+     "bm25_rank": 5,
+     "vec_rank": 13
+    },
+    {
+     "n": 7,
+     "title": "英伟达董事会：恢复黄仁勋职务是因为“别无选择”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inkeufkp9691619.shtml",
+     "rrf": 0.02908,
+     "bm25_rank": 13,
+     "vec_rank": 5
+    },
+    {
+     "n": 8,
+     "title": "俄官员：乌克兰问题谈判前景仍不明朗",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612203959874159.html",
+     "rrf": 0.02867,
+     "bm25_rank": 14,
      "vec_rank": 6
     }
    ],
@@ -377,102 +189,290 @@
    "retrieval": {
     "query": "乌克兰前武装部队总司令辞去驻英大使职务据悉有意竞选总统。（彭博）",
     "bm25_only": 1,
-    "vec_only": 3,
-    "both": 4,
+    "vec_only": 2,
+    "both": 5,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "852a738b7142c006",
-   "label": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
+   "key": "695c5dc824f5dfc5",
+   "label": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%",
    "cached": false,
    "sections": {
-    "事件概述": "「世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.602（爆点），所属板块类目：AI与大模型。",
-    "关键信息": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石；王毅：促进人工智能技术和服务的可及性；王毅出席世界人工智能合作组织理事会全体会议",
+    "事件概述": "「快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.69（爆点），所属板块类目：汽车出行。",
+    "关键信息": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6；港股高开高走，恒生科技指数涨超1%；蔚来-SW早盘高开逾7% 全新ET5T正式发布并开启预订",
     "市场影响": "关联板块代码：BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217999",
+     "title": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkevxve3161691.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "王毅：促进人工智能技术和服务的可及性",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217972",
+     "title": "港股高开高走，恒生科技指数涨超1%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-21/doc-inkeweay8585025.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "王毅出席世界人工智能合作组织理事会全体会议",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612193959767334.html",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "世界人工智能合作组织进入实体化运行新阶段。（新华社）",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217994",
+     "title": "蔚来-SW早盘高开逾7% 全新ET5T正式发布并开启预订",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkewece1205069.shtml",
      "rrf": 0.03102,
      "bm25_rank": 3,
      "vec_rank": 6
     },
     {
-     "n": 5,
-     "title": "世界人工智能合作组织进入实体化运行新阶段",
+     "n": 4,
+     "title": "香港恒生指数开盘涨0.14%，恒生科技指数涨0.49%。蔚来涨6%，小鹏集团涨4",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3217962",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
+     "url": "https://wallstreetcn.com/livenews/3218170",
+     "rrf": 0.03102,
+     "bm25_rank": 6,
+     "vec_rank": 3
     },
     {
-     "n": 6,
-     "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218003",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
+     "n": 5,
+     "title": "恒生科技指数涨超2% 汽车股强势拉升 小鹏涨超9%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-21/doc-inkewece1226418.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
      "vec_rank": 4
     },
     {
+     "n": 6,
+     "title": "创业板指涨超1%，沪指涨0.32%，深成指涨0.78%，网络安全、量子科技、影视",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218185",
+     "rrf": 0.02901,
+     "bm25_rank": 7,
+     "vec_rank": 11
+    },
+    {
      "n": 7,
-     "title": "早读｜世界人工智能合作组织在上海实体化运行，中国将提供六项支持",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/t/2026-12-20/doc-inketqqh3768138.shtml",
-     "rrf": 0.02986,
-     "bm25_rank": 6,
+     "title": "港股人工智能股走强 深演智能涨超22%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960021272.html",
+     "rrf": 0.02633,
+     "bm25_rank": 26,
      "vec_rank": 8
     },
     {
      "n": 8,
-     "title": "新华财经早报：12月20日",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuut9778950.shtml",
-     "rrf": 0.02963,
-     "bm25_rank": 8,
-     "vec_rank": 7
+     "title": "心动上线AI游戏平台，AI重塑游戏与视频创作，港股通互联网ETF永赢盘中涨超3%！",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960051184.html",
+     "rrf": 0.02535,
+     "bm25_rank": 16,
+     "vec_rank": 22
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
-    "bm25_only": 0,
+    "query": "快讯：恒指高开0.14% 恒科指涨0.49% 科网股活跃 汽车股高开 蔚来涨超6",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "4a73fbab7a5493cf",
+   "label": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026",
+   "cached": false,
+   "sections": {
+    "事件概述": "「财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.689（爆点），所属板块类目：综合。",
+    "关键信息": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳；周末要闻汇总：证监会召开座谈会，“尊界V800事件”调查结果公布；韩文秀：要扎实有序化解地方政府债务风险",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026年12218日",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/y/2026-12-21/doc-inkevxux7684025.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "周末要闻汇总：证监会召开座谈会，“尊界V800事件”调查结果公布",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeumtu9087048.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 3,
+     "title": "韩文秀：要扎实有序化解地方政府债务风险",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218047",
+     "rrf": 0.03037,
+     "bm25_rank": 9,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "韩文秀：打通住房卖旧买新通道",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218052",
+     "rrf": 0.03008,
+     "bm25_rank": 6,
+     "vec_rank": 7
+    },
+    {
+     "n": 5,
+     "title": "早安，沭阳 || 事关养老金，明年将适当提高→",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-21/doc-inkevxvh1257378.shtml",
+     "rrf": 0.03002,
+     "bm25_rank": 2,
+     "vec_rank": 12
+    },
+    {
+     "n": 6,
+     "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 8,
+     "vec_rank": 9
+    },
+    {
+     "n": 7,
+     "title": "财联社汽车早报12月21日",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevxve3146056.shtml",
+     "rrf": 0.02896,
+     "bm25_rank": 4,
+     "vec_rank": 15
+    },
+    {
+     "n": 8,
+     "title": "韩文秀：制定实施以高质量发展促进居民增收政策措施",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218050",
+     "rrf": 0.0274,
+     "bm25_rank": 12,
+     "vec_rank": 14
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳",
+    "bm25_only": 3,
+    "vec_only": 1,
+    "both": 3,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "c4df2119a546412c",
+   "label": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
+   "cached": false,
+   "sections": {
+    "事件概述": "「海南自贸港封关一年，市场监管“国家力量”护航制度创新」由 5 篇报道聚合而成，覆盖 4 家媒体，热度 0.688（爆点），所属板块类目：综合。",
+    "关键信息": "海南自贸港封关一年，市场监管“国家力量”护航制度创新；自贸港封关一年，海南体育加速拥抱世界；经济聚焦：海南自贸港努力落地细化配套政策 全岛封关运作一年，企业更有获得感",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8143040.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "自贸港封关一年，海南体育加速拥抱世界",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuryi9654939.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 3,
+     "title": "经济聚焦：海南自贸港努力落地细化配套政策 全岛封关运作一年，企业更有获得感",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtpk1315074.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "海南：封关一年“零关税”综合受惠面78.9%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketkhh9283331.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 2,
+     "vec_rank": 6
+    },
+    {
+     "n": 5,
+     "title": "海南自贸港封关一年：封关展新程 开放向未来",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 6,
+     "vec_rank": 2
+    },
+    {
+     "n": 6,
+     "title": "突破180万人次！“想来就来”的海南欢迎您~",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuut9836271.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "海南自贸港：免签“朋友圈”扩容 人员往来更便利",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612193959772174.html",
+     "rrf": 0.02941,
+     "bm25_rank": 8,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "“中国洋浦港”入籍船舶，再+2！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkespap8757494.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 7,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "海南自贸港封关一年，市场监管“国家力量”护航制度创新",
+    "bm25_only": 1,
     "vec_only": 0,
-    "both": 8,
+    "both": 7,
     "neither_topk": 0
    },
    "elapsed": 0.0
