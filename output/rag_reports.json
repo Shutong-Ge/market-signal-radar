@@ -1,18 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 63,
+ "n_clusters": 57,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.5,
+ "elapsed": 4.9,
  "reports": [
   {
-   "key": "7681e3a762e4ca68",
+   "key": "0f0ad94d02edc70c",
    "label": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100%",
    "cached": false,
    "sections": {
-    "事件概述": "「港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100%」由 26 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
+    "事件概述": "「港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100%」由 27 篇报道聚合而成，覆盖 4 家媒体，热度 0.953（爆点），所属板块类目：金融市场。",
     "关键信息": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智；港股人工智能股走强 深演智能涨超22%；港股午评：恒指涨0.22% 科指跌1.57% 科网股、芯片股普跌 港口及航运板块",
     "市场影响": "关联板块代码：BK0800、BK1281。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -86,9 +86,9 @@
      "title": "港股V型反弹，恒生指数率先翻红",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-22/doc-inkeyhzv7289039.shtml",
-     "rrf": 0.02821,
+     "rrf": 0.02804,
      "bm25_rank": 5,
-     "vec_rank": 18
+     "vec_rank": 19
     }
    ],
    "degraded": 1,
@@ -102,11 +102,105 @@
    "elapsed": 0.0
   },
   {
-   "key": "27594c1c22befe21",
+   "key": "35537d12ce03037d",
+   "label": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
+   "cached": false,
+   "sections": {
+    "事件概述": "「纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌」由 26 篇报道聚合而成，覆盖 3 家媒体，热度 0.889（爆点），所属板块类目：AI与大模型。",
+    "关键信息": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌；纳斯达克100指数转跌 此前曾上涨0.6%；纳斯达克100指数跌幅扩大至0.5%",
+    "市场影响": "关联板块代码：BK0800、BK1161。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218580",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "纳斯达克100指数转跌 此前曾上涨0.6%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960554826.html",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "纳斯达克100指数跌幅扩大至0.5%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612213960564617.html",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "Anthropic跌幅扩大至10%，结束之前连续六个交易日上涨的趋势，创11月2",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218588",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "美三大股指期货全线转跌",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612223961487263.html",
+     "rrf": 0.03058,
+     "bm25_rank": 3,
+     "vec_rank": 8
+    },
+    {
+     "n": 6,
+     "title": "美股开盘：纳斯达克100指数跌1.4%，半导体指数跌5%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219216",
+     "rrf": 0.03009,
+     "bm25_rank": 8,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "美国股指期货走低 芯片股再遭抛售",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvf7066843.shtml",
+     "rrf": 0.02838,
+     "bm25_rank": 12,
+     "vec_rank": 9
+    },
+    {
+     "n": 8,
+     "title": "美股开盘：纳斯达克100指数涨0.5%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218570",
+     "rrf": 0.02817,
+     "bm25_rank": 10,
+     "vec_rank": 12
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 6,
+    "neither_topk": 2
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "1f5652de129c3272",
    "label": "商品期货开盘，烧碱、国际铜主力合约涨超1%。聚乙烯跌超2%，短线、聚丙烯、丙烯、",
    "cached": false,
    "sections": {
-    "事件概述": "「商品期货开盘，烧碱、国际铜主力合约涨超1%。聚乙烯跌超2%，短线、聚丙烯、丙烯、」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.654（爆点），所属板块类目：大宗与能化。",
+    "事件概述": "「商品期货开盘，烧碱、国际铜主力合约涨超1%。聚乙烯跌超2%，短线、聚丙烯、丙烯、」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.73（爆点），所属板块类目：大宗与能化。",
     "关键信息": "商品期货开盘，烧碱、国际铜主力合约涨超1%。聚乙烯跌超2%，短线、聚丙烯、丙烯、；开盘|国内期货主力合约涨跌不一，钯涨超3%；商品期货开盘，沪银、液化气、焦炭主力合约跌超1%，双胶纸涨超2%，豆粕、豆二涨超",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -171,8 +265,8 @@
      "title": "华泰期货：近日多晶硅连续上涨，工业硅承压走跌",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyhzv7292321.shtml",
-     "rrf": 0.02801,
-     "bm25_rank": 9,
+     "rrf": 0.0278,
+     "bm25_rank": 10,
      "vec_rank": 14
     },
     {
@@ -180,8 +274,8 @@
      "title": "光大期货1221热点追踪：冷修预期升温，玻璃增仓反弹",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkewqsr7636355.shtml",
-     "rrf": 0.0274,
-     "bm25_rank": 13,
+     "rrf": 0.02721,
+     "bm25_rank": 14,
      "vec_rank": 13
     }
    ],
@@ -196,283 +290,189 @@
    "elapsed": 0.0
   },
   {
-   "key": "d7553a13eddba134",
-   "label": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
+   "key": "a9625d7e5ed05c39",
+   "label": "0.41元定格！金科股份触及交易类强制退市，深交所拟终止其上市，不设退市整理期",
    "cached": false,
    "sections": {
-    "事件概述": "「纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌」由 11 篇报道聚合而成，覆盖 3 家媒体，热度 0.637（爆点），所属板块类目：AI与大模型。",
-    "关键信息": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌；纳斯达克100指数转跌 此前曾上涨0.6%；纳斯达克100指数跌幅扩大至0.5%",
-    "市场影响": "关联板块代码：BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218580",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "纳斯达克100指数转跌 此前曾上涨0.6%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612213960554826.html",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "纳斯达克100指数跌幅扩大至0.5%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612213960564617.html",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "Anthropic跌幅扩大至10%，结束之前连续六个交易日上涨的趋势，创11月2",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218588",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "美股开盘：纳斯达克100指数涨0.5%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218570",
-     "rrf": 0.02963,
-     "bm25_rank": 8,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "Anthropic股价终结六日连涨 恐创上市以来最大单日跌幅",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkexmwk8502188.shtml",
-     "rrf": 0.02817,
-     "bm25_rank": 12,
-     "vec_rank": 10
-    },
-    {
-     "n": 7,
-     "title": "Anthropic纳入纳斯达克100 首日股价下跌10%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwk8542075.shtml",
-     "rrf": 0.02814,
-     "bm25_rank": 17,
-     "vec_rank": 6
-    },
-    {
-     "n": 8,
-     "title": "纳斯达克100指数调样在即 多只跨境ETF将跟随调仓",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtpk1323962.shtml",
-     "rrf": 0.02758,
-     "bm25_rank": 7,
-     "vec_rank": 19
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "a8796d6970852144",
-   "label": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026",
-   "cached": false,
-   "sections": {
-    "事件概述": "「财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.627（爆点），所属板块类目：综合。",
-    "关键信息": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳；早安，沭阳 || 事关养老金，明年将适当提高→；周末要闻汇总：证监会召开座谈会，“尊界V800事件”调查结果公布",
+    "事件概述": "「0.41元定格！金科股份触及交易类强制退市，深交所拟终止其上市，不设退市整理期」由 9 篇报道聚合而成，覆盖 2 家媒体，热度 0.692（爆点），所属板块类目：综合。",
+    "关键信息": "0.41元定格！金科股份触及交易类强制退市，深交所拟终止其上市，不设退市整理期；000656，锁定面值退市！连续6个交易日跌停；金科股份：收到终止上市事先告知书 12月23日起停牌",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026年12218日",
+     "title": "0.41元定格！金科股份触及交易类强制退市，深交所拟终止其上市，不设退市整理期",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/y/2026-12-21/doc-inkevxux7684025.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezqvt4892910.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "早安，沭阳 || 事关养老金，明年将适当提高→",
+     "title": "000656，锁定面值退市！连续6个交易日跌停",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-21/doc-inkevxvh1257378.shtml",
-     "rrf": 0.02951,
-     "bm25_rank": 4,
-     "vec_rank": 12
+     "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-21/doc-inkexfqi7512442.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "周末要闻汇总：证监会召开座谈会，“尊界V800事件”调查结果公布",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeumtu9087048.shtml",
-     "rrf": 0.02947,
-     "bm25_rank": 11,
-     "vec_rank": 5
+     "title": "金科股份：收到终止上市事先告知书 12月23日起停牌",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612223961500637.html",
+     "rrf": 0.03175,
+     "bm25_rank": 2,
+     "vec_rank": 4
     },
     {
      "n": 4,
-     "title": "韩文秀：打通住房卖旧买新通道",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3218052",
-     "rrf": 0.02942,
-     "bm25_rank": 9,
-     "vec_rank": 7
+     "title": "股价连续19个交易日低于1元，金科股份：存在被终止上市风险",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/roll/2026-12-21/doc-inkexfqs1166195.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "韩文秀：要扎实有序化解地方政府债务风险",
+     "title": "锁定退市！000656，周二将迎最后交易日",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketzcv8290936.shtml",
-     "rrf": 0.02914,
-     "bm25_rank": 14,
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-21/doc-inkexfqn8533195.shtml",
+     "rrf": 0.03037,
+     "bm25_rank": 9,
+     "vec_rank": 3
+    },
+    {
+     "n": 6,
+     "title": "000656拟被终止上市，明起停牌",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezqvq0831975.shtml",
+     "rrf": 0.03031,
+     "bm25_rank": 5,
+     "vec_rank": 7
+    },
+    {
+     "n": 7,
+     "title": "金科股份，开盘砸停！连续6天跌停，面值退市难逃了……",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkewece1225539.shtml",
+     "rrf": 0.03008,
+     "bm25_rank": 7,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "多家*ST公司触发交易类退市",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-22/doc-inkexsec7432722.shtml",
+     "rrf": 0.02971,
+     "bm25_rank": 4,
+     "vec_rank": 11
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "0.41元定格！金科股份触及交易类强制退市，深交所拟终止其上市，不设退市整理期",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 6,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "ade49093bb904f55",
+   "label": "芯片股拖累韩国Kospi指数下跌 外资连续12个交易日净卖出",
+   "cached": false,
+   "sections": {
+    "事件概述": "「芯片股拖累韩国Kospi指数下跌 外资连续12个交易日净卖出」由 5 篇报道聚合而成，覆盖 2 家媒体，热度 0.611（爆点），所属板块类目：综合。",
+    "关键信息": "芯片股拖累韩国Kospi指数下跌 外资连续12个交易日净卖出；开盘：纳指五日来首次下跌，芯片股因新AI芯片出口管制法案领跌；科技股下挫拖累韩国股市收跌逾2%",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "芯片股拖累韩国Kospi指数下跌 外资连续12个交易日净卖出",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyiae1961703.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "开盘：纳指五日来首次下跌，芯片股因新AI芯片出口管制法案领跌",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvq1779388.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 2,
+     "vec_rank": 6
+    },
+    {
+     "n": 3,
+     "title": "科技股下挫拖累韩国股市收跌逾2%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeytrw2652550.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 6,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "美国股指期货走低 芯片股再遭抛售",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezqvf7066843.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
+     "vec_rank": 5
+    },
+    {
+     "n": 5,
+     "title": "日韩股市高开 韩国KOSPI指数开盘上涨1.2%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1240147.shtml",
+     "rrf": 0.02896,
+     "bm25_rank": 15,
      "vec_rank": 4
     },
     {
      "n": 6,
-     "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
-     "rrf": 0.02878,
-     "bm25_rank": 10,
+     "title": "美国众议院通过收紧AI出口管制法案后，芯片股下跌",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkezkpv4934409.shtml",
+     "rrf": 0.02801,
+     "bm25_rank": 14,
      "vec_rank": 9
     },
     {
      "n": 7,
-     "title": "财联社汽车早报12月21日",
+     "title": "Anthropic入指行情退潮 股价因获利回吐而重挫",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevxve3146056.shtml",
-     "rrf": 0.02791,
-     "bm25_rank": 7,
-     "vec_rank": 17
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexsec7442706.shtml",
+     "rrf": 0.02786,
+     "bm25_rank": 8,
+     "vec_rank": 16
     },
     {
      "n": 8,
-     "title": "首提“稳市机制”：如何通过制度创新稳住市场预期？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkexsec7408410.shtml",
-     "rrf": 0.02753,
-     "bm25_rank": 8,
+     "title": "韩国首尔综指下跌1%，至5236.53点。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218738",
+     "rrf": 0.02775,
+     "bm25_rank": 7,
      "vec_rank": 18
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳",
-    "bm25_only": 3,
-    "vec_only": 3,
-    "both": 1,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "7bea531c7cc91301",
-   "label": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份",
-   "cached": false,
-   "sections": {
-    "事件概述": "「已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.58（爆点），所属板块类目：综合。",
-    "关键信息": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份；广田集团：深投控拟购买公司股份 金额不低于1亿元且不超过2亿元；深圳国资再次驰援！广田集团：深投控拟购买最高2亿元股份",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkexfqq2964037.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "广田集团：深投控拟购买公司股份 金额不低于1亿元且不超过2亿元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkexfqq2904405.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "深圳国资再次驰援！广田集团：深投控拟购买最高2亿元股份",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkexfqi7540733.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "股价仅剩0.88元！广田集团控股股东拟出手增持：最高2.66亿元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-20/doc-inkeurzp8158795.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "广田集团：控股股东拟增持1.33亿元至2.66亿元股份",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612203959855477.html",
-     "rrf": 0.03078,
-     "bm25_rank": 4,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "两连涨停！002368，最新提示！前三季度亏损近4.6亿元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeumsm9706593.shtml",
-     "rrf": 0.02908,
-     "bm25_rank": 5,
-     "vec_rank": 13
-    },
-    {
-     "n": 7,
-     "title": "002482，控股股东拟大手笔增持，股价仅剩0.88元！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeurzs8992179.shtml",
-     "rrf": 0.02797,
-     "bm25_rank": 21,
-     "vec_rank": 4
-    },
-    {
-     "n": 8,
-     "title": "股价首次跌破1元！002024，紧急宣布大额回购计划",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-21/doc-inkexfqn8592580.shtml",
-     "rrf": 0.02722,
-     "bm25_rank": 12,
-     "vec_rank": 15
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "已连续14日股价低于1元，广田集团今日涨停，深投控拟最多2亿元买入股份",
-    "bm25_only": 1,
+    "query": "芯片股拖累韩国Kospi指数下跌 外资连续12个交易日净卖出",
+    "bm25_only": 2,
     "vec_only": 1,
-    "both": 5,
+    "both": 4,
     "neither_topk": 1
    },
    "elapsed": 0.0

@@ -2,11 +2,11 @@
  "summary": {
   "n_queries": 9,
   "top_k": 8,
-  "avg_jaccard": 0.473,
-  "avg_rank_diff": 0.54,
-  "avg_missed_by_bm25": 1.56,
-  "avg_missed_by_vector": 2.0,
-  "conclusion": "两路召回集平均重合度仅 47%；即便重合的文档，两路名次平均相差 0.54 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.56 篇最终进入 Top8 的文档；只用向量则漏掉 2.0 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.506,
+  "avg_rank_diff": 0.91,
+  "avg_missed_by_bm25": 1.78,
+  "avg_missed_by_vector": 1.78,
+  "conclusion": "两路召回集平均重合度仅 51%；即便重合的文档，两路名次平均相差 0.91 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.78 篇最终进入 Top8 的文档；只用向量则漏掉 1.78 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
@@ -33,8 +33,35 @@
    "jaccard": 0.455,
    "rank_diff": 1.0,
    "missed_by_bm25": 2,
-   "missed_by_vector": 2,
+   "missed_by_vector": 1,
    "example_top1": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100"
+  },
+  {
+   "type": "原标题式",
+   "query": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthro",
+   "jaccard": 0.6,
+   "rank_diff": 1.33,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
+   "example_top1": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌"
+  },
+  {
+   "type": "关键词式",
+   "query": "纳斯达克 指数 转跌 半导体 指数 一度",
+   "jaccard": 0.6,
+   "rank_diff": 2.0,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
+   "example_top1": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "纳斯达克指数转跌，半导体指数跌。 Anthropic PBC",
+   "jaccard": 0.455,
+   "rank_diff": 1.4,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 2,
+   "example_top1": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌"
   },
   {
    "type": "原标题式",
@@ -62,33 +89,6 @@
    "missed_by_bm25": 2,
    "missed_by_vector": 2,
    "example_top1": "商品期货开盘，烧碱、国际铜主力合约涨超1%。聚乙烯跌超2%，短线、聚丙烯、丙烯、"
-  },
-  {
-   "type": "原标题式",
-   "query": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthro",
-   "jaccard": 0.455,
-   "rank_diff": 0.2,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌"
-  },
-  {
-   "type": "关键词式",
-   "query": "纳斯达克 指数 转跌 半导体 指数 一度",
-   "jaccard": 0.455,
-   "rank_diff": 0.6,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 2,
-   "example_top1": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "纳斯达克指数转跌，半导体指数跌。 Anthropic PBC",
-   "jaccard": 0.455,
-   "rank_diff": 0.6,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 2,
-   "example_top1": "纳斯达克100指数转跌，半导体指数跌1.3%。 Anthropic PBC一度跌"
   }
  ]
 }
