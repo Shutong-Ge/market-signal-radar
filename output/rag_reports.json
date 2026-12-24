@@ -1,112 +1,206 @@
 {
  "engine": "template(降级)",
- "n_clusters": 60,
+ "n_clusters": 57,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 3.6,
+ "elapsed": 3.8,
  "reports": [
   {
-   "key": "61923b916b8d312a",
-   "label": "12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将出口水平略低芯片",
+   "key": "59f673b26a70e576",
+   "label": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨超4%",
    "cached": false,
    "sections": {
-    "事件概述": "「12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将出口水平略低芯片」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.784（爆点），所属板块类目：半导体。",
-    "关键信息": "12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将；原油：油价下跌 特朗普称暂无立即打击伊朗的计划；大宗商品综述：油价跌 铜价挫 芯片出口管制担忧 金价震荡",
-    "市场影响": "关联板块代码：BK1161。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨超4%」由 17 篇报道聚合而成，覆盖 3 家媒体，热度 0.814（爆点），所属板块类目：金融市场。",
+    "关键信息": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨；快讯：恒指高开0.86% 恒科指涨1.03% 科网股普涨 AI应用股活跃；恒生科技指数上涨3% 腾讯控股涨6%",
+    "市场影响": "关联板块代码：BK1271、BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将出口水平略低芯片 英伟达反弹",
+     "title": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨超4%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqyt7127105.shtml",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-23/doc-inkfciem6683729.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "原油：油价下跌 特朗普称暂无立即打击伊朗的计划",
+     "title": "快讯：恒指高开0.86% 恒科指涨1.03% 科网股普涨 AI应用股活跃",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksv7203477.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-23/doc-inkfasik7715722.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "大宗商品综述：油价跌 铜价挫 芯片出口管制担忧 金价震荡",
+     "title": "恒生科技指数上涨3% 腾讯控股涨6%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612233962157191.html",
+     "rrf": 0.03102,
+     "bm25_rank": 6,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "港股涨幅扩大，三大指数均涨逾2%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqyn7449146.shtml",
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-23/doc-inkfasia1600696.shtml",
      "rrf": 0.03101,
      "bm25_rank": 5,
      "vec_rank": 4
     },
     {
-     "n": 4,
-     "title": "12月23日隔夜要闻：美股收跌纳指跌超1% 油价涨逾3% 铜价跌破12000美元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamzm1165070.shtml",
-     "rrf": 0.0308,
-     "bm25_rank": 7,
-     "vec_rank": 3
-    },
-    {
      "n": 5,
-     "title": "华泰期货：特朗普表态无意打击伊朗，油价大幅回落",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevhr7133754.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
+     "title": "港股大型科网股走强 腾讯涨幅扩大至5%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612233962153362.html",
+     "rrf": 0.03083,
+     "bm25_rank": 2,
+     "vec_rank": 8
     },
     {
      "n": 6,
-     "title": "美股期货上涨 特朗普据报对芯片出口管制法案持谨慎态度",
+     "title": "港股高开高走 恒生指数涨幅扩大逾2%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze1576413.shtml",
-     "rrf": 0.02859,
-     "bm25_rank": 8,
-     "vec_rank": 12
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-23/doc-inkfasii1174792.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
     },
     {
      "n": 7,
-     "title": "欧洲天然气价格回落 特朗普称暂无立即打击伊朗的计划",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfctuf6625305.shtml",
-     "rrf": 0.02807,
-     "bm25_rank": 3,
-     "vec_rank": 22
+     "title": "香港恒生指数开盘涨0.86%，恒生科技指数涨1.03%。腾讯涨2%，阿里巴巴、美",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219426",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
+     "vec_rank": 6
     },
     {
      "n": 8,
-     "title": "极致反转！两油大跌逾3%回吐前日涨幅、SC夜盘跌4.41%，暂不动武与EIA累库共振",
+     "title": "恒生指数、恒生科技指数双双转涨 MINIMAX领涨科指",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevhr7043560.shtml",
-     "rrf": 0.02705,
-     "bm25_rank": 21,
-     "vec_rank": 8
+     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-24/doc-inkfevha1292989.shtml",
+     "rrf": 0.02967,
+     "bm25_rank": 10,
+     "vec_rank": 5
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将",
-    "bm25_only": 2,
+    "query": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨",
+    "bm25_only": 0,
     "vec_only": 1,
-    "both": 5,
+    "both": 7,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "1b5e1dc553aaba8f",
+   "key": "0d5298631bb188f6",
+   "label": "商品期货开盘，液化气主力合约涨3%，原油涨近3%，LU燃油、BR橡胶、燃料油涨超",
+   "cached": false,
+   "sections": {
+    "事件概述": "「商品期货开盘，液化气主力合约涨3%，原油涨近3%，LU燃油、BR橡胶、燃料油涨超」由 14 篇报道聚合而成，覆盖 3 家媒体，热度 0.765（爆点），所属板块类目：大宗与能化。",
+    "关键信息": "商品期货开盘，液化气主力合约涨3%，原油涨近3%，LU燃油、BR橡胶、燃料油涨超；商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、；开盘|国内期货主力合约涨跌不一 液化石油气（LPG）涨超3%",
+    "市场影响": "关联板块代码：BK1361。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "商品期货开盘，液化气主力合约涨3%，原油涨近3%，LU燃油、BR橡胶、燃料油涨超",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219420",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220070",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "开盘|国内期货主力合约涨跌不一 液化石油气（LPG）涨超3%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-23/doc-inkfamzm1237839.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "国内商品期货夜盘开盘 主力合约多数下跌",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612233962522922.html",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
+     "vec_rank": 6
+    },
+    {
+     "n": 5,
+     "title": "夜盘期货开盘，原油跌超3%，对二甲苯、合成橡胶、苯乙烯、低硫燃油、沥青、乙二醇、",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219838",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "收评|国内期货主力合约跌多涨少 铂涨超5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkffnem7544060.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "高开低走，双焦期价还能涨吗？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/2026-12-24/doc-inkffncu1249796.shtml",
+     "rrf": 0.02879,
+     "bm25_rank": 8,
+     "vec_rank": 11
+    },
+    {
+     "n": 8,
+     "title": "地缘再添一把火，两油大涨逾3%布油逼近94美元，凌晨API库存超预期累库",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-23/doc-inkfamze0625171.shtml",
+     "rrf": 0.02878,
+     "bm25_rank": 9,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "商品期货开盘，液化气主力合约涨3%，原油涨近3%，LU燃油、BR橡胶、燃料油涨超",
+    "bm25_only": 1,
+    "vec_only": 0,
+    "both": 6,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "9cebdd32220043db",
    "label": "美国11月个人消费支出(PCE)环比 0.4%，预期 0.3%，前值 0.3%。",
    "cached": false,
    "sections": {
-    "事件概述": "「美国11月个人消费支出(PCE)环比 0.4%，预期 0.3%，前值 0.3%。」由 12 篇报道聚合而成，覆盖 4 家媒体，热度 0.75（爆点），所属板块类目：综合。",
+    "事件概述": "「美国11月个人消费支出(PCE)环比 0.4%，预期 0.3%，前值 0.3%。」由 12 篇报道聚合而成，覆盖 4 家媒体，热度 0.758（爆点），所属板块类目：综合。",
     "关键信息": "美国11月个人消费支出(PCE)环比 0.4%，预期 0.3%，前值 0.3%。；美国三季度个人消费支出(PCE)年化季环比终值 3.9%，预期 4.1%，初值 ；美国11月个人收入环比增长0.3% 预期0.3%",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -180,8 +274,8 @@
      "title": "加拿大10月GDP环比 0.2%，前值 -0.3%。",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3219823",
-     "rrf": 0.02858,
-     "bm25_rank": 9,
+     "rrf": 0.02837,
+     "bm25_rank": 10,
      "vec_rank": 11
     }
    ],
@@ -196,12 +290,12 @@
    "elapsed": 0.0
   },
   {
-   "key": "f5463dfaef6dd0e4",
+   "key": "baf6fbfc0f1a7fc1",
    "label": "1-11月电商数据出炉：智能商品热销 “丝路电商”销售额近10亿元",
    "cached": false,
    "sections": {
-    "事件概述": "「1-11月电商数据出炉：智能商品热销 “丝路电商”销售额近10亿元」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.729（爆点），所属板块类目：消费零售。",
-    "关键信息": "1-11月电商数据出炉：智能商品热销 “丝路电商”销售额近10亿元；商务部电商市场简报：前11月产业电商转型提速，线上线下消费融合互促；温州新增3家省级跨境电商园 总数达10家稳居全省前三",
+    "事件概述": "「1-11月电商数据出炉：智能商品热销 “丝路电商”销售额近10亿元」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.736（爆点），所属板块类目：消费零售。",
+    "关键信息": "1-11月电商数据出炉：智能商品热销 “丝路电商”销售额近10亿元；商务部电商市场简报：前11月产业电商转型提速，线上线下消费融合互促；前11个月消费品以旧换新带动销售超2.2万亿元",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -226,21 +320,21 @@
     },
     {
      "n": 3,
-     "title": "温州新增3家省级跨境电商园 总数达10家稳居全省前三",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfezqp7075766.shtml",
-     "rrf": 0.02861,
-     "bm25_rank": 4,
-     "vec_rank": 17
-    },
-    {
-     "n": 4,
      "title": "前11个月消费品以旧换新带动销售超2.2万亿元",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3219440",
-     "rrf": 0.02861,
-     "bm25_rank": 17,
+     "rrf": 0.02896,
+     "bm25_rank": 15,
      "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "从“小散乱”到领跑全省 绥芬河跨境电商实现跨越发展",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754419.shtml",
+     "rrf": 0.02845,
+     "bm25_rank": 4,
+     "vec_rank": 18
     },
     {
      "n": 5,
@@ -253,226 +347,132 @@
     },
     {
      "n": 6,
-     "title": "【丝路话语·蓄势经济向新向优】“国补”持续惠民，商品“换新”更要服务“换优”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfasht6800520.shtml",
-     "rrf": 0.02684,
-     "bm25_rank": 9,
-     "vec_rank": 21
-    },
-    {
-     "n": 7,
      "title": "1-11月我国消费市场亮点纷呈：商品消费稳中提质，服务消费持续扩容",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/china/2026-12-23/doc-inkfasht6803945.shtml",
-     "rrf": 0.02678,
-     "bm25_rank": 26,
+     "rrf": 0.02797,
+     "bm25_rank": 18,
      "vec_rank": 6
     },
     {
+     "n": 7,
+     "title": "温州新增3家省级跨境电商园 总数达10家稳居全省前三",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfezqp7075766.shtml",
+     "rrf": 0.02788,
+     "bm25_rank": 5,
+     "vec_rank": 20
+    },
+    {
      "n": 8,
-     "title": "IDC：预计至2030年全球手持智能相机市场出货量或高于3500万台",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612223961147914.html",
-     "rrf": 0.02642,
-     "bm25_rank": 7,
-     "vec_rank": 27
+     "title": "【丝路话语·蓄势经济向新向优】“国补”持续惠民，商品“换新”更要服务“换优”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfasht6800520.shtml",
+     "rrf": 0.02661,
+     "bm25_rank": 8,
+     "vec_rank": 24
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "1-11月电商数据出炉：智能商品热销 “丝路电商”销售额近10亿元",
-    "bm25_only": 2,
+    "bm25_only": 3,
     "vec_only": 2,
     "both": 2,
-    "neither_topk": 2
+    "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "0be41ae39739ce48",
-   "label": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨超4%",
+   "key": "fefca18439dac455",
+   "label": "12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将出口水平略低芯片",
    "cached": false,
    "sections": {
-    "事件概述": "「港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨超4%」由 20 篇报道聚合而成，覆盖 3 家媒体，热度 0.723（爆点），所属板块类目：金融市场。",
-    "关键信息": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨；快讯：恒指高开0.86% 恒科指涨1.03% 科网股普涨 AI应用股活跃；港股午评：恒指涨0.22% 科指跌1.57% 科网股、芯片股普跌 港口及航运板块",
-    "市场影响": "关联板块代码：BK1271、BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将出口水平略低芯片」由 18 篇报道聚合而成，覆盖 3 家媒体，热度 0.658（爆点），所属板块类目：半导体。",
+    "关键信息": "12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将；原油：油价下跌 特朗普称暂无立即打击伊朗的计划；12月23日隔夜要闻：美股收跌纳指跌超1% 油价涨逾3% 铜价跌破12000美元",
+    "市场影响": "关联板块代码：BK0830。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨超4%",
+     "title": "12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将出口水平略低芯片 英伟达反弹",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-23/doc-inkfciem6683729.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqyt7127105.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "快讯：恒指高开0.86% 恒科指涨1.03% 科网股普涨 AI应用股活跃",
+     "title": "原油：油价下跌 特朗普称暂无立即打击伊朗的计划",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-23/doc-inkfasik7715722.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksv7203477.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "港股午评：恒指涨0.22% 科指跌1.57% 科网股、芯片股普跌 港口及航运板块活跃",
+     "title": "12月23日隔夜要闻：美股收跌纳指跌超1% 油价涨逾3% 铜价跌破12000美元",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeypiy2673708.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamzm1165070.shtml",
+     "rrf": 0.0308,
+     "bm25_rank": 7,
      "vec_rank": 3
     },
     {
      "n": 4,
-     "title": "港股大型科网股走强 腾讯涨幅扩大至5%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612233962153362.html",
-     "rrf": 0.03062,
-     "bm25_rank": 2,
-     "vec_rank": 9
-    },
-    {
-     "n": 5,
-     "title": "恒生科技指数上涨3% 腾讯控股涨6%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612233962157191.html",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
-     "vec_rank": 4
-    },
-    {
-     "n": 6,
-     "title": "港股涨幅扩大，三大指数均涨逾2%",
+     "title": "大宗商品综述：油价跌 铜价挫 芯片出口管制担忧 金价震荡",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-23/doc-inkfasia1600696.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeqyn7449146.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
      "vec_rank": 5
     },
     {
-     "n": 7,
-     "title": "港股高开高走 恒生指数涨幅扩大逾2%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-23/doc-inkfasii1174792.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
-     "vec_rank": 8
-    },
-    {
-     "n": 8,
-     "title": "香港恒生指数开盘涨0.86%，恒生科技指数涨1.03%。腾讯涨2%，阿里巴巴、美",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3219426",
-     "rrf": 0.02963,
-     "bm25_rank": 8,
-     "vec_rank": 7
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "港股收评：恒指涨1.63% 科指涨1.32% 科网股普涨 AI应用股活跃 腾讯涨",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 7,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "6238adb8c9ed2dd2",
-   "label": "政策解读 | 国家发展改革委等部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》",
-   "cached": false,
-   "sections": {
-    "事件概述": "「政策解读 | 国家发展改革委等部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.603（爆点），所属板块类目：综合。",
-    "关键信息": "完善民企参与国家重大项目建设长效机制，方案来了；政策解读 | 国家发展改革委等部门印发《关于完善民营企业参与国家重大项目建设长效；民企参与国家重大项目迎重磅利好，发改委同步再推46个新项目",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "完善民企参与国家重大项目建设长效机制，方案来了",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxx8339250.shtml",
-     "rrf": 0.03252,
-     "bm25_rank": 1,
-     "vec_rank": 2
-    },
-    {
-     "n": 2,
-     "title": "政策解读 | 国家发展改革委等部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfasht6834906.shtml",
-     "rrf": 0.03252,
-     "bm25_rank": 2,
-     "vec_rank": 1
-    },
-    {
-     "n": 3,
-     "title": "民企参与国家重大项目迎重磅利好，发改委同步再推46个新项目",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfctuq1507759.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "中国支持民企主动谋划发起人工智能等领域重大项目",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753113.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
      "n": 5,
-     "title": "操盘必读：影响股市利好或利空消息_2026年12月23日_财经新闻",
+     "title": "华泰期货：特朗普表态无意打击伊朗，油价大幅回落",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/cpbd/2026-12-23/doc-inkfamze1554130.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 5,
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevhr7133754.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
      "vec_rank": 6
     },
     {
      "n": 6,
-     "title": "八部门发文 支持民企参与“六张网”等领域项目",
+     "title": "美股期货上涨 特朗普据报对芯片出口管制法案持谨慎态度",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/gncj/2026-12-23/doc-inkfamyv6813802.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 7,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze1576413.shtml",
+     "rrf": 0.02859,
+     "bm25_rank": 8,
+     "vec_rank": 12
     },
     {
      "n": 7,
-     "title": "46个投资项目向民营企业集中推介",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612233962516229.html",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
+     "title": "欧洲天然气价格回落 特朗普称暂无立即打击伊朗的计划",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfctuf6625305.shtml",
+     "rrf": 0.02853,
+     "bm25_rank": 3,
+     "vec_rank": 19
     },
     {
      "n": 8,
-     "title": "两部门部署开展数据赋能服务业扩能提质行动 支持无形资产投资 培育数字经济企业",
+     "title": "特朗普排除立即对伊动武，布油连跌两日失守90美元",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfeqyn7449887.shtml",
-     "rrf": 0.02786,
-     "bm25_rank": 8,
-     "vec_rank": 16
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffnea7363566.shtml",
+     "rrf": 0.02739,
+     "bm25_rank": 25,
+     "vec_rank": 4
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "政策解读 | 国家发展改革委等部门印发《关于完善民营企业参与国家重大项目建设长效",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 7,
+    "query": "12月24日隔夜要闻：美股收高 俄乌停火 油价下跌 特朗普称暂无打击伊朗计划 将",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 5,
     "neither_topk": 0
    },
    "elapsed": 0.0
