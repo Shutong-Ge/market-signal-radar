@@ -2,84 +2,84 @@
  "summary": {
   "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.467,
-  "avg_rank_diff": 1.49,
-  "avg_missed_by_bm25": 1.38,
-  "avg_missed_by_vector": 2.75,
-  "conclusion": "两路召回集平均重合度仅 47%；即便重合的文档，两路名次平均相差 1.49 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.38 篇最终进入 Top8 的文档；只用向量则漏掉 2.75 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.676,
+  "avg_rank_diff": 1.77,
+  "avg_missed_by_bm25": 1.0,
+  "avg_missed_by_vector": 1.0,
+  "conclusion": "两路召回集平均重合度仅 68%；即便重合的文档，两路名次平均相差 1.77 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.0 篇最终进入 Top8 的文档；只用向量则漏掉 1.0 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
-   "query": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油",
+   "query": "美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持",
    "jaccard": 0.6,
-   "rank_diff": 1.17,
-   "missed_by_bm25": 1,
+   "rank_diff": 1.33,
+   "missed_by_bm25": 0,
    "missed_by_vector": 2,
-   "example_top1": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、"
+   "example_top1": "美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持"
   },
   {
    "type": "关键词式",
-   "query": "商品 期货 开盘 焦煤 主力 合约",
-   "jaccard": 0.333,
-   "rank_diff": 1.5,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 3,
-   "example_top1": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、"
+   "query": "美国 欧洲 司令部 俄罗斯 乌克兰 之间",
+   "jaccard": 0.143,
+   "rank_diff": 2.5,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 4,
+   "example_top1": "美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持"
+  },
+  {
+   "type": "原标题式",
+   "query": "京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通",
+   "jaccard": 1.0,
+   "rank_diff": 2.75,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 0,
+   "example_top1": "京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通试运营"
+  },
+  {
+   "type": "关键词式",
+   "query": "京冀 首条 跨省 城市 轨道交通 号线",
+   "jaccard": 1.0,
+   "rank_diff": 3.0,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 0,
+   "example_top1": "京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通试运营"
   },
   {
    "type": "去数字泛化",
-   "query": "商品期货开盘，焦煤主力合约涨近，焦炭、沪银涨超。原油跌超，L",
+   "query": "京冀首条跨省域城市轨道交通号线 月日首班车起开通试运营",
    "jaccard": 0.778,
    "rank_diff": 2.0,
    "missed_by_bm25": 1,
    "missed_by_vector": 0,
-   "example_top1": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、"
+   "example_top1": "京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通试运营"
   },
   {
    "type": "原标题式",
-   "query": "上证指数开盘报3578.35点，跌0.01%。 深证成指开盘",
-   "jaccard": 0.231,
-   "rank_diff": 0.67,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 5,
-   "example_top1": "上证指数开盘报3578.35点，跌0.01%。 深证成指开盘报10480.32点"
+   "query": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成",
+   "jaccard": 0.778,
+   "rank_diff": 1.14,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 0,
+   "example_top1": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号"
   },
   {
    "type": "关键词式",
-   "query": "上证指数 开盘 深证 成指 开盘",
+   "query": "夜盘 期货 开盘 焦炭 燃油 低硫",
    "jaccard": 0.333,
-   "rank_diff": 3.0,
-   "missed_by_bm25": 4,
-   "missed_by_vector": 3,
-   "example_top1": "上证指数开盘报3578.35点，跌0.01%。 深证成指开盘报10480.32点"
+   "rank_diff": 0.75,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 2,
+   "example_top1": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号"
   },
   {
    "type": "去数字泛化",
-   "query": "上证指数开盘报点，跌。 深证成指开盘报点",
-   "jaccard": 0.231,
-   "rank_diff": 1.67,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 5,
-   "example_top1": "上证指数开盘报3578.35点，跌0.01%。 深证成指开盘报10480.32点"
-  },
-  {
-   "type": "原标题式",
-   "query": "美国总统特朗普：俄罗斯和乌克兰之间的圣诞节停火生效。 停火将",
+   "query": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超；沪银、合成橡胶",
    "jaccard": 0.778,
-   "rank_diff": 0.29,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 1,
-   "example_top1": "美国总统特朗普：俄罗斯和乌克兰之间的圣诞节停火生效。 停火将持续到12月26日。"
-  },
-  {
-   "type": "关键词式",
-   "query": "美国 总统 特朗普 俄罗斯 乌克兰 之间",
-   "jaccard": 0.455,
-   "rank_diff": 1.6,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 3,
-   "example_top1": "美国总统特朗普：俄罗斯和乌克兰之间的圣诞节停火生效。 停火将持续到12月26日。"
+   "rank_diff": 0.71,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 0,
+   "example_top1": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号"
   }
  ]
 }

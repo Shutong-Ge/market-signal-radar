@@ -1,39 +1,227 @@
 {
  "engine": "template(降级)",
- "n_clusters": 57,
+ "n_clusters": 60,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.7,
+ "elapsed": 4.5,
  "reports": [
   {
-   "key": "ff47a57d8060de51",
-   "label": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、",
+   "key": "a1cd560de4870de0",
+   "label": "美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持",
    "cached": false,
    "sections": {
-    "事件概述": "「商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、」由 11 篇报道聚合而成，覆盖 3 家媒体，热度 0.827（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、；夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号；国内商品期货夜盘开盘 主力合约跌多涨少",
+    "事件概述": "「美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.806（爆点），所属板块类目：综合。",
+    "关键信息": "美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持；俄罗斯与乌克兰开始实施节日停火；特朗普说俄乌圣诞节停火已生效",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220070",
+     "title": "美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612253964639277.html",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
+     "title": "俄罗斯与乌克兰开始实施节日停火",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7382413.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "特朗普说俄乌圣诞节停火已生效",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612243963213826.html",
+     "rrf": 0.03151,
+     "bm25_rank": 2,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6842803.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "俄罗斯称未就延长节日停火进行任何谈判",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1233650.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "第一阶段节日停火期间，俄乌互指对方违规",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221121",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "普京：未收到节日期间连续停火的提议",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7282248.shtml",
+     "rrf": 0.02944,
+     "bm25_rank": 6,
+     "vec_rank": 10
+    },
+    {
+     "n": 8,
+     "title": "美大使称美拟13年内售欧洲450亿美元液化天然气",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220482",
+     "rrf": 0.02862,
+     "bm25_rank": 7,
+     "vec_rank": 13
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持",
+    "bm25_only": 2,
+    "vec_only": 0,
+    "both": 6,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "e7ed3e719e333a35",
+   "label": "京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通试运营",
+   "cached": false,
+   "sections": {
+    "事件概述": "「京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通试运营」由 11 篇报道聚合而成，覆盖 3 家媒体，热度 0.774（爆点），所属板块类目：综合。",
+    "关键信息": "京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通试运营；北京地铁22号线周六通车；河北北京通地铁了",
+    "市场影响": "关联板块代码：BK0150。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通试运营",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfhazz6871233.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "北京地铁22号线周六通车",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612243963630752.html",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "河北北京通地铁了",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmimy0534525.shtml",
+     "rrf": 0.03105,
+     "bm25_rank": 2,
+     "vec_rank": 7
+    },
+    {
+     "n": 4,
+     "title": "燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfminp6082612.shtml",
+     "rrf": 0.03102,
+     "bm25_rank": 3,
+     "vec_rank": 6
+    },
+    {
+     "n": 5,
+     "title": "京冀首条跨省域城市轨道交通线路12月26日开通",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220682",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "京冀首条跨省域地铁通车",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmpup6570787.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "京冀首条跨省域地铁开通在即",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfiepr7133726.shtml",
+     "rrf": 0.03062,
+     "bm25_rank": 9,
+     "vec_rank": 2
+    },
+    {
+     "n": 8,
+     "title": "京津冀“串门”新路线，提前带你坐一趟地铁22号线",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfkfyz6428304.shtml",
+     "rrf": 0.02941,
+     "bm25_rank": 8,
+     "vec_rank": 8
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "京冀首条跨省域城市轨道交通22号线 12月26日首班车起开通试运营",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 7,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "069b4d5d37cc20dc",
+   "label": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号",
+   "cached": false,
+   "sections": {
+    "事件概述": "「夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号」由 6 篇报道聚合而成，覆盖 3 家媒体，热度 0.71（爆点），所属板块类目：大宗与能化。",
+    "关键信息": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号；夜盘期货开盘，棉花跌超2%，棉纱、烧碱、低硫燃油、沪镍、沪银跌超1%；合成橡胶、；国内商品期货夜盘开盘 主力合约跌多涨少",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
      "title": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3220470",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "夜盘期货开盘，棉花跌超2%，棉纱、烧碱、低硫燃油、沪镍、沪银跌超1%；合成橡胶、",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221010",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
      "vec_rank": 2
     },
     {
@@ -47,255 +235,67 @@
     },
     {
      "n": 4,
-     "title": "开盘|国内期货主力合约跌多涨少 合成橡胶涨超3%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfiepp6544380.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
      "title": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沪银涨超2%。集运欧线跌超3%，",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3220643",
-     "rrf": 0.03083,
-     "bm25_rank": 2,
-     "vec_rank": 8
-    },
-    {
-     "n": 6,
-     "title": "开盘|国内期货主力合约跌多涨少，SC原油跌超4%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevhk7439119.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "高开低走，双焦期价还能涨吗？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/2026-12-24/doc-inkffncu1249796.shtml",
-     "rrf": 0.03008,
-     "bm25_rank": 7,
-     "vec_rank": 6
-    },
-    {
-     "n": 8,
-     "title": "收评：商品期货跌多涨少 集运欧线跌超6%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/2026-12-25/doc-inkfirci6552851.shtml",
-     "rrf": 0.02879,
-     "bm25_rank": 8,
-     "vec_rank": 11
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "商品期货开盘，焦煤主力合约涨近3%，焦炭、沪银涨超1%。原油跌超4%，LU燃油、",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 7,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "e59457ac0666c7a4",
-   "label": "上证指数开盘报3578.35点，跌0.01%。 深证成指开盘报10480.32点",
-   "cached": false,
-   "sections": {
-    "事件概述": "「上证指数开盘报3578.35点，跌0.01%。 深证成指开盘报10480.32点」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.802（爆点），所属板块类目：金融市场。",
-    "关键信息": "上证指数开盘报3578.35点，跌0.01%。 深证成指开盘报10480.32点；日经225指数开盘跌0.2%。韩国股市今日休市。；A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
-    "市场影响": "关联板块代码：BK1271、BK0800。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "上证指数开盘报3578.35点，跌0.01%。 深证成指开盘报10480.32点",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220078",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "日经225指数开盘跌0.2%。韩国股市今日休市。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220630",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 3,
-     "title": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753941.shtml",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
-    },
-    {
-     "n": 4,
-     "title": "A股成交额创今年以来新低 市场演绎结构性行情",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhtxn7194488.shtml",
-     "rrf": 0.02983,
-     "bm25_rank": 2,
-     "vec_rank": 13
-    },
-    {
-     "n": 5,
-     "title": "主力资金大幅出逃2股",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfizsq0883604.shtml",
-     "rrf": 0.02967,
-     "bm25_rank": 5,
-     "vec_rank": 10
-    },
-    {
-     "n": 6,
-     "title": "A股红利资产获资金抱团 机构：对跨年行情保持信心与耐心",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-24/doc-inkfeekx7268844.shtml",
-     "rrf": 0.02837,
-     "bm25_rank": 10,
-     "vec_rank": 11
-    },
-    {
-     "n": 7,
-     "title": "开盘半小时两市缩量超100亿 预计全天成交不足1.2万亿",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkfevhk7517528.shtml",
-     "rrf": 0.02753,
+     "rrf": 0.03125,
      "bm25_rank": 4,
-     "vec_rank": 24
-    },
-    {
-     "n": 8,
-     "title": "A股市场小幅上扬 人形机器人概念表现亮眼",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhiix6847698.shtml",
-     "rrf": 0.02462,
-     "bm25_rank": 14,
-     "vec_rank": 30
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "上证指数开盘报3578.35点，跌0.01%。 深证成指开盘报10480.32点",
-    "bm25_only": 3,
-    "vec_only": 0,
-    "both": 3,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "5f96813345e5d246",
-   "label": "美国总统特朗普：俄罗斯和乌克兰之间的圣诞节停火生效。 停火将持续到12月26日。",
-   "cached": false,
-   "sections": {
-    "事件概述": "「美国总统特朗普：俄罗斯和乌克兰之间的圣诞节停火生效。 停火将持续到12月26日。」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.726（爆点），所属板块类目：综合。",
-    "关键信息": "美国总统特朗普：俄罗斯和乌克兰之间的圣诞节停火生效。 停火将持续到12月26日。；俄罗斯与乌克兰开始实施节日停火；俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "美国总统特朗普：俄罗斯和乌克兰之间的圣诞节停火生效。 停火将持续到12月26日。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220051",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "俄罗斯与乌克兰开始实施节日停火",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7382413.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6842803.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "美国的欧洲司令部：俄罗斯与乌克兰之间的圣诞停火目前仍在维持",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612253964639277.html",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "俄乌开启节日停火 持久和平仍难实现",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksh1352114.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
      "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "俄罗斯称未就延长节日停火进行任何谈判",
+     "n": 5,
+     "title": "高开低走，双焦期价还能涨吗？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1233650.shtml",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
+     "url": "https://finance.sina.com.cn/money/future/2026-12-24/doc-inkffncu1249796.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
      "vec_rank": 6
     },
     {
-     "n": 7,
-     "title": "普京：未收到节日期间连续停火的提议",
+     "n": 6,
+     "title": "收评：商品期货跌多涨少 集运欧线跌超6%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7282248.shtml",
-     "rrf": 0.02963,
+     "url": "https://finance.sina.com.cn/money/future/2026-12-25/doc-inkfirci6552851.shtml",
+     "rrf": 0.03031,
      "bm25_rank": 7,
-     "vec_rank": 8
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "收评|国内期货主力合约跌多涨少 铂涨超5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkffnem7544060.shtml",
+     "rrf": 0.02944,
+     "bm25_rank": 6,
+     "vec_rank": 10
     },
     {
      "n": 8,
-     "title": "俄乌宣布节日期间停火三次，每次48小时",
+     "title": "国泰君安期货：安全事故扰动但需求端存约束，煤焦冲高回落",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfeqxv6369435.shtml",
-     "rrf": 0.02901,
-     "bm25_rank": 11,
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkffncu1304864.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 10,
      "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "美国总统特朗普：俄罗斯和乌克兰之间的圣诞节停火生效。 停火将持续到12月26日。",
-    "bm25_only": 0,
+    "query": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号",
+    "bm25_only": 1,
     "vec_only": 1,
-    "both": 7,
+    "both": 6,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "641a686379fba98a",
+   "key": "858d5ede4fc34978",
    "label": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应",
    "cached": false,
    "sections": {
-    "事件概述": "「特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.621（爆点），所属板块类目：综合。",
-    "关键信息": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休；特朗普称将签署芯片出口管制法案；“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施",
+    "事件概述": "「特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.641（爆点），所属板块类目：综合。",
+    "关键信息": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休；“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施；特朗普称将签署芯片出口管制法案",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -311,21 +311,21 @@
     },
     {
      "n": 2,
+     "title": "“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/china/2026-12-24/doc-inkffncu1215269.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
      "title": "特朗普称将签署芯片出口管制法案",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfa0894805.shtml",
      "rrf": 0.03151,
      "bm25_rank": 2,
      "vec_rank": 5
-    },
-    {
-     "n": 3,
-     "title": "“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-24/doc-inkffncu1215269.shtml",
-     "rrf": 0.03151,
-     "bm25_rank": 5,
-     "vec_rank": 2
     },
     {
      "n": 4,
@@ -341,54 +341,54 @@
      "title": "外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirau0926716.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
+     "rrf": 0.03126,
+     "bm25_rank": 5,
      "vec_rank": 3
     },
     {
      "n": 6,
-     "title": "美国众议院民主党领袖敦促特朗普签署芯片出口管制法案",
+     "title": "报道：特朗普虽有保留，仍将签署大规模出口管制法案",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7369634.shtml",
-     "rrf": 0.03033,
-     "bm25_rank": 4,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiik1133374.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 6,
      "vec_rank": 8
     },
     {
      "n": 7,
-     "title": "报道：特朗普虽有保留，仍将签署大规模出口管制法案",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiik1133374.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 7,
-     "vec_rank": 10
-    },
-    {
-     "n": 8,
      "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3220971",
-     "rrf": 0.02881,
-     "bm25_rank": 12,
+     "rrf": 0.02944,
+     "bm25_rank": 10,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "中方必将坚决反制",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfkfzc7035543.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 9,
      "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休",
-    "bm25_only": 1,
-    "vec_only": 1,
+    "bm25_only": 0,
+    "vec_only": 2,
     "both": 6,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "a9abc1fb72db98a1",
+   "key": "741230bfa5721c70",
    "label": "绿地控股，保壳战打响！第一大股东增持后股价却大跌近7%，第二大股东也出手了",
    "cached": false,
    "sections": {
-    "事件概述": "「绿地控股，保壳战打响！第一大股东增持后股价却大跌近7%，第二大股东也出手了」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.613（爆点），所属板块类目：综合。",
+    "事件概述": "「绿地控股，保壳战打响！第一大股东增持后股价却大跌近7%，第二大股东也出手了」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.633（爆点），所属板块类目：综合。",
     "关键信息": "绿地控股，保壳战打响！第一大股东增持后股价却大跌近7%，第二大股东也出手了；保壳大战打响！绿地控股第一大股东出手了，今日大涨超7%；绿地控股：第二大股东上海地产今日增持3500万股",
     "市场影响": "关联板块代码：BK0451。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -426,27 +426,27 @@
      "title": "绿地控股：第一大股东格林兰持股比例增至26.06%",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3220427",
-     "rrf": 0.03101,
+     "rrf": 0.03125,
      "bm25_rank": 4,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "昔日千亿房企集体陷入退市危机！金科重整后仍难逃退市，荣盛发展命悬一线，绿地三大股东承诺退市后仍将增持",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-24/doc-inkfevhk7495842.shtml",
-     "rrf": 0.03012,
-     "bm25_rank": 9,
      "vec_rank": 4
     },
     {
-     "n": 6,
+     "n": 5,
      "title": "*ST美谷：控股股东一致行动人拟增持3000万至6000万元",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfiztf7043829.shtml",
-     "rrf": 0.02655,
+     "rrf": 0.02697,
      "bm25_rank": 7,
-     "vec_rank": 26
+     "vec_rank": 23
+    },
+    {
+     "n": 6,
+     "title": "华蓝集团：控股股东拟增持不低于2000万元公司股份",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfizsw7047117.shtml",
+     "rrf": 0.02626,
+     "bm25_rank": 6,
+     "vec_rank": 30
     },
     {
      "n": 7,
@@ -459,12 +459,12 @@
     },
     {
      "n": 8,
-     "title": "华蓝集团：控股股东拟增持不低于2000万元公司股份",
+     "title": "谋划控制权变更，停牌！大连友谊控股股东拟出清持股，接盘方什么来头？",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfizsw7047117.shtml",
-     "rrf": 0.01515,
-     "bm25_rank": 6,
-     "vec_rank": null
+     "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfyn0842748.shtml",
+     "rrf": 0.01538,
+     "bm25_rank": null,
+     "vec_rank": 5
     }
    ],
    "degraded": 1,
