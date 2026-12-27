@@ -1,381 +1,99 @@
 {
  "engine": "template(降级)",
- "n_clusters": 54,
+ "n_clusters": 44,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.8,
+ "elapsed": 4.8,
  "reports": [
   {
-   "key": "689f5381c8f7fd92",
-   "label": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沪银涨超2%。集运欧线跌超3%，",
+   "key": "d71c65cf4bda5197",
+   "label": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显",
    "cached": false,
    "sections": {
-    "事件概述": "「商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沪银涨超2%。集运欧线跌超3%，」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.667（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沪银涨超2%。集运欧线跌超3%，；开盘|国内期货主力合约跌多涨少 合成橡胶涨超3%；收评：商品期货跌多涨少 集运欧线跌超6%",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显」由 10 篇报道聚合而成，覆盖 4 家媒体，热度 0.796（爆点），所属板块类目：宏观政策。",
+    "关键信息": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动；前11个月工业利润同比增长14.8%，电子行业带动作用明显；国家统计局：1—11月份规模以上工业企业利润同比增长14.8%",
+    "市场影响": "关联板块代码：BK0478。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沪银涨超2%。集运欧线跌超3%，",
+     "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220643",
+     "url": "https://wallstreetcn.com/livenews/3221289",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "开盘|国内期货主力合约跌多涨少 合成橡胶涨超3%",
+     "title": "前11个月工业利润同比增长14.8%，电子行业带动作用明显",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfiepp6544380.shtml",
-     "rrf": 0.03226,
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstm5390836.shtml",
+     "rrf": 0.032,
      "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "收评：商品期货跌多涨少 集运欧线跌超6%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/2026-12-25/doc-inkfirci6552851.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
      "vec_rank": 3
     },
     {
-     "n": 4,
-     "title": "国内商品期货夜盘开盘 主力合约跌多涨少",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612253964582437.html",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "夜盘期货开盘，棉花跌超2%，棉纱、烧碱、低硫燃油、沪镍、沪银跌超1%；合成橡胶、",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221010",
-     "rrf": 0.02967,
-     "bm25_rank": 10,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "旺季拐点博弈升温 集运欧线期货显著回落",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcet6709489.shtml",
-     "rrf": 0.02947,
-     "bm25_rank": 5,
-     "vec_rank": 11
-    },
-    {
-     "n": 7,
-     "title": "欧线：主力合约换月，春节临近，市场抢跑运费拐点",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfivks0839138.shtml",
-     "rrf": 0.02904,
-     "bm25_rank": 6,
-     "vec_rank": 12
-    },
-    {
-     "n": 8,
-     "title": "国债期货开盘，30年期主力合约跌0.13%，10年期主力合约跌0.01%，5年期",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220654",
-     "rrf": 0.02899,
-     "bm25_rank": 8,
-     "vec_rank": 10
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沪银涨超2%。集运欧线跌超3%，",
-    "bm25_only": 3,
-    "vec_only": 1,
-    "both": 4,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "fe3b5396942e85b1",
-   "label": "燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通",
-   "cached": false,
-   "sections": {
-    "事件概述": "「燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通」由 11 篇报道聚合而成，覆盖 2 家媒体，热度 0.636（爆点），所属板块类目：综合。",
-    "关键信息": "燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通；燕郊到北京城市副中心11分钟，京冀双城科创跑起来了；京冀首条跨省域地铁通车",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfminp6082612.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "燕郊到北京城市副中心11分钟，京冀双城科创跑起来了",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnkxz5787649.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
-     "vec_rank": 2
-    },
-    {
      "n": 3,
-     "title": "京冀首条跨省域地铁通车",
+     "title": "国家统计局：1—11月份规模以上工业企业利润同比增长14.8%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmpup6570787.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 3,
-     "vec_rank": 6
-    },
-    {
-     "n": 4,
-     "title": "河北北京通地铁了",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmimy0534525.shtml",
-     "rrf": 0.03083,
-     "bm25_rank": 2,
-     "vec_rank": 8
-    },
-    {
-     "n": 5,
-     "title": "京冀首条跨省域地铁开通在即",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfiepr7133726.shtml",
-     "rrf": 0.0308,
-     "bm25_rank": 7,
-     "vec_rank": 3
-    },
-    {
-     "n": 6,
-     "title": "定了！22号线12月26日开通试运营",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfhcac7467125.shtml",
-     "rrf": 0.03012,
-     "bm25_rank": 9,
-     "vec_rank": 4
-    },
-    {
-     "n": 7,
-     "title": "京冀首条跨省域城市轨道交通线路12月26日开通",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220682",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
-     "vec_rank": 5
-    },
-    {
-     "n": 8,
-     "title": "京津冀“串门”新路线，提前带你坐一趟地铁22号线",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfkfyz6428304.shtml",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
-     "vec_rank": 7
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通",
-    "bm25_only": 0,
-    "vec_only": 1,
-    "both": 7,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "0360433477974cc1",
-   "label": "工信部：加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群",
-   "cached": false,
-   "sections": {
-    "事件概述": "「工信部：加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群」由 4 篇报道聚合而成，覆盖 3 家媒体，热度 0.621（爆点），所属板块类目：宏观政策。",
-    "关键信息": "工信部：加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群；【真抓实干·一线见闻】“六张网”建设向集约高效迈进；最高人民法院发布《人民法院工作发展“十五五”规划（2026—2030年）》",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "工信部：加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221152",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "【真抓实干·一线见闻】“六张网”建设向集约高效迈进",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiepp6604708.shtml",
+     "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpstm5374118.shtml",
      "rrf": 0.03151,
-     "bm25_rank": 2,
-     "vec_rank": 5
-    },
-    {
-     "n": 3,
-     "title": "最高人民法院发布《人民法院工作发展“十五五”规划（2026—2030年）》",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220669",
-     "rrf": 0.03058,
-     "bm25_rank": 3,
-     "vec_rank": 8
+     "bm25_rank": 5,
+     "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "工信部：实施新一代智能制造工程，加强智能工厂梯度培育",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612263964911175.html",
-     "rrf": 0.03058,
-     "bm25_rank": 8,
-     "vec_rank": 3
+     "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 3,
+     "vec_rank": 5
     },
     {
      "n": 5,
-     "title": "工信部：实施优质企业梯度培育行动，启动首批专精特新赋能中心建设",
+     "title": "国家统计局：1—11月份 有色金属矿、有色行业利润同比分别增长55.6%、62.4%",
      "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612263964911247.html",
-     "rrf": 0.03031,
-     "bm25_rank": 5,
+     "url": "https://finance.eastmoney.com/a/202612273965167439.html",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
      "vec_rank": 7
     },
     {
      "n": 6,
-     "title": "国家数据局：深化数据要素赋能人工智能创新发展",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612253964656320.html",
+     "title": "11月份全国规模以上工业企业利润增长14.8%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpstp5956433.shtml",
      "rrf": 0.0303,
      "bm25_rank": 6,
      "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "经省政府同意，安徽印发重要实施方案",
+     "title": "国家统计局：1—11月份，计算机、通信和其他电子设备制造业利润同比增长1.0倍",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfiepp6619652.shtml",
-     "rrf": 0.02837,
-     "bm25_rank": 11,
-     "vec_rank": 10
-    },
-    {
-     "n": 8,
-     "title": "工信部：2027年开展人形机器人等未来产业领域创新任务“揭榜挂帅”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmpup6610405.shtml",
-     "rrf": 0.02674,
-     "bm25_rank": 19,
-     "vec_rank": 11
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "工信部：加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群",
-    "bm25_only": 0,
-    "vec_only": 0,
-    "both": 6,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "3ab79bfe53e12bd6",
-   "label": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应",
-   "cached": false,
-   "sections": {
-    "事件概述": "「特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应」由 5 篇报道聚合而成，覆盖 2 家媒体，热度 0.62（爆点），所属板块类目：综合。",
-    "关键信息": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休；特朗普称将签署芯片出口管制法案；外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirca7121697.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "特朗普称将签署芯片出口管制法案",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfa0894805.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 2,
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstm5377327.shtml",
+     "rrf": 0.03012,
+     "bm25_rank": 9,
      "vec_rank": 4
     },
     {
-     "n": 3,
-     "title": "外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirau0926716.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "财经早报丨特朗普称将签署芯片出口管制法案，央行、证监会共同研究资本市场稳市工作丨2026年12月25日",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/y/2026-12-25/doc-inkfhyfr6607509.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "报道：特朗普虽有保留，仍将签署大规模出口管制法案",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiik1133374.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 5,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220971",
-     "rrf": 0.02988,
-     "bm25_rank": 9,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "中方必将坚决反制",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfkfzc7035543.shtml",
-     "rrf": 0.02986,
-     "bm25_rank": 8,
-     "vec_rank": 6
-    },
-    {
      "n": 8,
-     "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfyu6977307.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 6,
-     "vec_rank": 10
+     "title": "中国11月规模以上工业企业利润同比 4.9%，前值 20.1%。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221286",
+     "rrf": 0.0292,
+     "bm25_rank": 8,
+     "vec_rank": 9
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休",
+    "query": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动",
     "bm25_only": 1,
     "vec_only": 1,
     "both": 6,
@@ -384,96 +102,378 @@
    "elapsed": 0.0
   },
   {
-   "key": "9d6700abf1626529",
-   "label": "河北省委经济工作会议：从“123456”中读懂2027年怎么干",
+   "key": "921a1ea3a79301e1",
+   "label": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
    "cached": false,
    "sections": {
-    "事件概述": "「河北省委经济工作会议：从“123456”中读懂2027年怎么干」由 5 篇报道聚合而成，覆盖 2 家媒体，热度 0.62（爆点），所属板块类目：综合。",
-    "关键信息": "河北省委经济工作会议：从“123456”中读懂2027年怎么干；思维导图丨一图读懂2027年河北经济工作怎么干；2027年河北经济怎么干？",
-    "市场影响": "关联板块代码：BK0484、BK000390。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相」由 10 篇报道聚合而成，覆盖 2 家媒体，热度 0.653（爆点），所属板块类目：综合。",
+    "关键信息": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相；燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通；赛博科普丨22号线，何以成为京冀首条跨省地铁",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "河北省委经济工作会议：从“123456”中读懂2027年怎么干",
+     "title": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfminp6081951.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnrfx5719418.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "思维导图丨一图读懂2027年河北经济工作怎么干",
+     "title": "燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfminr6676189.shtml",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfminp6082612.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "赛博科普丨22号线，何以成为京冀首条跨省地铁",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnrfx5721408.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "河北北京通地铁了",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmimy0534525.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "京冀首条跨省域地铁通车",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmpup6570787.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "京津冀“串门”新路线，提前带你坐一趟地铁22号线",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfkfyz6428304.shtml",
+     "rrf": 0.02964,
+     "bm25_rank": 9,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "京冀首条跨省域城市轨道交通线路12月26日开通",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220682",
+     "rrf": 0.02963,
+     "bm25_rank": 7,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "燕郊到北京城市副中心11分钟，京冀双城科创跑起来了",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnkxz5787649.shtml",
+     "rrf": 0.02944,
+     "bm25_rank": 6,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 6,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "e44d982ba33c23b7",
+   "label": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+   "cached": false,
+   "sections": {
+    "事件概述": "「伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.615（爆点），所属板块类目：综合。",
+    "关键信息": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷；伊朗称又有两艘油轮在霍尔木兹海峡附近触雷；伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221106",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwt6218014.shtml",
      "rrf": 0.03226,
      "bm25_rank": 2,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "2027年河北经济怎么干？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfnkxn0309983.shtml",
-     "rrf": 0.03175,
+     "title": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612263965119225.html",
+     "rrf": 0.0315,
      "bm25_rank": 3,
-     "vec_rank": 3
+     "vec_rank": 4
     },
     {
      "n": 4,
-     "title": "2027，河北经济怎样“拼”？",
+     "title": "伊朗称又有2艘油轮触雷，当日总计6艘。（PRESS TV）",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221111",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221105",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "报道：伊朗寻求摆脱对原油出口的依赖",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfminr6662397.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7044045.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "两艘油轮在韩国西南海岸外相撞，引发燃料油泄漏",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikvp7137641.shtml",
+     "rrf": 0.02964,
+     "bm25_rank": 6,
+     "vec_rank": 9
+    },
+    {
+     "n": 8,
+     "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhx6328697.shtml",
+     "rrf": 0.02899,
+     "bm25_rank": 10,
+     "vec_rank": 8
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 6,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "38b93cf214494d15",
+   "label": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+   "cached": false,
+   "sections": {
+    "事件概述": "「证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.597（爆点），所属板块类目：金融市场。",
+    "关键信息": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等；四部门：持续完善资本市场稳市机制，加力发挥“国家队”稳市作用；12月25日东方财富财经晚报（附新闻联播）",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220956",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "四部门：持续完善资本市场稳市机制，加力发挥“国家队”稳市作用",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfizsq0876666.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "12月25日东方财富财经晚报（附新闻联播）",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612253964546879.html",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "中国证监会与央行等将谋划出台更多增量政策",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "进一步完善资本市场稳市机制！吴清带队交流！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfizsq0890148.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "资本市场稳市机制逐步完善",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcek6747765.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "突发！关键时刻，高层再度发声，大利好来了",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfkfzc7024573.shtml",
+     "rrf": 0.02941,
+     "bm25_rank": 8,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "中国人民银行：推动货币政策操作框架改革完善",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+     "rrf": 0.02743,
+     "bm25_rank": 7,
+     "vec_rank": 20
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等",
+    "bm25_only": 1,
+    "vec_only": 0,
+    "both": 7,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "0cd213c27e17ef85",
+   "label": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展",
+   "cached": false,
+   "sections": {
+    "事件概述": "「省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.587（高热），所属板块类目：综合。",
+    "关键信息": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展；河北省委经济工作会议在石家庄举行；云南的“机遇清单”",
+    "市场影响": "关联板块代码：BK0484、BK000390。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpnmr6025061.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "河北省委经济工作会议在石家庄举行",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612263964903026.html",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "云南的“机遇清单”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmpum6007389.shtml",
+     "rrf": 0.03102,
+     "bm25_rank": 3,
+     "vec_rank": 6
+    },
+    {
+     "n": 4,
+     "title": "从“一地三区”到两大行动，河北明年经济工作释放哪些信号？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfnkxz5823526.shtml",
      "rrf": 0.03101,
      "bm25_rank": 5,
      "vec_rank": 4
     },
     {
      "n": 5,
-     "title": "河北省委经济工作会议在石家庄举行",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612263964903026.html",
-     "rrf": 0.03055,
-     "bm25_rank": 4,
-     "vec_rank": 7
+     "title": "经济大省，密集部署！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfminr6656732.shtml",
+     "rrf": 0.03037,
+     "bm25_rank": 9,
+     "vec_rank": 3
     },
     {
      "n": 6,
-     "title": "从“一地三区”到两大行动，河北明年经济工作释放哪些信号？",
+     "title": "明年经济工作怎么干？重点抓好6个方面工作",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfnkxz5823526.shtml",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
-     "vec_rank": 6
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfyu7017313.shtml",
+     "rrf": 0.02963,
+     "bm25_rank": 7,
+     "vec_rank": 8
     },
     {
      "n": 7,
-     "title": "明年经济怎么干丨临西县委书记孟宪鹏：产业出题，科技答题，临西轴承产业一路向新",
+     "title": "我市广大干部群众认真学习贯彻省委经济工作会议精神——以更加奋发有为的状态推动经济持续向新向优向好发展",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnrfx5721047.shtml",
-     "rrf": 0.02858,
-     "bm25_rank": 11,
-     "vec_rank": 9
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstp5927146.shtml",
+     "rrf": 0.02932,
+     "bm25_rank": 4,
+     "vec_rank": 13
     },
     {
      "n": 8,
-     "title": "多部门发声，2027年要做这些事！",
+     "title": "《云南日报》刊评：锚定重点任务 狠抓贯彻落实——论学习贯彻省委经济工作会议精神",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnkxz5831436.shtml",
-     "rrf": 0.02821,
-     "bm25_rank": 18,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpste6093543.shtml",
+     "rrf": 0.02924,
+     "bm25_rank": 6,
+     "vec_rank": 11
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "河北省委经济工作会议：从“123456”中读懂2027年怎么干",
-    "bm25_only": 0,
+    "query": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展",
+    "bm25_only": 2,
     "vec_only": 1,
-    "both": 6,
-    "neither_topk": 1
+    "both": 5,
+    "neither_topk": 0
    },
    "elapsed": 0.0
   }
