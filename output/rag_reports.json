@@ -1,18 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 44,
+ "n_clusters": 33,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.8,
+ "elapsed": 5.4,
  "reports": [
   {
-   "key": "d71c65cf4bda5197",
+   "key": "70115159b731704d",
    "label": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显",
    "cached": false,
    "sections": {
-    "事件概述": "「国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显」由 10 篇报道聚合而成，覆盖 4 家媒体，热度 0.796（爆点），所属板块类目：宏观政策。",
+    "事件概述": "「国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显」由 10 篇报道聚合而成，覆盖 4 家媒体，热度 0.786（爆点），所属板块类目：宏观政策。",
     "关键信息": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动；前11个月工业利润同比增长14.8%，电子行业带动作用明显；国家统计局：1—11月份规模以上工业企业利润同比增长14.8%",
     "市场影响": "关联板块代码：BK0478。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -102,11 +102,11 @@
    "elapsed": 0.0
   },
   {
-   "key": "921a1ea3a79301e1",
+   "key": "142188a660fe0aa3",
    "label": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
    "cached": false,
    "sections": {
-    "事件概述": "「刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相」由 10 篇报道聚合而成，覆盖 2 家媒体，热度 0.653（爆点），所属板块类目：综合。",
+    "事件概述": "「刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相」由 11 篇报道聚合而成，覆盖 2 家媒体，热度 0.78（爆点），所属板块类目：综合。",
     "关键信息": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相；燕郊到北京CBD约37分钟！京冀首条跨省地铁22号线今日开通；赛博科普丨22号线，何以成为京冀首条跨省地铁",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -135,73 +135,73 @@
      "title": "赛博科普丨22号线，何以成为京冀首条跨省地铁",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnrfx5721408.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 3,
+     "rrf": 0.03175,
+     "bm25_rank": 4,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "河北北京通地铁了",
+     "title": "京冀首条跨省域城市轨道交通线路开通试运营",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmimy0534525.shtml",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnkxz5807536.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
      "vec_rank": 4
     },
     {
      "n": 5,
-     "title": "京冀首条跨省域地铁通车",
+     "title": "河北北京通地铁了",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmpup6570787.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmimy0534525.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
      "vec_rank": 5
     },
     {
      "n": 6,
-     "title": "京津冀“串门”新路线，提前带你坐一趟地铁22号线",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfkfyz6428304.shtml",
-     "rrf": 0.02964,
-     "bm25_rank": 9,
-     "vec_rank": 6
-    },
-    {
-     "n": 7,
-     "title": "京冀首条跨省域城市轨道交通线路12月26日开通",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220682",
-     "rrf": 0.02963,
-     "bm25_rank": 7,
+     "title": "京冀首条跨省域城市轨道交通线路开通试运营 国产盾构机助力",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755578.shtml",
+     "rrf": 0.03009,
+     "bm25_rank": 5,
      "vec_rank": 8
     },
     {
-     "n": 8,
-     "title": "燕郊到北京城市副中心11分钟，京冀双城科创跑起来了",
+     "n": 7,
+     "title": "京冀首条跨省域地铁正式通车",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnkxz5787649.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 6,
-     "vec_rank": 10
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcer6100420.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "京冀首条跨省域地铁通车",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmpup6570787.shtml",
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
-    "bm25_only": 1,
-    "vec_only": 1,
-    "both": 6,
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 8,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "e44d982ba33c23b7",
+   "key": "2ff15f87ae40c793",
    "label": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
    "cached": false,
    "sections": {
-    "事件概述": "「伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.615（爆点），所属板块类目：综合。",
-    "关键信息": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷；伊朗称又有两艘油轮在霍尔木兹海峡附近触雷；伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
+    "事件概述": "「伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.72（爆点），所属板块类目：综合。",
+    "关键信息": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷；伊朗称又有两艘油轮在霍尔木兹海峡附近触雷；伊朗称两艘“走私石油”油轮在霍尔木兹海峡触雷",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -226,170 +226,76 @@
     },
     {
      "n": 3,
-     "title": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
+     "title": "伊朗称两艘“走私石油”油轮在霍尔木兹海峡触雷",
      "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612263965119225.html",
-     "rrf": 0.0315,
+     "url": "https://finance.eastmoney.com/a/202612273965243223.html",
+     "rrf": 0.03175,
      "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "伊朗称又有2艘油轮触雷，当日总计6艘。（PRESS TV）",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221111",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
      "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221105",
-     "rrf": 0.03101,
+     "n": 4,
+     "title": "伊朗称涉嫌走私原油油轮在霍尔木兹海峡触雷",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqpwu5830960.shtml",
+     "rrf": 0.03125,
      "bm25_rank": 4,
-     "vec_rank": 5
+     "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "报道：伊朗寻求摆脱对原油出口的依赖",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7044045.shtml",
-     "rrf": 0.02986,
-     "bm25_rank": 8,
+     "n": 5,
+     "title": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612263965119225.html",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
      "vec_rank": 6
     },
     {
+     "n": 6,
+     "title": "伊朗称又有2艘油轮触雷，当日总计6艘。（PRESS TV）",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221111",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
+     "vec_rank": 5
+    },
+    {
      "n": 7,
-     "title": "两艘油轮在韩国西南海岸外相撞，引发燃料油泄漏",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikvp7137641.shtml",
-     "rrf": 0.02964,
+     "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221105",
+     "rrf": 0.03008,
      "bm25_rank": 6,
-     "vec_rank": 9
+     "vec_rank": 7
     },
     {
      "n": 8,
-     "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标",
+     "title": "报道：伊朗寻求摆脱对原油出口的依赖",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhx6328697.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 10,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7044045.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 9,
      "vec_rank": 8
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
-    "bm25_only": 1,
+    "bm25_only": 0,
     "vec_only": 1,
-    "both": 6,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "38b93cf214494d15",
-   "label": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
-   "cached": false,
-   "sections": {
-    "事件概述": "「证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.597（爆点），所属板块类目：金融市场。",
-    "关键信息": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等；四部门：持续完善资本市场稳市机制，加力发挥“国家队”稳市作用；12月25日东方财富财经晚报（附新闻联播）",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3220956",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "四部门：持续完善资本市场稳市机制，加力发挥“国家队”稳市作用",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfizsq0876666.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "12月25日东方财富财经晚报（附新闻联播）",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612253964546879.html",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "中国证监会与央行等将谋划出台更多增量政策",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "进一步完善资本市场稳市机制！吴清带队交流！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfizsq0890148.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 4,
-     "vec_rank": 6
-    },
-    {
-     "n": 6,
-     "title": "资本市场稳市机制逐步完善",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcek6747765.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "突发！关键时刻，高层再度发声，大利好来了",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfkfzc7024573.shtml",
-     "rrf": 0.02941,
-     "bm25_rank": 8,
-     "vec_rank": 8
-    },
-    {
-     "n": 8,
-     "title": "中国人民银行：推动货币政策操作框架改革完善",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
-     "rrf": 0.02743,
-     "bm25_rank": 7,
-     "vec_rank": 20
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等",
-    "bm25_only": 1,
-    "vec_only": 0,
     "both": 7,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "0cd213c27e17ef85",
+   "key": "dbd8b43fbe0cf48c",
    "label": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展",
    "cached": false,
    "sections": {
-    "事件概述": "「省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展」由 6 篇报道聚合而成，覆盖 2 家媒体，热度 0.587（高热），所属板块类目：综合。",
-    "关键信息": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展；河北省委经济工作会议在石家庄举行；云南的“机遇清单”",
+    "事件概述": "「省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展」由 8 篇报道聚合而成，覆盖 2 家媒体，热度 0.687（高热），所属板块类目：综合。",
+    "关键信息": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展；河北省委经济工作会议在石家庄举行；从“一地三区”到两大行动，河北明年经济工作释放哪些信号？",
     "市场影响": "关联板块代码：BK0484、BK000390。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -414,21 +320,21 @@
     },
     {
      "n": 3,
-     "title": "云南的“机遇清单”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmpum6007389.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 3,
-     "vec_rank": 6
-    },
-    {
-     "n": 4,
      "title": "从“一地三区”到两大行动，河北明年经济工作释放哪些信号？",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfnkxz5823526.shtml",
      "rrf": 0.03101,
      "bm25_rank": 5,
      "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "云南的“机遇清单”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmpum6007389.shtml",
+     "rrf": 0.0308,
+     "bm25_rank": 3,
+     "vec_rank": 7
     },
     {
      "n": 5,
@@ -441,38 +347,132 @@
     },
     {
      "n": 6,
-     "title": "明年经济工作怎么干？重点抓好6个方面工作",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfyu7017313.shtml",
-     "rrf": 0.02963,
-     "bm25_rank": 7,
-     "vec_rank": 8
-    },
-    {
-     "n": 7,
-     "title": "我市广大干部群众认真学习贯彻省委经济工作会议精神——以更加奋发有为的状态推动经济持续向新向优向好发展",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstp5927146.shtml",
-     "rrf": 0.02932,
-     "bm25_rank": 4,
-     "vec_rank": 13
-    },
-    {
-     "n": 8,
      "title": "《云南日报》刊评：锚定重点任务 狠抓贯彻落实——论学习贯彻省委经济工作会议精神",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpste6093543.shtml",
      "rrf": 0.02924,
      "bm25_rank": 6,
      "vec_rank": 11
+    },
+    {
+     "n": 7,
+     "title": "明年经济工作怎么干？重点抓好6个方面工作",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmpum5993031.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 7,
+     "vec_rank": 10
+    },
+    {
+     "n": 8,
+     "title": "我市广大干部群众认真学习贯彻省委经济工作会议精神——以更加奋发有为的状态推动经济持续向新向优向好发展",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstp5927146.shtml",
+     "rrf": 0.02914,
+     "bm25_rank": 4,
+     "vec_rank": 14
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展",
-    "bm25_only": 2,
+    "bm25_only": 3,
     "vec_only": 1,
-    "both": 5,
+    "both": 4,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "375b2967db2c895a",
+   "label": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡",
+   "cached": false,
+   "sections": {
+    "事件概述": "「真主党军事指挥官在以色列对黎巴嫩的空袭中身亡」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.608（高热），所属板块类目：综合。",
+    "关键信息": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡；以军称空袭黎巴嫩 目标为真主党“总参谋长”；黎巴嫩真主党证实其武装参谋长遭袭身亡",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpwza6055047.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "以军称空袭黎巴嫩 目标为真主党“总参谋长”",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612273965150715.html",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "黎巴嫩真主党证实其武装参谋长遭袭身亡",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221295",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "以军证实空袭黎巴嫩贝卡地区真主党武器设施",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612273965277316.html",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "以军称打击黎真主党一名高级指挥官",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612273965145482.html",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "贝鲁特机场道路冲突持续 黎军方警告将军事干预",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfphca0029027.shtml",
+     "rrf": 0.03009,
+     "bm25_rank": 5,
+     "vec_rank": 8
+    },
+    {
+     "n": 7,
+     "title": "以军称打死黎真主党武装总参谋长",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612273965152539.html",
+     "rrf": 0.02988,
+     "bm25_rank": 9,
+     "vec_rank": 5
+    },
+    {
+     "n": 8,
+     "title": "以军提高在黎南部“安全区”戒备状态",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221314",
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 7,
     "neither_topk": 0
    },
    "elapsed": 0.0

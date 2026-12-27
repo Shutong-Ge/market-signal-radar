@@ -1,11 +1,11 @@
 {
- "n_articles": 1458,
+ "n_articles": 1160,
  "mode": "vector",
- "edges": 460,
- "n_components": 1276,
- "n_clusters": 44,
- "n_noise_filtered": 4,
- "n_single_media_filtered": 60,
+ "edges": 370,
+ "n_components": 1032,
+ "n_clusters": 33,
+ "n_noise_filtered": 3,
+ "n_single_media_filtered": 39,
  "active_factors": [
   "burst",
   "coverage",
@@ -13,22 +13,22 @@
   "media"
  ],
  "calibration": {
-  "max_size": 10.0,
+  "max_size": 11.0,
   "max_first": 10.0,
   "window_days": 3,
   "n_media_total": 5
  },
- "elapsed": 0.2,
+ "elapsed": 0.1,
  "level_dist": {
-  "爆点": 4,
-  "高热": 9,
-  "升温中": 13,
-  "一般": 18
+  "爆点": 3,
+  "高热": 6,
+  "升温中": 10,
+  "一般": 14
  },
  "top": [
   {
    "label": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显",
-   "heat": 0.796,
+   "heat": 0.786,
    "level": "爆点",
    "n": 10,
    "media": 4,
@@ -37,104 +37,84 @@
     "BK0478"
    ],
    "factors": {
-    "coverage": 1.0,
+    "coverage": 0.965,
     "burst": 1.0,
     "duration": 0.333,
     "media": 0.8,
     "social": null
    },
    "article_ids": [
-    404693,
-    404696,
-    404699,
-    404704,
-    404706,
-    404707,
-    404708,
-    404710,
-    404715,
-    404725
+    405524,
+    405527,
+    405530,
+    405535,
+    405537,
+    405538,
+    405539,
+    405541,
+    405546,
+    405558
    ]
   },
   {
    "label": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
-   "heat": 0.653,
+   "heat": 0.78,
    "level": "爆点",
-   "n": 10,
+   "n": 11,
    "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
     "coverage": 1.0,
-    "burst": 0.458,
+    "burst": 1.0,
     "duration": 0.667,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    403303,
-    403799,
-    404051,
-    404063,
-    404153,
-    404237,
-    404330,
-    404509,
-    404514,
-    404519
+    404820,
+    404875,
+    404887,
+    404979,
+    405064,
+    405157,
+    405204,
+    405339,
+    405344,
+    405349,
+    405633
    ]
   },
   {
    "label": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
-   "heat": 0.615,
+   "heat": 0.72,
    "level": "爆点",
-   "n": 5,
+   "n": 7,
    "media": 3,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.747,
+    "coverage": 0.837,
     "burst": 0.747,
-    "duration": 0.333,
+    "duration": 0.667,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    403997,
-    404004,
-    404006,
-    404014,
-    404305
-   ]
-  },
-  {
-   "label": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
-   "heat": 0.597,
-   "level": "爆点",
-   "n": 5,
-   "media": 3,
-   "cat": "金融市场",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.747,
-    "burst": 0.671,
-    "duration": 0.333,
-    "media": 0.6,
-    "social": null
-   },
-   "article_ids": [
-    403634,
-    403636,
-    403640,
-    403913,
-    404010
+    404818,
+    404826,
+    404828,
+    404836,
+    405132,
+    405682,
+    405690
    ]
   },
   {
    "label": "省委经济工作会议系列解读｜以全面实施“一地三区”发展战略引领全省经济发展",
-   "heat": 0.587,
+   "heat": 0.687,
    "level": "高热",
-   "n": 6,
+   "n": 8,
    "media": 2,
    "cat": "综合",
    "sectors": [
@@ -142,129 +122,153 @@
     "BK000390"
    ],
    "factors": {
-    "coverage": 0.812,
+    "coverage": 0.884,
     "burst": 0.747,
-    "duration": 0.333,
+    "duration": 0.667,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    404035,
-    404036,
-    404092,
-    404138,
-    404457,
-    404582
+    404858,
+    404859,
+    404916,
+    404963,
+    405286,
+    405412,
+    405585,
+    405892
+   ]
+  },
+  {
+   "label": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡",
+   "heat": 0.608,
+   "level": "高热",
+   "n": 5,
+   "media": 3,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.721,
+    "burst": 0.747,
+    "duration": 0.333,
+    "media": 0.6,
+    "social": null
+   },
+   "article_ids": [
+    405383,
+    405392,
+    405397,
+    405605,
+    405610
    ]
   },
   {
    "label": "工信部：加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群",
-   "heat": 0.575,
+   "heat": 0.568,
    "level": "高热",
    "n": 4,
    "media": 3,
    "cat": "宏观政策",
    "sectors": [],
    "factors": {
-    "coverage": 0.671,
+    "coverage": 0.648,
     "burst": 0.671,
     "duration": 0.333,
     "media": 0.6,
     "social": null
    },
    "article_ids": [
-    404219,
-    404235,
-    404239,
-    404489
-   ]
-  },
-  {
-   "label": "特朗普称将签署芯片出口限制法案，若签署这个法案，是否会影响中美双方都同意的贸易休战延期？中方回应",
-   "heat": 0.568,
-   "level": "高热",
-   "n": 5,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.747,
-    "burst": 0.747,
-    "duration": 0.333,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    403416,
-    403425,
-    403648,
-    403710,
-    403941
+    405046,
+    405062,
+    405066,
+    405319
    ]
   },
   {
    "label": "商务部：1—11月全国吸收外资6616.3亿元人民币",
-   "heat": 0.563,
-   "level": "高热",
-   "n": 4,
-   "media": 3,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.671,
-    "burst": 0.289,
-    "duration": 0.667,
-    "media": 0.6,
-    "social": null
-   },
-   "article_ids": [
-    403902,
-    404043,
-    404310,
-    404666
-   ]
-  },
-  {
-   "label": "高校、科研院所、领军企业齐发力，“学位+专项”如何协同育人？",
-   "heat": 0.556,
-   "level": "高热",
-   "n": 4,
-   "media": 2,
-   "cat": "综合",
-   "sectors": [],
-   "factors": {
-    "coverage": 0.671,
-    "burst": 0.458,
-    "duration": 0.667,
-    "media": 0.4,
-    "social": null
-   },
-   "article_ids": [
-    403349,
-    403934,
-    404169,
-    404355
-   ]
-  },
-  {
-   "label": "日本未来五年承担的驻日美军费用将增加五成",
-   "heat": 0.529,
+   "heat": 0.523,
    "level": "高热",
    "n": 3,
    "media": 2,
    "cat": "综合",
    "sectors": [],
    "factors": {
-    "coverage": 0.578,
+    "coverage": 0.558,
     "burst": 0.458,
     "duration": 0.667,
     "media": 0.4,
     "social": null
    },
    "article_ids": [
-    403405,
-    403449,
-    404285
+    404866,
+    405137,
+    405496
+   ]
+  },
+  {
+   "label": "芬兰：击落的“可能是俄巡航导弹” 俄方：暂不评论",
+   "heat": 0.509,
+   "level": "高热",
+   "n": 4,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [
+    "BK0704"
+   ],
+   "factors": {
+    "coverage": 0.648,
+    "burst": 0.289,
+    "duration": 0.667,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    404760,
+    404896,
+    405038,
+    405400
+   ]
+  },
+  {
+   "label": "双休日全省大部晴或多云 寒潮影响持续 公众注意防寒防病",
+   "heat": 0.483,
+   "level": "高热",
+   "n": 3,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.558,
+    "burst": 0.289,
+    "duration": 0.667,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    404897,
+    405476,
+    405787
+   ]
+  },
+  {
+   "label": "这次寒潮，为什么感觉这么冷？佛山元旦前又有新冷空气→",
+   "heat": 0.473,
+   "level": "升温中",
+   "n": 3,
+   "media": 2,
+   "cat": "综合",
+   "sectors": [],
+   "factors": {
+    "coverage": 0.558,
+    "burst": 0.578,
+    "duration": 0.333,
+    "media": 0.4,
+    "social": null
+   },
+   "article_ids": [
+    404870,
+    405120,
+    405194
    ]
   }
  ]

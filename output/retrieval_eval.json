@@ -2,11 +2,11 @@
  "summary": {
   "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.717,
-  "avg_rank_diff": 0.93,
+  "avg_jaccard": 0.839,
+  "avg_rank_diff": 1.12,
   "avg_missed_by_bm25": 0.62,
-  "avg_missed_by_vector": 0.75,
-  "conclusion": "两路召回集平均重合度仅 72%；即便重合的文档，两路名次平均相差 0.93 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 0.62 篇最终进入 Top8 的文档；只用向量则漏掉 0.75 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_missed_by_vector": 0.12,
+  "conclusion": "两路召回集平均重合度仅 84%；即便重合的文档，两路名次平均相差 1.12 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 0.62 篇最终进入 Top8 的文档；只用向量则漏掉 0.12 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
@@ -39,10 +39,10 @@
   {
    "type": "原标题式",
    "query": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮",
-   "jaccard": 0.6,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 1,
+   "jaccard": 1.0,
+   "rank_diff": 1.25,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 0,
    "example_top1": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相"
   },
   {
@@ -57,28 +57,28 @@
   {
    "type": "去数字泛化",
    "query": "刚刚！北京地铁号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
-   "jaccard": 0.778,
-   "rank_diff": 1.29,
-   "missed_by_bm25": 1,
+   "jaccard": 1.0,
+   "rank_diff": 1.5,
+   "missed_by_bm25": 0,
    "missed_by_vector": 0,
    "example_top1": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相"
   },
   {
    "type": "原标题式",
    "query": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔",
-   "jaccard": 0.6,
-   "rank_diff": 0.33,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 2,
+   "jaccard": 0.778,
+   "rank_diff": 0.57,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 0,
    "example_top1": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷"
   },
   {
    "type": "关键词式",
    "query": "伊朗 新闻 电视台 伊朗 两艘 油轮",
-   "jaccard": 0.6,
-   "rank_diff": 0.83,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 2,
+   "jaccard": 0.778,
+   "rank_diff": 1.14,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 0,
    "example_top1": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷"
   }
  ]
