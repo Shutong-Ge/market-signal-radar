@@ -1,18 +1,112 @@
 {
  "engine": "template(降级)",
- "n_clusters": 46,
+ "n_clusters": 54,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.4,
+ "elapsed": 4.5,
  "reports": [
   {
-   "key": "23db12758482d066",
+   "key": "67fcdad583b5f1dd",
+   "label": "启用新动车车次编码 12月28日起全国铁路实行2027年一季度运行图",
+   "cached": false,
+   "sections": {
+    "事件概述": "「启用新动车车次编码 12月28日起全国铁路实行2027年一季度运行图」由 17 篇报道聚合而成，覆盖 2 家媒体，热度 0.741（爆点），所属板块类目：综合。",
+    "关键信息": "启用新动车车次编码 12月28日起全国铁路实行2027年一季度运行图；西安到北京最快4小时09分！今起全国铁路调图；12月28日起，永康出发又有新变化！",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "启用新动车车次编码 12月28日起全国铁路实行2027年一季度运行图",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfques5826026.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "西安到北京最快4小时09分！今起全国铁路调图",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkftcmz0150795.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 2,
+     "vec_rank": 4
+    },
+    {
+     "n": 3,
+     "title": "12月28日起，永康出发又有新变化！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpstr0909022.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 6,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "全国铁路实行2027年一季度列车运行图",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-28/doc-inkfsxeh1651198.shtml",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "仅需4小时08分！今起京沪高铁可“一站直达”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzyp0269548.shtml",
+     "rrf": 0.03102,
+     "bm25_rank": 3,
+     "vec_rank": 6
+    },
+    {
+     "n": 6,
+     "title": "涉京津冀6大变化！明天0时起，全国铁路实行新图",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfquez5663945.shtml",
+     "rrf": 0.03033,
+     "bm25_rank": 4,
+     "vec_rank": 8
+    },
+    {
+     "n": 7,
+     "title": "铁路上海站12月28日起实施新列车运行图，上海至全国多地出行时间大幅缩短！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkfrzym5264997.shtml",
+     "rrf": 0.02881,
+     "bm25_rank": 12,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "明起 上海⇌北京更快了 京沪高铁一站直达！",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755597.shtml",
+     "rrf": 0.02878,
+     "bm25_rank": 10,
+     "vec_rank": 9
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "启用新动车车次编码 12月28日起全国铁路实行2027年一季度运行图",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 6,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "6fb842227c4e3e72",
    "label": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显",
    "cached": false,
    "sections": {
-    "事件概述": "「国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显」由 11 篇报道聚合而成，覆盖 4 家媒体，热度 0.796（爆点），所属板块类目：宏观政策。",
+    "事件概述": "「国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显」由 11 篇报道聚合而成，覆盖 4 家媒体，热度 0.733（爆点），所属板块类目：宏观政策。",
     "关键信息": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动；前11个月工业利润同比增长14.8%，电子行业带动作用明显；国家统计局：1—11月份规模以上工业企业利润同比增长14.8%",
     "市场影响": "关联板块代码：BK0478。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -102,92 +196,92 @@
    "elapsed": 0.0
   },
   {
-   "key": "cd899ca3d3d575ee",
-   "label": "河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通圈” 京冀首条跨省地铁22号线开通",
+   "key": "ec2fdf59985af03c",
+   "label": "特朗普：已指示美军对古巴发动精准打击 摧毁了位于哈瓦那港的军事设施和海军造船厂",
    "cached": false,
    "sections": {
-    "事件概述": "「河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通圈” 京冀首条跨省地铁22号线开通」由 9 篇报道聚合而成，覆盖 2 家媒体，热度 0.699（爆点），所属板块类目：综合。",
-    "关键信息": "河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通圈” 京冀首条跨省地；燕郊到北京城市副中心11分钟，京冀双城科创跑起来了；京冀首条跨省域城市轨道交通线路开通试运营",
+    "事件概述": "「特朗普：已指示美军对古巴发动精准打击 摧毁了位于哈瓦那港的军事设施和海军造船厂」由 14 篇报道聚合而成，覆盖 2 家媒体，热度 0.683（爆点），所属板块类目：综合。",
+    "关键信息": "特朗普：已指示美军对古巴发动精准打击 摧毁了位于哈瓦那港的军事设施和海军造船厂；美军打击古巴，中方强烈谴责；特朗普宣布已打击古巴 美官员称“规模有限”",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通圈” 京冀首条跨省地铁22号线开通",
+     "title": "特朗普：已指示美军对古巴发动精准打击 摧毁了位于哈瓦那港的军事设施和海军造船厂",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpstp5978259.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5171082.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "燕郊到北京城市副中心11分钟，京冀双城科创跑起来了",
+     "title": "美军打击古巴，中方强烈谴责",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnkxz5787649.shtml",
-     "rrf": 0.03226,
+     "url": "https://finance.sina.com.cn/china/2026-12-28/doc-inkfsxeh1643699.shtml",
+     "rrf": 0.032,
      "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "京冀首条跨省域城市轨道交通线路开通试运营",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnkxz5807536.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
      "vec_rank": 3
     },
     {
-     "n": 4,
-     "title": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
+     "n": 3,
+     "title": "特朗普宣布已打击古巴 美官员称“规模有限”",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnrfx5719418.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0241362.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
     },
     {
-     "n": 5,
-     "title": "亲测1小时燕郊到国贸",
+     "n": 4,
+     "title": "特朗普称美国军事打击后 古巴“准备谈判”",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzym5250347.shtml",
-     "rrf": 0.03012,
-     "bm25_rank": 9,
+     "url": "https://finance.sina.com.cn/world/2026-12-28/doc-inkfsswh6043148.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
      "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "京冀首条跨省域城市轨道交通线路开通试运营 国产盾构机助力",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755578.shtml",
-     "rrf": 0.03008,
-     "bm25_rank": 6,
+     "n": 5,
+     "title": "特朗普称美国 “无意” 再次打击古巴",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsswc5113222.shtml",
+     "rrf": 0.03031,
+     "bm25_rank": 5,
      "vec_rank": 7
     },
     {
-     "n": 7,
-     "title": "赛博科普丨22号线，何以成为京冀首条跨省地铁",
+     "n": 6,
+     "title": "特朗普称古巴领导人 “早有预料”",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnrfx5721408.shtml",
-     "rrf": 0.02996,
-     "bm25_rank": 3,
-     "vec_rank": 11
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfssvz4546395.shtml",
+     "rrf": 0.03031,
+     "bm25_rank": 7,
+     "vec_rank": 5
+    },
+    {
+     "n": 7,
+     "title": "特朗普政府对古巴施压行动的关键时间线",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqc4657684.shtml",
+     "rrf": 0.02991,
+     "bm25_rank": 4,
+     "vec_rank": 10
     },
     {
      "n": 8,
-     "title": "跨省轨道交通北京22号线通车 首都都市圈通勤账与协同考验",
+     "title": "古巴官方媒体证实哈瓦那港口设施遭美军袭击",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfnkxz5802973.shtml",
-     "rrf": 0.02986,
-     "bm25_rank": 8,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsswf0249738.shtml",
+     "rrf": 0.02964,
+     "bm25_rank": 9,
      "vec_rank": 6
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通圈” 京冀首条跨省地",
+    "query": "特朗普：已指示美军对古巴发动精准打击 摧毁了位于哈瓦那港的军事设施和海军造船厂",
     "bm25_only": 1,
     "vec_only": 1,
     "both": 6,
@@ -196,106 +290,12 @@
    "elapsed": 0.0
   },
   {
-   "key": "d98515f3e326c957",
-   "label": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
-   "cached": false,
-   "sections": {
-    "事件概述": "「伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.646（爆点），所属板块类目：综合。",
-    "关键信息": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火；伊朗称一艘油轮在霍尔木兹海峡以东海域起火；伊朗称涉嫌走私原油油轮在霍尔木兹海峡触雷",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612263965119225.html",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "伊朗称一艘油轮在霍尔木兹海峡以东海域起火",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221208",
-     "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "伊朗称涉嫌走私原油油轮在霍尔木兹海峡触雷",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqpwu5830960.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 2,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "伊朗称霍尔木兹海峡以西发生两起油轮爆炸事件",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221226",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "伊朗称两艘“走私石油”油轮在霍尔木兹海峡触雷",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612273965243223.html",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "伊朗称击落一架美军MQM-170无人机",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612283965452669.html",
-     "rrf": 0.02901,
-     "bm25_rank": 7,
-     "vec_rank": 11
-    },
-    {
-     "n": 7,
-     "title": "伊朗总统：虽面临敌人多重施压，但仍确保各项物资供应",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221303",
-     "rrf": 0.02901,
-     "bm25_rank": 11,
-     "vec_rank": 7
-    },
-    {
-     "n": 8,
-     "title": "多国海事安全报告：霍尔木兹海峡商船遇袭为抛射物打击，并非水雷",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfqynq5751467.shtml",
-     "rrf": 0.02885,
-     "bm25_rank": 13,
-     "vec_rank": 6
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "21c0377410fdd523",
+   "key": "c20303642d5205be",
    "label": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡",
    "cached": false,
    "sections": {
-    "事件概述": "「真主党军事指挥官在以色列对黎巴嫩的空袭中身亡」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.608（爆点），所属板块类目：综合。",
-    "关键信息": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡；以军称空袭黎巴嫩 目标为真主党“总参谋长”；以色列击杀真主党高级军事指挥官 中东紧张局势加剧",
+    "事件概述": "「真主党军事指挥官在以色列对黎巴嫩的空袭中身亡」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.562（爆点），所属板块类目：综合。",
+    "关键信息": "真主党军事指挥官在以色列对黎巴嫩的空袭中身亡；以军称空袭黎巴嫩 目标为真主党“总参谋长”；黎巴嫩真主党证实其武装参谋长遭袭身亡",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -320,15 +320,6 @@
     },
     {
      "n": 3,
-     "title": "以色列击杀真主党高级军事指挥官 中东紧张局势加剧",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrvss6105056.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
      "title": "黎巴嫩真主党证实其武装参谋长遭袭身亡",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3221295",
@@ -337,12 +328,21 @@
      "vec_rank": 2
     },
     {
+     "n": 4,
+     "title": "以色列击杀真主党高级军事指挥官 中东紧张局势加剧",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrvss6105056.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
      "n": 5,
      "title": "以军证实空袭黎巴嫩贝卡地区真主党武器设施",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202612273965277316.html",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
+     "rrf": 0.03126,
+     "bm25_rank": 3,
      "vec_rank": 5
     },
     {
@@ -356,21 +356,21 @@
     },
     {
      "n": 7,
+     "title": "以军称打死黎真主党武装总参谋长",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612273965152539.html",
+     "rrf": 0.02964,
+     "bm25_rank": 9,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
      "title": "贝鲁特机场道路冲突持续 黎军方警告将军事干预",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfphca0029027.shtml",
      "rrf": 0.02944,
      "bm25_rank": 6,
      "vec_rank": 10
-    },
-    {
-     "n": 8,
-     "title": "以军称打死黎真主党武装总参谋长",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612273965152539.html",
-     "rrf": 0.02944,
-     "bm25_rank": 10,
-     "vec_rank": 6
     }
    ],
    "degraded": 1,
@@ -384,96 +384,96 @@
    "elapsed": 0.0
   },
   {
-   "key": "8b7b8e3c759c8e0e",
-   "label": "今天起，京沪高铁一站直达，全程4小时08分！全国铁路实行新列车运行图",
+   "key": "dad531ce2ff9e35e",
+   "label": "冀中能源：收到证监会行政处罚事先告知书 拟被罚300万元",
    "cached": false,
    "sections": {
-    "事件概述": "「今天起，京沪高铁一站直达，全程4小时08分！全国铁路实行新列车运行图」由 10 篇报道聚合而成，覆盖 2 家媒体，热度 0.603（高热），所属板块类目：综合。",
-    "关键信息": "今天起，京沪高铁一站直达，全程4小时08分！全国铁路实行新列车运行图；京沪高铁首开“一站直达”列车，最快4小时8分；仅需4小时08分！今起京沪高铁可“一站直达”",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「冀中能源：收到证监会行政处罚事先告知书 拟被罚300万元」由 4 篇报道聚合而成，覆盖 2 家媒体，热度 0.538（爆点），所属板块类目：金融市场。",
+    "关键信息": "冀中能源：收到证监会行政处罚事先告知书 拟被罚300万元；000937及股东、时任高管领罚单；未及时披露关联方非经营性资金占用 冀中能源被罚300万元",
+    "市场影响": "关联板块代码：BK0437。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "今天起，京沪高铁一站直达，全程4小时08分！全国铁路实行新列车运行图",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkfrzyi4672927.shtml",
+     "title": "冀中能源：收到证监会行政处罚事先告知书 拟被罚300万元",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612273965234287.html",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "京沪高铁首开“一站直达”列车，最快4小时8分",
+     "title": "000937及股东、时任高管领罚单",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzym5268960.shtml",
-     "rrf": 0.032,
+     "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqufc0673918.shtml",
+     "rrf": 0.03226,
      "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "仅需4小时08分！今起京沪高铁可“一站直达”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzyp0269548.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 3,
      "vec_rank": 2
     },
     {
-     "n": 4,
-     "title": "明起 上海⇌北京更快了 京沪高铁一站直达！",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755597.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
+     "n": 3,
+     "title": "未及时披露关联方非经营性资金占用 冀中能源被罚300万元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkfsxcz5120830.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
     },
     {
-     "n": 5,
-     "title": "京沪高铁首次开行一站直达列车 1318公里仅需4小时8分",
+     "n": 4,
+     "title": "拟被罚300万！百亿A股龙头收“预罚单”！",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzyq6097369.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpxc5713422.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
      "vec_rank": 4
     },
     {
-     "n": 6,
-     "title": "明起两条铁路将开通运营，京沪高铁首开一站直达",
+     "n": 5,
+     "title": "ST洲际（600759）投资者索赔分析",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfquex5067025.shtml",
-     "rrf": 0.03031,
-     "bm25_rank": 5,
+     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-28/doc-inkfsnqc4645970.shtml",
+     "rrf": 0.02862,
+     "bm25_rank": 13,
      "vec_rank": 7
     },
     {
-     "n": 7,
-     "title": "铁路上海站12月28日起实施新列车运行图，上海至全国多地出行时间大幅缩短！",
+     "n": 6,
+     "title": "二度被立案账户遭冻结，凯大催化索赔窗口开启",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkfrzym5264997.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 10,
-     "vec_rank": 6
+     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-28/doc-inkfsnqk6142674.shtml",
+     "rrf": 0.02808,
+     "bm25_rank": 7,
+     "vec_rank": 16
+    },
+    {
+     "n": 7,
+     "title": "联美控股（600167）被立案，投资者索赔分析",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-28/doc-inkfsnqf5230706.shtml",
+     "rrf": 0.02783,
+     "bm25_rank": 15,
+     "vec_rank": 9
     },
     {
      "n": 8,
-     "title": "启用新动车车次编码 12月28日起全国铁路实行2027年一季度运行图",
+     "title": "凯大催化（920974）被立案，投资者索赔分析",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfques5826026.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 7,
-     "vec_rank": 10
+     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-28/doc-inkfsnqc4649761.shtml",
+     "rrf": 0.02769,
+     "bm25_rank": 17,
+     "vec_rank": 8
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "今天起，京沪高铁一站直达，全程4小时08分！全国铁路实行新列车运行图",
+    "query": "冀中能源：收到证监会行政处罚事先告知书 拟被罚300万元",
     "bm25_only": 1,
-    "vec_only": 1,
-    "both": 6,
-    "neither_topk": 0
+    "vec_only": 2,
+    "both": 4,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }
