@@ -2,11 +2,11 @@
  "summary": {
   "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.839,
-  "avg_rank_diff": 1.12,
-  "avg_missed_by_bm25": 0.62,
-  "avg_missed_by_vector": 0.12,
-  "conclusion": "两路召回集平均重合度仅 84%；即便重合的文档，两路名次平均相差 1.12 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 0.62 篇最终进入 Top8 的文档；只用向量则漏掉 0.12 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.561,
+  "avg_rank_diff": 1.14,
+  "avg_missed_by_bm25": 1.38,
+  "avg_missed_by_vector": 1.5,
+  "conclusion": "两路召回集平均重合度仅 56%；即便重合的文档，两路名次平均相差 1.14 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.38 篇最终进入 Top8 的文档；只用向量则漏掉 1.5 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
@@ -21,65 +21,65 @@
   {
    "type": "关键词式",
    "query": "国家统计局 月份 规模 以上 工业 企业",
-   "jaccard": 1.0,
-   "rank_diff": 1.0,
+   "jaccard": 0.778,
+   "rank_diff": 1.57,
    "missed_by_bm25": 0,
-   "missed_by_vector": 0,
+   "missed_by_vector": 1,
    "example_top1": "国家统计局：1—11月份规模以上工业企业利润同比增长14.8%"
   },
   {
    "type": "去数字泛化",
    "query": "国家统计局：—月份规模以上工业企业利润继续较快增长，电子行业",
    "jaccard": 0.778,
-   "rank_diff": 0.71,
+   "rank_diff": 0.57,
    "missed_by_bm25": 1,
-   "missed_by_vector": 0,
+   "missed_by_vector": 1,
    "example_top1": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显"
   },
   {
    "type": "原标题式",
-   "query": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮",
-   "jaccard": 1.0,
-   "rank_diff": 1.25,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 0,
-   "example_top1": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相"
+   "query": "河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通",
+   "jaccard": 0.455,
+   "rank_diff": 1.2,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 3,
+   "example_top1": "河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通圈” 京冀首条跨省地铁22号线开"
   },
   {
    "type": "关键词式",
-   "query": "刚刚 北京地铁 号线 开通 试运营 京冀",
-   "jaccard": 0.6,
-   "rank_diff": 1.33,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 1,
-   "example_top1": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相"
+   "query": "河北 燕郊 分钟 北京 三河 平谷",
+   "jaccard": 0.333,
+   "rank_diff": 0.75,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 2,
+   "example_top1": "河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通圈” 京冀首条跨省地铁22号线开"
   },
   {
    "type": "去数字泛化",
-   "query": "刚刚！北京地铁号线开通试运营 京冀首条“跨省地铁”惊艳亮相",
-   "jaccard": 1.0,
-   "rank_diff": 1.5,
-   "missed_by_bm25": 0,
-   "missed_by_vector": 0,
-   "example_top1": "刚刚！北京地铁22号线开通试运营 京冀首条“跨省地铁”惊艳亮相"
+   "query": "河北燕郊分钟到北京CBD 三河、平谷迈入首都“一小时交通圈”",
+   "jaccard": 0.455,
+   "rank_diff": 0.8,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 3,
+   "example_top1": "河北燕郊37分钟到北京CBD 三河、平谷迈入首都“一小时交通圈” 京冀首条跨省地铁22号线开"
   },
   {
    "type": "原标题式",
-   "query": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔",
-   "jaccard": 0.778,
-   "rank_diff": 0.57,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 0,
-   "example_top1": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷"
+   "query": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火",
+   "jaccard": 0.455,
+   "rank_diff": 1.2,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
+   "example_top1": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火"
   },
   {
    "type": "关键词式",
-   "query": "伊朗 新闻 电视台 伊朗 两艘 油轮",
-   "jaccard": 0.778,
-   "rank_diff": 1.14,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 0,
-   "example_top1": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷"
+   "query": "伊朗 军方 周六 四艘 油轮 霍尔木兹海峡",
+   "jaccard": 0.455,
+   "rank_diff": 1.6,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
+   "example_top1": "伊朗军方称周六有四艘油轮在霍尔木兹海峡附近触雷后起火"
   }
  ]
 }
