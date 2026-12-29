@@ -2,13 +2,40 @@
  "summary": {
   "n_queries": 9,
   "top_k": 8,
-  "avg_jaccard": 0.522,
+  "avg_jaccard": 0.433,
   "avg_rank_diff": 1.32,
-  "avg_missed_by_bm25": 1.33,
-  "avg_missed_by_vector": 2.0,
-  "conclusion": "两路召回集平均重合度仅 52%；即便重合的文档，两路名次平均相差 1.32 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.33 篇最终进入 Top8 的文档；只用向量则漏掉 2.0 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_missed_by_bm25": 1.56,
+  "avg_missed_by_vector": 2.33,
+  "conclusion": "两路召回集平均重合度仅 43%；即便重合的文档，两路名次平均相差 1.32 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.56 篇最终进入 Top8 的文档；只用向量则漏掉 2.33 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
+  {
+   "type": "原标题式",
+   "query": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军",
+   "jaccard": 0.6,
+   "rank_diff": 2.17,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 1,
+   "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
+  },
+  {
+   "type": "关键词式",
+   "query": "日外 头条 特朗普 威胁 古巴 谈判",
+   "jaccard": 0.455,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 3,
+   "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "月日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动",
+   "jaccard": 0.333,
+   "rank_diff": 1.25,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 3,
+   "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
+  },
   {
    "type": "原标题式",
    "query": "快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 A",
@@ -38,45 +65,18 @@
   },
   {
    "type": "原标题式",
-   "query": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军",
+   "query": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨",
    "jaccard": 0.6,
-   "rank_diff": 1.67,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 0,
-   "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
-  },
-  {
-   "type": "关键词式",
-   "query": "日外 头条 特朗普 威胁 古巴 谈判",
-   "jaccard": 0.455,
    "rank_diff": 1.0,
    "missed_by_bm25": 1,
-   "missed_by_vector": 3,
-   "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "月日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动",
-   "jaccard": 0.6,
-   "rank_diff": 1.67,
-   "missed_by_bm25": 1,
-   "missed_by_vector": 1,
-   "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
-  },
-  {
-   "type": "原标题式",
-   "query": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨",
-   "jaccard": 0.778,
-   "rank_diff": 1.43,
-   "missed_by_bm25": 0,
    "missed_by_vector": 1,
    "example_top1": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨超2%。棉花跌近2%"
   },
   {
    "type": "关键词式",
    "query": "商品 期货 开盘 橡胶 主力 合约",
-   "jaccard": 0.778,
-   "rank_diff": 2.14,
+   "jaccard": 0.6,
+   "rank_diff": 2.17,
    "missed_by_bm25": 1,
    "missed_by_vector": 1,
    "example_top1": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨超2%。棉花跌近2%"
@@ -84,9 +84,9 @@
   {
    "type": "去数字泛化",
    "query": "商品期货开盘，BR橡胶主力合约涨超，多晶硅、沥青、丙烯涨超。",
-   "jaccard": 0.778,
-   "rank_diff": 1.14,
-   "missed_by_bm25": 0,
+   "jaccard": 0.6,
+   "rank_diff": 1.5,
+   "missed_by_bm25": 1,
    "missed_by_vector": 1,
    "example_top1": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨超2%。棉花跌近2%"
   }
