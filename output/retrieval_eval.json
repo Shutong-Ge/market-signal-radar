@@ -2,18 +2,18 @@
  "summary": {
   "n_queries": 9,
   "top_k": 8,
-  "avg_jaccard": 0.433,
-  "avg_rank_diff": 1.32,
-  "avg_missed_by_bm25": 1.56,
-  "avg_missed_by_vector": 2.33,
-  "conclusion": "两路召回集平均重合度仅 43%；即便重合的文档，两路名次平均相差 1.32 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.56 篇最终进入 Top8 的文档；只用向量则漏掉 2.33 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.502,
+  "avg_rank_diff": 1.26,
+  "avg_missed_by_bm25": 1.67,
+  "avg_missed_by_vector": 1.67,
+  "conclusion": "两路召回集平均重合度仅 50%；即便重合的文档，两路名次平均相差 1.26 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.67 篇最终进入 Top8 的文档；只用向量则漏掉 1.67 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
    "query": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军",
-   "jaccard": 0.6,
-   "rank_diff": 2.17,
+   "jaccard": 0.455,
+   "rank_diff": 1.2,
    "missed_by_bm25": 2,
    "missed_by_vector": 1,
    "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
@@ -21,8 +21,8 @@
   {
    "type": "关键词式",
    "query": "日外 头条 特朗普 威胁 古巴 谈判",
-   "jaccard": 0.455,
-   "rank_diff": 1.0,
+   "jaccard": 0.333,
+   "rank_diff": 1.5,
    "missed_by_bm25": 1,
    "missed_by_vector": 3,
    "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
@@ -31,64 +31,64 @@
    "type": "去数字泛化",
    "query": "月日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动",
    "jaccard": 0.333,
-   "rank_diff": 1.25,
+   "rank_diff": 1.0,
    "missed_by_bm25": 1,
    "missed_by_vector": 3,
    "example_top1": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方"
   },
   {
    "type": "原标题式",
-   "query": "快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 A",
-   "jaccard": 0.231,
-   "rank_diff": 1.33,
+   "query": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股",
+   "jaccard": 0.333,
+   "rank_diff": 0.5,
    "missed_by_bm25": 2,
    "missed_by_vector": 4,
-   "example_top1": "快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微上市首日高开"
+   "example_top1": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高"
   },
   {
    "type": "关键词式",
-   "query": "快讯 恒指 高开 恒科 指涨 科网",
-   "jaccard": 0.333,
-   "rank_diff": 1.0,
-   "missed_by_bm25": 3,
+   "query": "快讯 恒指 低开 恒科 指跌 科网",
+   "jaccard": 0.455,
+   "rank_diff": 1.2,
+   "missed_by_bm25": 2,
    "missed_by_vector": 2,
-   "example_top1": "快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微上市首日高开"
+   "example_top1": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高"
   },
   {
    "type": "去数字泛化",
-   "query": "快讯：恒指高开 恒科指涨 科网股普涨 AI应用股活跃 瑶芯微",
-   "jaccard": 0.143,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 5,
-   "example_top1": "快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微上市首日高开"
+   "query": "快讯：恒指低开 恒科指跌 科网股、黄金股低迷 汽车股活跃 曦",
+   "jaccard": 0.455,
+   "rank_diff": 0.6,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 1,
+   "example_top1": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高"
   },
   {
    "type": "原标题式",
-   "query": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨",
-   "jaccard": 0.6,
-   "rank_diff": 1.0,
+   "query": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人",
+   "jaccard": 0.778,
+   "rank_diff": 1.57,
    "missed_by_bm25": 1,
-   "missed_by_vector": 1,
-   "example_top1": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨超2%。棉花跌近2%"
+   "missed_by_vector": 0,
+   "example_top1": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”"
   },
   {
    "type": "关键词式",
-   "query": "商品 期货 开盘 橡胶 主力 合约",
-   "jaccard": 0.6,
-   "rank_diff": 2.17,
+   "query": "两新 政策 新购 新能源 乘用车 家庭",
+   "jaccard": 0.778,
+   "rank_diff": 2.29,
    "missed_by_bm25": 1,
-   "missed_by_vector": 1,
-   "example_top1": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨超2%。棉花跌近2%"
+   "missed_by_vector": 0,
+   "example_top1": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”"
   },
   {
    "type": "去数字泛化",
-   "query": "商品期货开盘，BR橡胶主力合约涨超，多晶硅、沥青、丙烯涨超。",
+   "query": "年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“",
    "jaccard": 0.6,
    "rank_diff": 1.5,
-   "missed_by_bm25": 1,
+   "missed_by_bm25": 2,
    "missed_by_vector": 1,
-   "example_top1": "商品期货开盘，BR橡胶主力合约涨超3%，多晶硅、沥青、丙烯涨超2%。棉花跌近2%"
+   "example_top1": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”"
   }
  ]
 }
