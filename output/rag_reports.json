@@ -1,18 +1,112 @@
 {
  "engine": "template(降级)",
- "n_clusters": 51,
+ "n_clusters": 55,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 4.8,
+ "elapsed": 5.4,
  "reports": [
   {
-   "key": "47ff61fec88aa34a",
+   "key": "3af67df965ca26a2",
+   "label": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾",
+   "cached": false,
+   "sections": {
+    "事件概述": "「快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾」由 36 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
+    "关键信息": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦；快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微；港股午评：恒指涨0.98% 科指涨1.57% 科网股活跃 光通信板块大涨",
+    "市场影响": "关联板块代码：BK0800、BK0655、BK0448、BK1134、BK0481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾107%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwiwu1503658.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微上市首日高开100%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfuexs1312988.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "港股午评：恒指涨0.98% 科指涨1.57% 科网股活跃 光通信板块大涨",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1328424.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "曦华科技港股首日高开涨逾一倍，一手账面盈利4192港元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwiws0926862.shtml",
+     "rrf": 0.03102,
+     "bm25_rank": 3,
+     "vec_rank": 6
+    },
+    {
+     "n": 5,
+     "title": "港股低开高走，三大指数集体转涨",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqek9336687.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "港股持续拉升，恒生指数、恒生科技指数跌幅扩大逾1%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqes1441960.shtml",
+     "rrf": 0.02951,
+     "bm25_rank": 12,
+     "vec_rank": 4
+    },
+    {
+     "n": 7,
+     "title": "A股开盘：三大指数集体高开，超2300只个股飘红",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml",
+     "rrf": 0.0274,
+     "bm25_rank": 14,
+     "vec_rank": 12
+    },
+    {
+     "n": 8,
+     "title": "港股IPO冰火两重天：曦华科技与芯天下暗盘大涨 精实测控与优艾智合暂缓上市",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/newstock/2026-12-29/doc-inkfvnsw9649008.shtml",
+     "rrf": 0.02565,
+     "bm25_rank": 10,
+     "vec_rank": 28
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦",
+    "bm25_only": 0,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 2
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "91ac6bc691829abb",
    "label": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方谈判",
    "cached": false,
    "sections": {
-    "事件概述": "「12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方谈判」由 35 篇报道聚合而成，覆盖 3 家媒体，热度 0.827（爆点），所属板块类目：综合。",
+    "事件概述": "「12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方谈判」由 17 篇报道聚合而成，覆盖 3 家媒体，热度 0.636（爆点），所属板块类目：综合。",
     "关键信息": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席；特朗普对古巴发动空袭 威胁若谈判无果将采取进一步军事行动；古巴国家主席否认正与美国谈判 称军方做好应对准备",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -47,160 +141,66 @@
     },
     {
      "n": 4,
-     "title": "特朗普称美国军事打击后 古巴“准备谈判”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/world/2026-12-28/doc-inkfsswh6043148.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
      "title": "特朗普威胁“并未结束”，古巴大规模示威：不惧胁迫、恫吓！",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1359074.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 10,
+     "rrf": 0.02964,
+     "bm25_rank": 9,
      "vec_rank": 6
     },
     {
-     "n": 6,
+     "n": 5,
      "title": "特朗普称不认为有必要对古巴采取更多行动",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3221937",
-     "rrf": 0.02921,
-     "bm25_rank": 7,
+     "rrf": 0.02944,
+     "bm25_rank": 6,
      "vec_rank": 10
     },
     {
-     "n": 7,
+     "n": 6,
      "title": "特朗普：对古巴军事行动目标达成 不必采取更多行动",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftitx0096299.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 9,
+     "rrf": 0.02899,
+     "bm25_rank": 10,
      "vec_rank": 8
     },
     {
-     "n": 8,
+     "n": 7,
      "title": "特朗普对古巴的袭击考验美国在西半球的霸主地位",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfuexs1335300.shtml",
      "rrf": 0.0289,
      "bm25_rank": 5,
      "vec_rank": 14
+    },
+    {
+     "n": 8,
+     "title": "舒默威胁就特朗普对古巴发动打击采取国会行动",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftuir4864480.shtml",
+     "rrf": 0.02881,
+     "bm25_rank": 12,
+     "vec_rank": 7
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席",
     "bm25_only": 2,
-    "vec_only": 2,
-    "both": 4,
+    "vec_only": 3,
+    "both": 3,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "9abd6731157b9066",
-   "label": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾",
-   "cached": false,
-   "sections": {
-    "事件概述": "「快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾」由 35 篇报道聚合而成，覆盖 4 家媒体，热度 0.726（爆点），所属板块类目：金融市场。",
-    "关键信息": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦；快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微；港股收评：恒指跌1.38% 科指跌3.48% 科网股、汽车股普跌 智谱跌超19%",
-    "市场影响": "关联板块代码：BK0800、BK0655、BK0448、BK1134、BK0481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾107%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwiwu1503658.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微上市首日高开100%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfuexs1312988.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "港股收评：恒指跌1.38% 科指跌3.48% 科网股、汽车股普跌 智谱跌超19%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-28/doc-inkfsnqf5220140.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "港股午评：恒指涨0.98% 科指涨1.57% 科网股活跃 光通信板块大涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1328424.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "曦华科技港股首日高开涨逾一倍，一手账面盈利4192港元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwiws0926862.shtml",
-     "rrf": 0.03055,
-     "bm25_rank": 4,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "港股低开高走，三大指数集体转涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqek9336687.shtml",
-     "rrf": 0.03008,
-     "bm25_rank": 7,
-     "vec_rank": 6
-    },
-    {
-     "n": 7,
-     "title": "港股持续拉升，恒生指数、恒生科技指数跌幅扩大逾1%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqes1441960.shtml",
-     "rrf": 0.0289,
-     "bm25_rank": 14,
-     "vec_rank": 5
-    },
-    {
-     "n": 8,
-     "title": "A股开盘：三大指数集体高开，超2300只个股飘红",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml",
-     "rrf": 0.02703,
-     "bm25_rank": 15,
-     "vec_rank": 13
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦",
-    "bm25_only": 0,
-    "vec_only": 1,
-    "both": 6,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "c4fed54ccdf2e7c3",
+   "key": "1fd692e1d2d695b3",
    "label": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”",
    "cached": false,
    "sections": {
-    "事件概述": "「2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”」由 12 篇报道聚合而成，覆盖 3 家媒体，热度 0.583（爆点），所属板块类目：消费零售。",
+    "事件概述": "「2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.579（爆点），所属板块类目：消费零售。",
     "关键信息": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”；2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补；详解2027年国补政策：新购新能源车纳入国补、更重资金效益",
     "市场影响": "关联板块代码：BK1211、BK0481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -253,227 +253,227 @@
     },
     {
      "n": 6,
-     "title": "国补为何砍掉手机",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612293967164475.html",
-     "rrf": 0.02947,
-     "bm25_rank": 5,
-     "vec_rank": 11
+     "title": "2026国补收官冲刺：传统家电抢单，新赛道接棒",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunh9360893.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
+     "vec_rank": 6
     },
     {
      "n": 7,
-     "title": "两部门：支持个人消费者新购新能源乘用车、新能源皮卡车，最高补助1.3万元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvhma5592086.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 6,
-     "vec_rank": 10
+     "title": "国补为何砍掉手机",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612293967164475.html",
+     "rrf": 0.02927,
+     "bm25_rank": 5,
+     "vec_rank": 12
     },
     {
      "n": 8,
-     "title": "2027年“两新”政策“上新”",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756771.shtml",
-     "rrf": 0.02885,
-     "bm25_rank": 13,
-     "vec_rank": 6
+     "title": "两部门：支持个人消费者新购新能源乘用车、新能源皮卡车，最高补助1.3万元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvhma5592086.shtml",
+     "rrf": 0.02924,
+     "bm25_rank": 6,
+     "vec_rank": 11
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”",
     "bm25_only": 2,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "0273491ddd68cddd",
-   "label": "内盘期货夜市普遍收跌，瓦楞原纸跌超2.6%，焦炭跌约1.8%，沥青涨超1.3%",
-   "cached": false,
-   "sections": {
-    "事件概述": "「内盘期货夜市普遍收跌，瓦楞原纸跌超2.6%，焦炭跌约1.8%，沥青涨超1.3%」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.578（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "内盘期货夜市普遍收跌，瓦楞原纸跌超2.6%，焦炭跌约1.8%，沥青涨超1.3%；内盘期货夜市涨跌各异，棉纱涨1.2%，铁矿石跌超1.2%，LPG跌超2.8%；国内部分商品期货夜盘收盘 主力合约大面积飘绿",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "内盘期货夜市普遍收跌，瓦楞原纸跌超2.6%，焦炭跌约1.8%，沥青涨超1.3%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221942",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "内盘期货夜市涨跌各异，棉纱涨1.2%，铁矿石跌超1.2%，LPG跌超2.8%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3222719",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "国内部分商品期货夜盘收盘 主力合约大面积飘绿",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612283966031964.html",
-     "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "开盘|国内期货主力合约跌多涨少，沪锡跌超5%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfuexm4763761.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "国内部分商品期货夜盘收盘 主力合约涨多跌少",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612293967210685.html",
-     "rrf": 0.03033,
-     "bm25_rank": 8,
-     "vec_rank": 4
-    },
-    {
-     "n": 6,
-     "title": "开盘：国内期货主力合约跌多涨少 液化石油气跌超5%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwiws0904817.shtml",
-     "rrf": 0.0303,
-     "bm25_rank": 6,
-     "vec_rank": 6
-    },
-    {
-     "n": 7,
-     "title": "收评|国内期货主力合约跌多涨少，苹果跌超4%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-28/doc-inkfsnqk6057105.shtml",
-     "rrf": 0.03012,
-     "bm25_rank": 4,
-     "vec_rank": 9
-    },
-    {
-     "n": 8,
-     "title": "沪锡夜盘收跌将近5.9%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221981",
-     "rrf": 0.02859,
-     "bm25_rank": 12,
-     "vec_rank": 8
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "内盘期货夜市普遍收跌，瓦楞原纸跌超2.6%，焦炭跌约1.8%，沥青涨超1.3%",
-    "bm25_only": 1,
-    "vec_only": 1,
+    "vec_only": 0,
     "both": 6,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "6a9f6741261a9cdc",
-   "label": "26万股民踩雷！002607，提示退市风险！昔日2600亿“教育茅”，4连跌停后股价仅剩不到1块",
+   "key": "3f8ab7ada5c1fc89",
+   "label": "古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争",
    "cached": false,
    "sections": {
-    "事件概述": "「26万股民踩雷！002607，提示退市风险！昔日2600亿“教育茅”，4连跌停后股价仅剩不到1块」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.562（爆点），所属板块类目：综合。",
-    "关键信息": "26万股民踩雷！002607，提示退市风险！昔日2600亿“教育茅”，4连跌停后；中公教育连续4日跌停，提示退市风险；收盘价首次低于1元！56亿教育股提示退市风险|盘后公告集锦",
+    "事件概述": "「古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.563（爆点），所属板块类目：综合。",
+    "关键信息": "古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争；古巴国家主席否认正与美国谈判 称军方做好应对准备；12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "26万股民踩雷！002607，提示退市风险！昔日2600亿“教育茅”，4连跌停后股价仅剩不到1块",
+     "title": "古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkfsxcz5127446.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuis9966963.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "中公教育连续4日跌停，提示退市风险",
+     "title": "古巴国家主席否认正与美国谈判 称军方做好应对准备",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkfsxeh1646574.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuis9933436.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "收盘价首次低于1元！56亿教育股提示退市风险|盘后公告集锦",
+     "title": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方谈判",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-28/doc-inkfsxeh1682084.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
-     "vec_rank": 3
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftyrs5686818.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 2,
+     "vec_rank": 5
     },
     {
      "n": 4,
-     "title": "“公考第一股”拉响退市警报！中公教育实控人李永新提议回购不超4000万元，股价已连续4个跌停",
+     "title": "古巴国家主席称，美军空袭后不会 “向帝国下跪”",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxcz5145394.shtml",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxrrw9224302.shtml",
      "rrf": 0.03055,
      "bm25_rank": 7,
      "vec_rank": 4
     },
     {
      "n": 5,
-     "title": "中公教育五连跌停 公司回应：正加班处理",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612293966662573.html",
-     "rrf": 0.03016,
-     "bm25_rank": 3,
-     "vec_rank": 10
+     "title": "美国袭击古巴后 鲁比奥据悉与卡斯特罗家族成员通话",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwn9365199.shtml",
+     "rrf": 0.02921,
+     "bm25_rank": 10,
+     "vec_rank": 7
     },
     {
      "n": 6,
-     "title": "中公教育打响1元保卫战：帮人“上岸”，自己却到了退市边缘",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhma5596615.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
-     "vec_rank": 8
+     "title": "古国家主席：古巴没有进攻美国或任何其他国家的计划",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612293966654698.html",
+     "rrf": 0.02878,
+     "bm25_rank": 4,
+     "vec_rank": 16
     },
     {
      "n": 7,
-     "title": "拉响面值退市警报，中公教育紧急回购护盘！谁还打响了“保壳战”",
+     "title": "美国对古巴发动打击，外交部：美方应停止一切形式的胁迫施压",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-28/doc-inkfsxee6056065.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/china/2026-12-29/doc-inkfurpn1333321.shtml",
+     "rrf": 0.02735,
+     "bm25_rank": 22,
+     "vec_rank": 6
     },
     {
      "n": 8,
-     "title": "连续9个交易日收盘价低于1元，*ST华西再提三重退市风险",
+     "title": "古巴国家主席公开表示愿与美国开展建设性对话",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-28/doc-inkfsxee6025782.shtml",
-     "rrf": 0.02971,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftpzw5861028.shtml",
+     "rrf": 0.02688,
+     "bm25_rank": 12,
+     "vec_rank": 17
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争",
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 4,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "401727552acc4374",
+   "label": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液",
+   "cached": false,
+   "sections": {
+    "事件概述": "「夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.549（爆点），所属板块类目：大宗与能化。",
+    "关键信息": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液；开盘：国内期货主力合约跌多涨少 液化石油气跌超5%；国内部分商品期货夜盘收盘 主力合约涨多跌少",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223615",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "开盘：国内期货主力合约跌多涨少 液化石油气跌超5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwiws0904817.shtml",
+     "rrf": 0.03175,
      "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "国内部分商品期货夜盘收盘 主力合约涨多跌少",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612293967210685.html",
+     "rrf": 0.03151,
+     "bm25_rank": 2,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "内盘期货夜市普遍收跌，瓦楞原纸跌超2.6%，焦炭跌约1.8%，沥青涨超1.3%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221942",
+     "rrf": 0.03126,
+     "bm25_rank": 5,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "开盘|国内期货主力合约跌多涨少，沪锡跌超5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfuexm4763761.shtml",
+     "rrf": 0.03058,
+     "bm25_rank": 3,
+     "vec_rank": 8
+    },
+    {
+     "n": 6,
+     "title": "国内部分商品期货夜盘收盘 主力合约大面积飘绿",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612283966031964.html",
+     "rrf": 0.03055,
+     "bm25_rank": 7,
+     "vec_rank": 4
+    },
+    {
+     "n": 7,
+     "title": "内盘期货夜市涨跌各异，棉纱涨1.2%，铁矿石跌超1.2%，LPG跌超2.8%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222719",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "【沥燃日报】原油反弹沥青领涨超4%，裂解价差明显修复",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkftyrs5735426.shtml",
+     "rrf": 0.02858,
+     "bm25_rank": 9,
      "vec_rank": 11
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "26万股民踩雷！002607，提示退市风险！昔日2600亿“教育茅”，4连跌停后",
-    "bm25_only": 2,
+    "query": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液",
+    "bm25_only": 0,
     "vec_only": 0,
-    "both": 6,
-    "neither_topk": 0
+    "both": 7,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }
