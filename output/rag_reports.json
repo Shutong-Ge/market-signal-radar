@@ -1,395 +1,395 @@
 {
  "engine": "template(降级)",
- "n_clusters": 59,
+ "n_clusters": 54,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.5,
+ "elapsed": 4.8,
  "reports": [
   {
-   "key": "20c608a57f1e49ad",
-   "label": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”",
+   "key": "58da9bef148241b8",
+   "label": "A股网络安全概念持续活跃，天融信5连板，吉大正元、中新赛克、启明星辰、电科数字、",
    "cached": false,
    "sections": {
-    "事件概述": "「2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”」由 16 篇报道聚合而成，覆盖 3 家媒体，热度 0.799（爆点），所属板块类目：汽车出行。",
-    "关键信息": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”；2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补；详解2027年国补政策：新购新能源车纳入国补、更重资金效益",
-    "市场影响": "关联板块代码：BK1211、BK0481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhma5603029.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqq9476865.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "详解2027年国补政策：新购新能源车纳入国补、更重资金效益",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-30/doc-inkfwqes1410843.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "2027年“两新”政策支持乘用车新能源替代 汽车消费结构有望进一步优化",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfyafw0568746.shtml",
-     "rrf": 0.03078,
-     "bm25_rank": 6,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "2027年汽车国补方案出炉：燃油车不再纳入范围 新能源车直接新购也能领补贴",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612303967805935.html",
-     "rrf": 0.03055,
-     "bm25_rank": 4,
-     "vec_rank": 7
-    },
-    {
-     "n": 6,
-     "title": "明年买新能源车必看！“国补”最高2万元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1504207.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 8,
-     "vec_rank": 5
-    },
-    {
-     "n": 7,
-     "title": "清洁机器人首进补贴清单 2027年“两新”政策上新",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757680.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 10,
-     "vec_rank": 6
-    },
-    {
-     "n": 8,
-     "title": "2026国补收官冲刺：传统家电抢单，新赛道接棒",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunh9360893.shtml",
-     "rrf": 0.0292,
-     "bm25_rank": 9,
-     "vec_rank": 8
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”",
-    "bm25_only": 0,
-    "vec_only": 2,
-    "both": 6,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "432a08e68e3407fd",
-   "label": "美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1",
-   "cached": false,
-   "sections": {
-    "事件概述": "「美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1」由 22 篇报道聚合而成，覆盖 4 家媒体，热度 0.772（爆点），所属板块类目：金融市场。",
-    "关键信息": "美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1；网络安全概念股早盘走高 亚信科技涨逾11%国民技术涨逾5%；美股太空概念股盘初普跌 SpaceX涨0.14%",
+    "事件概述": "「A股网络安全概念持续活跃，天融信5连板，吉大正元、中新赛克、启明星辰、电科数字、」由 24 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
+    "关键信息": "A股网络安全概念持续活跃，天融信5连板，吉大正元、中新赛克、启明星辰、电科数字、；数据安全概念大幅高开，中新赛克3连板，英方软件、京北方、海量数据涨停，吉大正元、；创业板指上涨0.47% 全市场近4600股飘红 网络安全概念掀涨停潮",
     "市场影响": "关联板块代码：BK1408、BK0505、BK1036、BK0478、BK0448。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1",
+     "title": "A股网络安全概念持续活跃，天融信5连板，吉大正元、中新赛克、启明星辰、电科数字、",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3222717",
+     "url": "https://wallstreetcn.com/livenews/3222913",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "网络安全概念股早盘走高 亚信科技涨逾11%国民技术涨逾5%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqek9350672.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 6,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "美股太空概念股盘初普跌 SpaceX涨0.14%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612303968407461.html",
-     "rrf": 0.03041,
+     "title": "数据安全概念大幅高开，中新赛克3连板，英方软件、京北方、海量数据涨停，吉大正元、",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223855",
+     "rrf": 0.03151,
      "bm25_rank": 2,
-     "vec_rank": 10
-    },
-    {
-     "n": 4,
-     "title": "美股纳指高开0.2% 芯片股小幅反弹 网络安全股走强",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612303968397671.html",
-     "rrf": 0.02985,
-     "bm25_rank": 7,
-     "vec_rank": 7
-    },
-    {
-     "n": 5,
-     "title": "美股存储板块盘初普涨",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612303968405532.html",
-     "rrf": 0.02971,
-     "bm25_rank": 4,
-     "vec_rank": 11
-    },
-    {
-     "n": 6,
-     "title": "网络安全股Okta上涨逾8% 升至五年来最高水平",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612303968412583.html",
-     "rrf": 0.02879,
-     "bm25_rank": 19,
-     "vec_rank": 2
-    },
-    {
-     "n": 7,
-     "title": "美股开盘：纳斯达克100指数跌0.2%，半导体指数跌1%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3222700",
-     "rrf": 0.02869,
-     "bm25_rank": 3,
-     "vec_rank": 18
-    },
-    {
-     "n": 8,
-     "title": "A股午盘集体飘红：北证50涨2.03%领跑 网络安全概念股集体爆发",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfyxmh8934508.shtml",
-     "rrf": 0.02801,
-     "bm25_rank": 9,
-     "vec_rank": 14
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1",
-    "bm25_only": 3,
-    "vec_only": 1,
-    "both": 3,
-    "neither_topk": 1
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "b64ae1bfdfcdf083",
-   "label": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液",
-   "cached": false,
-   "sections": {
-    "事件概述": "「夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.672（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液；开盘|国内期货主力合约跌多涨少，甲醇跌超3%；开盘：国内期货主力合约跌多涨少 液化石油气跌超5%",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223615",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "开盘|国内期货主力合约跌多涨少，甲醇跌超3%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfytck8915109.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "开盘：国内期货主力合约跌多涨少 液化石油气跌超5%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwiws0904817.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "国内部分商品期货夜盘收盘 主力合约涨多跌少",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612293967210685.html",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "内盘期货夜市涨跌各异，棉纱涨1.2%，铁矿石跌超1.2%，LPG跌超2.8%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3222719",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
      "vec_rank": 5
     },
     {
-     "n": 6,
-     "title": "收评|国内期货主力合约跌多涨少，沪锡跌超5%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfurpk5701291.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 6,
-     "vec_rank": 10
-    },
-    {
-     "n": 7,
-     "title": "地缘缓和拖累能化板块，进口到港预期回升，甲醇期货低开下挫",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwqek9353857.shtml",
-     "rrf": 0.02942,
-     "bm25_rank": 9,
-     "vec_rank": 7
-    },
-    {
-     "n": 8,
-     "title": "光大期货1230热点追踪：地缘缓和预期叠加节前资金离场，甲醇承压回落",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/2026-12-30/doc-inkfwyuk0844657.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 10,
-     "vec_rank": 8
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "17fbd3aa7d42cd45",
-   "label": "中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公",
-   "cached": false,
-   "sections": {
-    "事件概述": "「中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.599（爆点），所属板块类目：宏观政策。",
-    "关键信息": "中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公；接连开展不同期限逆回购操作 央行护航资金面平稳跨年；12月30日央行开展2115亿元隔夜逆回购操作",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223850",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfynvn8996848.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
      "n": 3,
-     "title": "12月30日央行开展2115亿元隔夜逆回购操作",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757016.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 3,
+     "title": "创业板指上涨0.47% 全市场近4600股飘红 网络安全概念掀涨停潮",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612313969040740.html",
+     "rrf": 0.03151,
+     "bm25_rank": 5,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "央行多举措呵护市场流动性 资金面有望平稳跨年",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfyafw0567614.shtml",
+     "title": "12月31日午间收评：深成指半日涨近1%，网络安全概念持续爆发",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223910",
      "rrf": 0.03125,
      "bm25_rank": 4,
      "vec_rank": 4
     },
     {
      "n": 5,
-     "title": "呵护跨年流动性 央行开展两千亿元七天期逆回购",
+     "title": "65.47亿主力资金净流入，国产操作系统概念涨6.70%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyy1089697.shtml",
-     "rrf": 0.03077,
-     "bm25_rank": 5,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfzura0335793.shtml",
+     "rrf": 0.02838,
+     "bm25_rank": 12,
+     "vec_rank": 9
     },
     {
      "n": 6,
-     "title": "据美国纽约联储数据，上个交易日（12月28日）担保隔夜融资利率（SOFR）报4.",
+     "title": "A股地产股集体反弹，天地源3连板，金融街2连板，大悦城、光大嘉宝、南山控股、金地",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3222704",
-     "rrf": 0.02837,
-     "bm25_rank": 11,
-     "vec_rank": 10
+     "url": "https://wallstreetcn.com/livenews/3222904",
+     "rrf": 0.02808,
+     "bm25_rank": 7,
+     "vec_rank": 16
     },
     {
      "n": 7,
-     "title": "韩国央行预计1月份通胀率维持在3%左右",
+     "title": "数字水印概念涨6.81%，主力资金净流入20股",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcn4833605.shtml",
-     "rrf": 0.02655,
-     "bm25_rank": 7,
-     "vec_rank": 26
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfzywy0220667.shtml",
+     "rrf": 0.02781,
+     "bm25_rank": 6,
+     "vec_rank": 19
     },
     {
      "n": 8,
-     "title": "12月29日晚间新闻精选",
+     "title": "网络安全概念股早盘走高 亚信科技涨逾11%国民技术涨逾5%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-29/doc-inkfvhma5606176.shtml",
-     "rrf": 0.02601,
-     "bm25_rank": 20,
-     "vec_rank": 14
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqek9350672.shtml",
+     "rrf": 0.02778,
+     "bm25_rank": 24,
+     "vec_rank": 3
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公",
-    "bm25_only": 1,
-    "vec_only": 0,
-    "both": 5,
-    "neither_topk": 2
+    "query": "A股网络安全概念持续活跃，天融信5连板，吉大正元、中新赛克、启明星辰、电科数字、",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 4,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "d5dc1fddd67198bb",
+   "key": "563206cde9ec780e",
+   "label": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超3%",
+   "cached": false,
+   "sections": {
+    "事件概述": "「美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超3%」由 12 篇报道聚合而成，覆盖 3 家媒体，热度 0.689（爆点），所属板块类目：国际市场。",
+    "关键信息": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ET；华泰期货：精炼铜关税落地，沪铜大幅拉涨，后市怎么看？；美国将从2027年1月1日起对精炼铜征收15%关税",
+    "市场影响": "关联板块代码：BK0478。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超3%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612313969031914.html",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "华泰期货：精炼铜关税落地，沪铜大幅拉涨，后市怎么看？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfyxmq1022671.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "美国将从2027年1月1日起对精炼铜征收15%关税",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223885",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "特朗普对精炼铜进口征收15%关税",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqw8810998.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 4,
+     "vec_rank": 5
+    },
+    {
+     "n": 5,
+     "title": "特朗普宣布铜关税后，矿业股大涨",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqw8814464.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 7,
+     "vec_rank": 4
+    },
+    {
+     "n": 6,
+     "title": "LME铜价涨幅扩大至3%，此前美国宣布对进口铜征收关税。",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223887",
+     "rrf": 0.03054,
+     "bm25_rank": 5,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "美国宣布对铜进口加征关税后，铜价大幅飙升",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfyxmh8919465.shtml",
+     "rrf": 0.03008,
+     "bm25_rank": 6,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "光大期货1231热点追踪：精炼铜关税落地，铜价大涨是反转行情吗？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfzctn0940669.shtml",
+     "rrf": 0.02941,
+     "bm25_rank": 8,
+     "vec_rank": 8
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ET",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 8,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "81d09ef2802d171f",
+   "label": "2027年“两新”政策支持乘用车新能源替代 汽车消费结构有望进一步优化",
+   "cached": false,
+   "sections": {
+    "事件概述": "「2027年“两新”政策支持乘用车新能源替代 汽车消费结构有望进一步优化」由 11 篇报道聚合而成，覆盖 2 家媒体，热度 0.657（爆点），所属板块类目：消费零售。",
+    "关键信息": "2027年“两新”政策支持乘用车新能源替代 汽车消费结构有望进一步优化；明年买新能源车必看！“国补”最高2万元；2027年汽车国补方案出炉：燃油车不再纳入范围 新能源车直接新购也能领补贴",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "2027年“两新”政策支持乘用车新能源替代 汽车消费结构有望进一步优化",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfyafw0568746.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "明年买新能源车必看！“国补”最高2万元",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1504207.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "2027年汽车国补方案出炉：燃油车不再纳入范围 新能源车直接新购也能领补贴",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612303967805935.html",
+     "rrf": 0.03151,
+     "bm25_rank": 2,
+     "vec_rank": 5
+    },
+    {
+     "n": 4,
+     "title": "详解2027年“国补”政策：新购新能源车纳入、更重资金效益",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqek9354427.shtml",
+     "rrf": 0.03105,
+     "bm25_rank": 7,
+     "vec_rank": 2
+    },
+    {
+     "n": 5,
+     "title": "摩根士丹利：汽车补贴政策利好比亚迪、吉利及小鹏，但反弹或难持续",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222905",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
+    },
+    {
+     "n": 6,
+     "title": "2027年“两新”政策发布 首批资金已经下达",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfyxmk4736939.shtml",
+     "rrf": 0.03033,
+     "bm25_rank": 8,
+     "vec_rank": 4
+    },
+    {
+     "n": 7,
+     "title": "瑞银：新能源汽车补贴较预期慷慨 利好比亚迪股份等大众市场车企",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-31/doc-inkfzcth4728509.shtml",
+     "rrf": 0.0303,
+     "bm25_rank": 6,
+     "vec_rank": 6
+    },
+    {
+     "n": 8,
+     "title": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqq9476865.shtml",
+     "rrf": 0.03009,
+     "bm25_rank": 5,
+     "vec_rank": 8
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "2027年“两新”政策支持乘用车新能源替代 汽车消费结构有望进一步优化",
+    "bm25_only": 0,
+    "vec_only": 0,
+    "both": 8,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "a4aad0153079f5a0",
+   "label": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与违约风险",
+   "cached": false,
+   "sections": {
+    "事件概述": "「金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与违约风险」由 9 篇报道聚合而成，覆盖 2 家媒体，热度 0.609（爆点），所属板块类目：国际市场。",
+    "关键信息": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与；黄金2026年答卷：年内跌逾18%，料创2013年以来最大年度跌幅；受战争与加息冲击，金价或迎来2013年以来最差年度表现",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与违约风险",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyxmn0390663.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "黄金2026年答卷：年内跌逾18%，料创2013年以来最大年度跌幅",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-31/doc-inkfyxmq1018816.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "受战争与加息冲击，金价或迎来2013年以来最差年度表现",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcs0965135.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "金价势创2013年以来最差年度表现 地缘冲突及加息带来双重打击",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzctk0396859.shtml",
+     "rrf": 0.03101,
+     "bm25_rank": 5,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "黄金料录得2013年以来最差年度表现 地缘冲突与加息拖累行情",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/world/2026-12-31/doc-inkfzize4773768.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "印度Yes Bank股价重挫6.9% 创近11周最大跌幅",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyxmh8945001.shtml",
+     "rrf": 0.02951,
+     "bm25_rank": 4,
+     "vec_rank": 12
+    },
+    {
+     "n": 7,
+     "title": "现货黄金在3,542美元附近企稳，料录得2013年以来最差年度表现",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwqeq0885485.shtml",
+     "rrf": 0.02879,
+     "bm25_rank": 11,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "黄金交易提醒：金价暴跌逾1%创逾一个月新低，美联储会议纪要重磅来袭！",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-30/doc-inkfwiws0849374.shtml",
+     "rrf": 0.02838,
+     "bm25_rank": 12,
+     "vec_rank": 9
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与",
+    "bm25_only": 1,
+    "vec_only": 1,
+    "both": 5,
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "e927cd2b7cc8da8c",
    "label": "六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底",
    "cached": false,
    "sections": {
-    "事件概述": "「六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.598（爆点），所属板块类目：宏观政策。",
-    "关键信息": "六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底；落实六部门通知 六大商业银行就中小微企业贷款贴息政策等集体发声；六部门：4项贷款贴息政策延续实施至明年底",
+    "事件概述": "「六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.599（爆点），所属板块类目：金融市场。",
+    "关键信息": "六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底；落实六部门通知 六大商业银行就中小微企业贷款贴息政策等集体发声；四类贷款贴息政策的优化调整 将如何惠及企业和居民？",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -414,21 +414,21 @@
     },
     {
      "n": 3,
-     "title": "六部门：4项贷款贴息政策延续实施至明年底",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqes1444775.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 4,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
      "title": "四类贷款贴息政策的优化调整 将如何惠及企业和居民？",
      "media": "中新网",
      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756978.shtml",
      "rrf": 0.03175,
      "bm25_rank": 3,
      "vec_rank": 3
+    },
+    {
+     "n": 4,
+     "title": "六部门：4项贷款贴息政策延续实施至明年底",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqes1444775.shtml",
+     "rrf": 0.03151,
+     "bm25_rank": 5,
+     "vec_rank": 2
     },
     {
      "n": 5,
@@ -444,8 +444,8 @@
      "title": "新华财媒｜央企带头回购增持股票 贷款贴息政策延续",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqen5208384.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
+     "rrf": 0.03033,
+     "bm25_rank": 4,
      "vec_rank": 8
     },
     {
@@ -462,8 +462,8 @@
      "title": "事关消费贷贴息，农业银行、中国银行、建设银行、交通银行集体发声",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwiwn9373608.shtml",
-     "rrf": 0.02924,
-     "bm25_rank": 11,
+     "rrf": 0.02964,
+     "bm25_rank": 9,
      "vec_rank": 6
     }
    ],
