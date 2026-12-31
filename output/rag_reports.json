@@ -1,206 +1,18 @@
 {
  "engine": "template(降级)",
- "n_clusters": 55,
+ "n_clusters": 59,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.4,
+ "elapsed": 5.5,
  "reports": [
   {
-   "key": "3af67df965ca26a2",
-   "label": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾",
-   "cached": false,
-   "sections": {
-    "事件概述": "「快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾」由 36 篇报道聚合而成，覆盖 4 家媒体，热度 0.875（爆点），所属板块类目：金融市场。",
-    "关键信息": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦；快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微；港股午评：恒指涨0.98% 科指涨1.57% 科网股活跃 光通信板块大涨",
-    "市场影响": "关联板块代码：BK0800、BK0655、BK0448、BK1134、BK0481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦华科技首日高开逾107%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwiwu1503658.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "快讯：恒指高开0.75% 恒科指涨1.03% 科网股普涨 AI应用股活跃 瑶芯微上市首日高开100%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfuexs1312988.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "港股午评：恒指涨0.98% 科指涨1.57% 科网股活跃 光通信板块大涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1328424.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "曦华科技港股首日高开涨逾一倍，一手账面盈利4192港元",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwiws0926862.shtml",
-     "rrf": 0.03102,
-     "bm25_rank": 3,
-     "vec_rank": 6
-    },
-    {
-     "n": 5,
-     "title": "港股低开高走，三大指数集体转涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqek9336687.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "港股持续拉升，恒生指数、恒生科技指数跌幅扩大逾1%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqes1441960.shtml",
-     "rrf": 0.02951,
-     "bm25_rank": 12,
-     "vec_rank": 4
-    },
-    {
-     "n": 7,
-     "title": "A股开盘：三大指数集体高开，超2300只个股飘红",
-     "media": "中新网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml",
-     "rrf": 0.0274,
-     "bm25_rank": 14,
-     "vec_rank": 12
-    },
-    {
-     "n": 8,
-     "title": "港股IPO冰火两重天：曦华科技与芯天下暗盘大涨 精实测控与优艾智合暂缓上市",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/newstock/2026-12-29/doc-inkfvnsw9649008.shtml",
-     "rrf": 0.02565,
-     "bm25_rank": 10,
-     "vec_rank": 28
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "快讯：恒指低开0.31% 恒科指跌0.58% 科网股、黄金股低迷 汽车股活跃 曦",
-    "bm25_only": 0,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "91ac6bc691829abb",
-   "label": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方谈判",
-   "cached": false,
-   "sections": {
-    "事件概述": "「12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方谈判」由 17 篇报道聚合而成，覆盖 3 家媒体，热度 0.636（爆点），所属板块类目：综合。",
-    "关键信息": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席；特朗普对古巴发动空袭 威胁若谈判无果将采取进一步军事行动；古巴国家主席否认正与美国谈判 称军方做好应对准备",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方谈判",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftyrs5686818.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "特朗普对古巴发动空袭 威胁若谈判无果将采取进一步军事行动",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftpzt4964804.shtml",
-     "rrf": 0.03226,
-     "bm25_rank": 2,
-     "vec_rank": 2
-    },
-    {
-     "n": 3,
-     "title": "古巴国家主席否认正与美国谈判 称军方做好应对准备",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuis9933436.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 3,
-     "vec_rank": 3
-    },
-    {
-     "n": 4,
-     "title": "特朗普威胁“并未结束”，古巴大规模示威：不惧胁迫、恫吓！",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1359074.shtml",
-     "rrf": 0.02964,
-     "bm25_rank": 9,
-     "vec_rank": 6
-    },
-    {
-     "n": 5,
-     "title": "特朗普称不认为有必要对古巴采取更多行动",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221937",
-     "rrf": 0.02944,
-     "bm25_rank": 6,
-     "vec_rank": 10
-    },
-    {
-     "n": 6,
-     "title": "特朗普：对古巴军事行动目标达成 不必采取更多行动",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftitx0096299.shtml",
-     "rrf": 0.02899,
-     "bm25_rank": 10,
-     "vec_rank": 8
-    },
-    {
-     "n": 7,
-     "title": "特朗普对古巴的袭击考验美国在西半球的霸主地位",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfuexs1335300.shtml",
-     "rrf": 0.0289,
-     "bm25_rank": 5,
-     "vec_rank": 14
-    },
-    {
-     "n": 8,
-     "title": "舒默威胁就特朗普对古巴发动打击采取国会行动",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftuir4864480.shtml",
-     "rrf": 0.02881,
-     "bm25_rank": 12,
-     "vec_rank": 7
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席",
-    "bm25_only": 2,
-    "vec_only": 3,
-    "both": 3,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "1fd692e1d2d695b3",
+   "key": "20c608a57f1e49ad",
    "label": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”",
    "cached": false,
    "sections": {
-    "事件概述": "「2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.579（爆点），所属板块类目：消费零售。",
+    "事件概述": "「2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”」由 16 篇报道聚合而成，覆盖 3 家媒体，热度 0.799（爆点），所属板块类目：汽车出行。",
     "关键信息": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”；2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补；详解2027年国补政策：新购新能源车纳入国补、更重资金效益",
     "市场影响": "关联板块代码：BK1211、BK0481。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
@@ -235,161 +47,161 @@
     },
     {
      "n": 4,
-     "title": "2027年汽车国补方案出炉：燃油车不再纳入范围 新能源车直接新购也能领补贴",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612303967805935.html",
-     "rrf": 0.03101,
-     "bm25_rank": 4,
-     "vec_rank": 5
-    },
-    {
-     "n": 5,
-     "title": "明年买新能源车必看！“国补”最高2万元",
+     "title": "2027年“两新”政策支持乘用车新能源替代 汽车消费结构有望进一步优化",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1504207.shtml",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfyafw0568746.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 6,
      "vec_rank": 4
     },
     {
+     "n": 5,
+     "title": "2027年汽车国补方案出炉：燃油车不再纳入范围 新能源车直接新购也能领补贴",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612303967805935.html",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
+    },
+    {
      "n": 6,
-     "title": "2026国补收官冲刺：传统家电抢单，新赛道接棒",
+     "title": "明年买新能源车必看！“国补”最高2万元",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunh9360893.shtml",
-     "rrf": 0.02986,
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqw1504207.shtml",
+     "rrf": 0.03009,
      "bm25_rank": 8,
-     "vec_rank": 6
+     "vec_rank": 5
     },
     {
      "n": 7,
-     "title": "国补为何砍掉手机",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612293967164475.html",
-     "rrf": 0.02927,
-     "bm25_rank": 5,
-     "vec_rank": 12
+     "title": "清洁机器人首进补贴清单 2027年“两新”政策上新",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757680.shtml",
+     "rrf": 0.02944,
+     "bm25_rank": 10,
+     "vec_rank": 6
     },
     {
      "n": 8,
-     "title": "两部门：支持个人消费者新购新能源乘用车、新能源皮卡车，最高补助1.3万元",
+     "title": "2026国补收官冲刺：传统家电抢单，新赛道接棒",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvhma5592086.shtml",
-     "rrf": 0.02924,
-     "bm25_rank": 6,
-     "vec_rank": 11
+     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunh9360893.shtml",
+     "rrf": 0.0292,
+     "bm25_rank": 9,
+     "vec_rank": 8
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补”",
-    "bm25_only": 2,
-    "vec_only": 0,
+    "bm25_only": 0,
+    "vec_only": 2,
     "both": 6,
     "neither_topk": 0
    },
    "elapsed": 0.0
   },
   {
-   "key": "3f8ab7ada5c1fc89",
-   "label": "古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争",
+   "key": "432a08e68e3407fd",
+   "label": "美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1",
    "cached": false,
    "sections": {
-    "事件概述": "「古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.563（爆点），所属板块类目：综合。",
-    "关键信息": "古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争；古巴国家主席否认正与美国谈判 称军方做好应对准备；12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1」由 22 篇报道聚合而成，覆盖 4 家媒体，热度 0.772（爆点），所属板块类目：金融市场。",
+    "关键信息": "美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1；网络安全概念股早盘走高 亚信科技涨逾11%国民技术涨逾5%；美股太空概念股盘初普跌 SpaceX涨0.14%",
+    "市场影响": "关联板块代码：BK1408、BK0505、BK1036、BK0478、BK0448。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuis9966963.shtml",
+     "title": "美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222717",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "古巴国家主席否认正与美国谈判 称军方做好应对准备",
+     "title": "网络安全概念股早盘走高 亚信科技涨逾11%国民技术涨逾5%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftuis9933436.shtml",
-     "rrf": 0.032,
-     "bm25_rank": 3,
-     "vec_rank": 2
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqek9350672.shtml",
+     "rrf": 0.03102,
+     "bm25_rank": 6,
+     "vec_rank": 3
     },
     {
      "n": 3,
-     "title": "12月29日外盘头条：特朗普威胁古巴若谈判无果将采取进一步军事行动 古巴国家主席否认正与美方谈判",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftyrs5686818.shtml",
-     "rrf": 0.03151,
+     "title": "美股太空概念股盘初普跌 SpaceX涨0.14%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612303968407461.html",
+     "rrf": 0.03041,
      "bm25_rank": 2,
-     "vec_rank": 5
+     "vec_rank": 10
     },
     {
      "n": 4,
-     "title": "古巴国家主席称，美军空袭后不会 “向帝国下跪”",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxrrw9224302.shtml",
-     "rrf": 0.03055,
+     "title": "美股纳指高开0.2% 芯片股小幅反弹 网络安全股走强",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612303968397671.html",
+     "rrf": 0.02985,
      "bm25_rank": 7,
-     "vec_rank": 4
-    },
-    {
-     "n": 5,
-     "title": "美国袭击古巴后 鲁比奥据悉与卡斯特罗家族成员通话",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwn9365199.shtml",
-     "rrf": 0.02921,
-     "bm25_rank": 10,
      "vec_rank": 7
     },
     {
-     "n": 6,
-     "title": "古国家主席：古巴没有进攻美国或任何其他国家的计划",
+     "n": 5,
+     "title": "美股存储板块盘初普涨",
      "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612293966654698.html",
-     "rrf": 0.02878,
+     "url": "https://finance.eastmoney.com/a/202612303968405532.html",
+     "rrf": 0.02971,
      "bm25_rank": 4,
-     "vec_rank": 16
+     "vec_rank": 11
+    },
+    {
+     "n": 6,
+     "title": "网络安全股Okta上涨逾8% 升至五年来最高水平",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202612303968412583.html",
+     "rrf": 0.02879,
+     "bm25_rank": 19,
+     "vec_rank": 2
     },
     {
      "n": 7,
-     "title": "美国对古巴发动打击，外交部：美方应停止一切形式的胁迫施压",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/china/2026-12-29/doc-inkfurpn1333321.shtml",
-     "rrf": 0.02735,
-     "bm25_rank": 22,
-     "vec_rank": 6
+     "title": "美股开盘：纳斯达克100指数跌0.2%，半导体指数跌1%",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222700",
+     "rrf": 0.02869,
+     "bm25_rank": 3,
+     "vec_rank": 18
     },
     {
      "n": 8,
-     "title": "古巴国家主席公开表示愿与美国开展建设性对话",
+     "title": "A股午盘集体飘红：北证50涨2.03%领跑 网络安全概念股集体爆发",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftpzw5861028.shtml",
-     "rrf": 0.02688,
-     "bm25_rank": 12,
-     "vec_rank": 17
+     "url": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfyxmh8934508.shtml",
+     "rrf": 0.02801,
+     "bm25_rank": 9,
+     "vec_rank": 14
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "古巴国家主席否认正与美方谈判 指责华盛顿政客企图将美国拖入战争",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 4,
+    "query": "美股网络安全概念股Palo Alto Networks盘初涨 1%，飞塔信息涨1",
+    "bm25_only": 3,
+    "vec_only": 1,
+    "both": 3,
     "neither_topk": 1
    },
    "elapsed": 0.0
   },
   {
-   "key": "401727552acc4374",
+   "key": "b64ae1bfdfcdf083",
    "label": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液",
    "cached": false,
    "sections": {
-    "事件概述": "「夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液」由 7 篇报道聚合而成，覆盖 3 家媒体，热度 0.549（爆点），所属板块类目：大宗与能化。",
-    "关键信息": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液；开盘：国内期货主力合约跌多涨少 液化石油气跌超5%；国内部分商品期货夜盘收盘 主力合约涨多跌少",
+    "事件概述": "「夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液」由 8 篇报道聚合而成，覆盖 3 家媒体，热度 0.672（爆点），所属板块类目：大宗与能化。",
+    "关键信息": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液；开盘|国内期货主力合约跌多涨少，甲醇跌超3%；开盘：国内期货主力合约跌多涨少 液化石油气跌超5%",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
@@ -405,6 +217,15 @@
     },
     {
      "n": 2,
+     "title": "开盘|国内期货主力合约跌多涨少，甲醇跌超3%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfytck8915109.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
      "title": "开盘：国内期货主力合约跌多涨少 液化石油气跌超5%",
      "media": "新浪财经",
      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwiws0904817.shtml",
@@ -413,67 +234,246 @@
      "vec_rank": 2
     },
     {
-     "n": 3,
+     "n": 4,
      "title": "国内部分商品期货夜盘收盘 主力合约涨多跌少",
      "media": "东方财富",
      "url": "https://finance.eastmoney.com/a/202612293967210685.html",
-     "rrf": 0.03151,
-     "bm25_rank": 2,
-     "vec_rank": 5
-    },
-    {
-     "n": 4,
-     "title": "内盘期货夜市普遍收跌，瓦楞原纸跌超2.6%，焦炭跌约1.8%，沥青涨超1.3%",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3221942",
-     "rrf": 0.03126,
-     "bm25_rank": 5,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "开盘|国内期货主力合约跌多涨少，沪锡跌超5%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfuexm4763761.shtml",
-     "rrf": 0.03058,
+     "rrf": 0.0315,
      "bm25_rank": 3,
-     "vec_rank": 8
-    },
-    {
-     "n": 6,
-     "title": "国内部分商品期货夜盘收盘 主力合约大面积飘绿",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612283966031964.html",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
      "vec_rank": 4
     },
     {
-     "n": 7,
+     "n": 5,
      "title": "内盘期货夜市涨跌各异，棉纱涨1.2%，铁矿石跌超1.2%，LPG跌超2.8%",
      "media": "华尔街见闻",
      "url": "https://wallstreetcn.com/livenews/3222719",
-     "rrf": 0.0303,
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "收评|国内期货主力合约跌多涨少，沪锡跌超5%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfurpk5701291.shtml",
+     "rrf": 0.02944,
      "bm25_rank": 6,
-     "vec_rank": 6
+     "vec_rank": 10
+    },
+    {
+     "n": 7,
+     "title": "地缘缓和拖累能化板块，进口到港预期回升，甲醇期货低开下挫",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwqek9353857.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 9,
+     "vec_rank": 7
     },
     {
      "n": 8,
-     "title": "【沥燃日报】原油反弹沥青领涨超4%，裂解价差明显修复",
+     "title": "光大期货1230热点追踪：地缘缓和预期叠加节前资金离场，甲醇承压回落",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkftyrs5735426.shtml",
-     "rrf": 0.02858,
-     "bm25_rank": 9,
-     "vec_rank": 11
+     "url": "https://finance.sina.com.cn/money/future/2026-12-30/doc-inkfwyuk0844657.shtml",
+     "rrf": 0.02899,
+     "bm25_rank": 10,
+     "vec_rank": 8
     }
    ],
    "degraded": 1,
    "retrieval": {
     "query": "夜盘期货开盘，原油跌超3%，甲醇跌近3%，纯苯、聚丙烯、沪银、苯乙烯、燃料油、液",
-    "bm25_only": 0,
+    "bm25_only": 1,
+    "vec_only": 2,
+    "both": 5,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "17fbd3aa7d42cd45",
+   "label": "中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公",
+   "cached": false,
+   "sections": {
+    "事件概述": "「中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公」由 5 篇报道聚合而成，覆盖 3 家媒体，热度 0.599（爆点），所属板块类目：宏观政策。",
+    "关键信息": "中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公；接连开展不同期限逆回购操作 央行护航资金面平稳跨年；12月30日央行开展2115亿元隔夜逆回购操作",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223850",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "接连开展不同期限逆回购操作 央行护航资金面平稳跨年",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfynvn8996848.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 2,
+     "vec_rank": 3
+    },
+    {
+     "n": 3,
+     "title": "12月30日央行开展2115亿元隔夜逆回购操作",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757016.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "央行多举措呵护市场流动性 资金面有望平稳跨年",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfyafw0567614.shtml",
+     "rrf": 0.03125,
+     "bm25_rank": 4,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "呵护跨年流动性 央行开展两千亿元七天期逆回购",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyy1089697.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "据美国纽约联储数据，上个交易日（12月28日）担保隔夜融资利率（SOFR）报4.",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222704",
+     "rrf": 0.02837,
+     "bm25_rank": 11,
+     "vec_rank": 10
+    },
+    {
+     "n": 7,
+     "title": "韩国央行预计1月份通胀率维持在3%左右",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcn4833605.shtml",
+     "rrf": 0.02655,
+     "bm25_rank": 7,
+     "vec_rank": 26
+    },
+    {
+     "n": 8,
+     "title": "12月29日晚间新闻精选",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-29/doc-inkfvhma5606176.shtml",
+     "rrf": 0.02601,
+     "bm25_rank": 20,
+     "vec_rank": 14
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "中国央行进行9,935亿元人民币隔夜逆回购操作，操作利率1.25%。 中国央行公",
+    "bm25_only": 1,
     "vec_only": 0,
+    "both": 5,
+    "neither_topk": 2
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "d5dc1fddd67198bb",
+   "label": "六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底",
+   "cached": false,
+   "sections": {
+    "事件概述": "「六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底」由 9 篇报道聚合而成，覆盖 3 家媒体，热度 0.598（爆点），所属板块类目：宏观政策。",
+    "关键信息": "六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底；落实六部门通知 六大商业银行就中小微企业贷款贴息政策等集体发声；六部门：4项贷款贴息政策延续实施至明年底",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxrry5111391.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "落实六部门通知 六大商业银行就中小微企业贷款贴息政策等集体发声",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223619",
+     "rrf": 0.03175,
+     "bm25_rank": 2,
+     "vec_rank": 4
+    },
+    {
+     "n": 3,
+     "title": "六部门：4项贷款贴息政策延续实施至明年底",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqes1444775.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
+     "vec_rank": 2
+    },
+    {
+     "n": 4,
+     "title": "四类贷款贴息政策的优化调整 将如何惠及企业和居民？",
+     "media": "中新网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756978.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 3,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "国有六大行积极落实个人消费贷款财政贴息政策",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-31/doc-inkfyafs9092624.shtml",
+     "rrf": 0.03054,
+     "bm25_rank": 6,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "新华财媒｜央企带头回购增持股票 贷款贴息政策延续",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqen5208384.shtml",
+     "rrf": 0.03009,
+     "bm25_rank": 5,
+     "vec_rank": 8
+    },
+    {
+     "n": 7,
+     "title": "个人消费贷贴息政策再延长，信用卡分期利好持续",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwunk5191554.shtml",
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
+    },
+    {
+     "n": 8,
+     "title": "事关消费贷贴息，农业银行、中国银行、建设银行、交通银行集体发声",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwiwn9373608.shtml",
+     "rrf": 0.02924,
+     "bm25_rank": 11,
+     "vec_rank": 6
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "六部门明确：中小微企业、设备更新等4类贷款贴息政策，延至2027年底",
+    "bm25_only": 0,
+    "vec_only": 1,
     "both": 7,
-    "neither_topk": 1
+    "neither_topk": 0
    },
    "elapsed": 0.0
   }
