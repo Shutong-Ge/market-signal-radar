@@ -2,84 +2,84 @@
  "summary": {
   "n_queries": 8,
   "top_k": 8,
-  "avg_jaccard": 0.329,
-  "avg_rank_diff": 1.34,
-  "avg_missed_by_bm25": 2.38,
-  "avg_missed_by_vector": 2.12,
-  "conclusion": "两路召回集平均重合度仅 33%；即便重合的文档，两路名次平均相差 1.34 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 2.38 篇最终进入 Top8 的文档；只用向量则漏掉 2.12 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
+  "avg_jaccard": 0.619,
+  "avg_rank_diff": 1.48,
+  "avg_missed_by_bm25": 1.38,
+  "avg_missed_by_vector": 1.38,
+  "conclusion": "两路召回集平均重合度仅 62%；即便重合的文档，两路名次平均相差 1.48 位——重合≠等价，排名分歧正是融合的价值来源。若只用 BM25，平均每个 query 漏掉 1.38 篇最终进入 Top8 的文档；只用向量则漏掉 1.38 篇。RRF 只用排名不用分数，规避了两路分数量纲不可比的问题。"
  },
  "per_query": [
   {
    "type": "原标题式",
-   "query": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色",
-   "jaccard": 0.455,
-   "rank_diff": 0.8,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超"
-  },
-  {
-   "type": "关键词式",
-   "query": "美国 精炼 征收 关税 工业 有色",
+   "query": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击",
    "jaccard": 0.333,
-   "rank_diff": 2.0,
-   "missed_by_bm25": 3,
-   "missed_by_vector": 1,
-   "example_top1": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超"
-  },
-  {
-   "type": "去数字泛化",
-   "query": "美国将于年月日对精炼铜征收的关税，工业有色ETF鹏华、有色E",
-   "jaccard": 0.455,
-   "rank_diff": 1.4,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超"
-  },
-  {
-   "type": "原标题式",
-   "query": "A股机器人概念股震荡拉升，宁波华翔、科森科技双双涨停，长盈精",
-   "jaccard": 0.455,
-   "rank_diff": 1.2,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 1,
-   "example_top1": "A股机器人概念股震荡拉升，宁波华翔、科森科技双双涨停，长盈精密涨超10%，国民技"
-  },
-  {
-   "type": "关键词式",
-   "query": "机器人 概念股 震荡 拉升 宁波 华翔",
-   "jaccard": 0.143,
-   "rank_diff": 0.5,
-   "missed_by_bm25": 4,
-   "missed_by_vector": 5,
-   "example_top1": "A股机器人概念股震荡拉升，宁波华翔、科森科技双双涨停，长盈精密涨超10%，国民技"
-  },
-  {
-   "type": "原标题式",
-   "query": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连",
-   "jaccard": 0.231,
-   "rank_diff": 0.67,
-   "missed_by_bm25": 2,
-   "missed_by_vector": 3,
-   "example_top1": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026"
-  },
-  {
-   "type": "关键词式",
-   "query": "年期 美债 收益率 年末 飙升 纪录",
-   "jaccard": 0.333,
-   "rank_diff": 2.5,
+   "rank_diff": 1.0,
    "missed_by_bm25": 2,
    "missed_by_vector": 2,
-   "example_top1": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026"
+   "example_top1": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹"
+  },
+  {
+   "type": "关键词式",
+   "query": "国际 油价 暗盘 飙升 伊朗 中东",
+   "jaccard": 0.455,
+   "rank_diff": 1.6,
+   "missed_by_bm25": 2,
+   "missed_by_vector": 2,
+   "example_top1": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹"
   },
   {
    "type": "去数字泛化",
-   "query": "年期美债收益率年末飙升至创年纪录，美股“四连跌”黯然收官",
-   "jaccard": 0.231,
-   "rank_diff": 1.67,
-   "missed_by_bm25": 2,
+   "query": "国际油价暗盘飙升，伊朗对中东美军基地发动大规模无人机打击，向",
+   "jaccard": 0.455,
+   "rank_diff": 1.2,
+   "missed_by_bm25": 3,
+   "missed_by_vector": 1,
+   "example_top1": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹"
+  },
+  {
+   "type": "原标题式",
+   "query": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以",
+   "jaccard": 0.6,
+   "rank_diff": 2.5,
+   "missed_by_bm25": 1,
+   "missed_by_vector": 2,
+   "example_top1": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报"
+  },
+  {
+   "type": "关键词式",
+   "query": "冲突 进一步 重大 升级 特朗普 下令",
+   "jaccard": 0.333,
+   "rank_diff": 1.0,
+   "missed_by_bm25": 3,
    "missed_by_vector": 3,
-   "example_top1": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026"
+   "example_top1": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报"
+  },
+  {
+   "type": "原标题式",
+   "query": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若",
+   "jaccard": 0.778,
+   "rank_diff": 2.0,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 1,
+   "example_top1": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适当行动"
+  },
+  {
+   "type": "关键词式",
+   "query": "加拿大 总理 卡尼 回应 拟将 汽车",
+   "jaccard": 1.0,
+   "rank_diff": 0.5,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 0,
+   "example_top1": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适当行动"
+  },
+  {
+   "type": "去数字泛化",
+   "query": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至：若实施将",
+   "jaccard": 1.0,
+   "rank_diff": 2.0,
+   "missed_by_bm25": 0,
+   "missed_by_vector": 0,
+   "example_top1": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适当行动"
   }
  ]
 }

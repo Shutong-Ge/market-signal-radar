@@ -1,287 +1,99 @@
 {
  "engine": "template(降级)",
- "n_clusters": 57,
+ "n_clusters": 56,
  "n_reports": 5,
  "n_cached": 0,
  "n_degraded": 5,
  "citation_marker_rate": null,
- "elapsed": 5.6,
+ "elapsed": 4.5,
  "reports": [
   {
-   "key": "ca675a7938985160",
-   "label": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超3%",
+   "key": "8c3788a57b8e0bdb",
+   "label": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹",
    "cached": false,
    "sections": {
-    "事件概述": "「美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超3%」由 15 篇报道聚合而成，覆盖 3 家媒体，热度 0.827（爆点），所属板块类目：国际市场。",
-    "关键信息": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ET；美国将从2027年1月1日起对精炼铜征收15%关税；华泰期货：精炼铜关税落地，沪铜大幅拉涨，后市怎么看？",
-    "市场影响": "关联板块代码：BK0478。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "事件概述": "「国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.774（爆点），所属板块类目：国际市场。",
+    "关键信息": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30；美国和以色列再度空袭伊朗 中东局势升级威胁全球经济；中东多国响起防空警报",
+    "市场影响": "关联板块代码：BK0464。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ETF鹏华均涨超3%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612313969031914.html",
+     "title": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhfmrp4864436.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "美国将从2027年1月1日起对精炼铜征收15%关税",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223885",
-     "rrf": 0.032,
-     "bm25_rank": 3,
+     "title": "美国和以色列再度空袭伊朗 中东局势升级威胁全球经济",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9980613.shtml",
+     "rrf": 0.03175,
+     "bm25_rank": 4,
      "vec_rank": 2
     },
     {
      "n": 3,
-     "title": "华泰期货：精炼铜关税落地，沪铜大幅拉涨，后市怎么看？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfyxmq1022671.shtml",
-     "rrf": 0.03175,
-     "bm25_rank": 2,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "特朗普祭出15%精炼铜关税且2028年将翻倍，国际铜价创2025年7月以来最大单日涨幅",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0561526.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 4,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "特朗普对精炼铜进口征收15%关税",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqw8810998.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
-     "vec_rank": 8
-    },
-    {
-     "n": 6,
-     "title": "美国宣布对铜进口加征关税后，铜价大幅飙升",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfyxmh8919465.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 6,
-     "vec_rank": 10
-    },
-    {
-     "n": 7,
-     "title": "精炼铜突遭15%关税、2028年翻倍至30%！期铜盘中创历史最大涨幅",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9988905.shtml",
-     "rrf": 0.02944,
-     "bm25_rank": 10,
-     "vec_rank": 6
-    },
-    {
-     "n": 8,
-     "title": "LME铜价涨幅扩大至3%，此前美国宣布对进口铜征收关税。",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223887",
-     "rrf": 0.02942,
-     "bm25_rank": 7,
-     "vec_rank": 9
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "美国将于2027年1月1日对精炼铜征收15%的关税，工业有色ETF鹏华、有色ET",
-    "bm25_only": 2,
-    "vec_only": 1,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "7542ce1d4a6cfa76",
-   "label": "A股机器人概念股震荡拉升，宁波华翔、科森科技双双涨停，长盈精密涨超10%，国民技",
-   "cached": false,
-   "sections": {
-    "事件概述": "「A股机器人概念股震荡拉升，宁波华翔、科森科技双双涨停，长盈精密涨超10%，国民技」由 12 篇报道聚合而成，覆盖 4 家媒体，热度 0.774（爆点），所属板块类目：金融市场。",
-    "关键信息": "A股机器人概念股震荡拉升，宁波华翔、科森科技双双涨停，长盈精密涨超10%，国民技；12月31日午间收评：深成指半日涨近1%，网络安全概念持续爆发；A股存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科",
-    "市场影响": "关联板块代码：BK1408、BK1036、BK0478、BK0448。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "A股机器人概念股震荡拉升，宁波华翔、科森科技双双涨停，长盈精密涨超10%，国民技",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223877",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "12月31日午间收评：深成指半日涨近1%，网络安全概念持续爆发",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223910",
-     "rrf": 0.032,
-     "bm25_rank": 2,
-     "vec_rank": 3
-    },
-    {
-     "n": 3,
-     "title": "A股存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223871",
-     "rrf": 0.03125,
-     "bm25_rank": 4,
-     "vec_rank": 4
-    },
-    {
-     "n": 4,
-     "title": "A股CPO概念股早盘走强，可川科技触及涨停，紫光股份、锐捷网络、烽火通信、瑞斯康",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223866",
+     "title": "中东多国响起防空警报",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202701023969948828.html",
      "rrf": 0.03077,
      "bm25_rank": 5,
      "vec_rank": 5
     },
     {
-     "n": 5,
-     "title": "A股华为算力概念集体拉升，常山北明涨停，卡莱特涨超15%，华胜天成、天源迪科、拓",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223873",
-     "rrf": 0.03058,
-     "bm25_rank": 3,
-     "vec_rank": 8
-    },
-    {
-     "n": 6,
-     "title": "AI数据、网络安全、半导体、机器人等多板块走强，科创200ETF鹏华涨超2%",
-     "media": "东方财富",
-     "url": "https://finance.eastmoney.com/a/202612313969028992.html",
-     "rrf": 0.02818,
-     "bm25_rank": 23,
-     "vec_rank": 2
-    },
-    {
-     "n": 7,
-     "title": "白天涨停，晚上披露重大资产重组！600857拟跨界精密制造业，上交所火速问询",
+     "n": 4,
+     "title": "特朗普考虑重启对伊朗的大规模军事打击，WTI涨超5%",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhafey0760030.shtml",
-     "rrf": 0.02814,
-     "bm25_rank": 6,
-     "vec_rank": 17
-    },
-    {
-     "n": 8,
-     "title": "65.47亿主力资金净流入，国产操作系统概念涨6.70%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfzura0335793.shtml",
-     "rrf": 0.02743,
-     "bm25_rank": 20,
-     "vec_rank": 7
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "A股机器人概念股震荡拉升，宁波华翔、科森科技双双涨停，长盈精密涨超10%，国民技",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 5,
-    "neither_topk": 0
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "a464d38e29e7c569",
-   "label": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026",
-   "cached": false,
-   "sections": {
-    "事件概述": "「10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026」由 10 篇报道聚合而成，覆盖 3 家媒体，热度 0.731（爆点），所属板块类目：国际市场。",
-    "关键信息": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026；美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨；美股连续第四年上涨，标普500却遭遇85年来罕见的年末连跌",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0557094.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhawan4353983.shtml",
-     "rrf": 0.03126,
-     "bm25_rank": 3,
-     "vec_rank": 5
-    },
-    {
-     "n": 3,
-     "title": "美股连续第四年上涨，标普500却遭遇85年来罕见的年末连跌",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9835000.shtml",
-     "rrf": 0.03055,
-     "bm25_rank": 7,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzizh0363135.shtml",
+     "rrf": 0.03012,
+     "bm25_rank": 9,
      "vec_rank": 4
     },
     {
-     "n": 4,
-     "title": "美债10年期收益率突破5.1%，伊朗相关报道推动油价上涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0286295.shtml",
-     "rrf": 0.03009,
-     "bm25_rank": 5,
-     "vec_rank": 8
-    },
-    {
      "n": 5,
-     "title": "两年期美债收益率2026年收官日涨超13.5个基点，全年涨超151个基点",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3224546",
-     "rrf": 0.02964,
-     "bm25_rank": 14,
-     "vec_rank": 2
-    },
-    {
-     "n": 6,
-     "title": "美国基准美债收益率料将以25年来最高收盘水平收官",
+     "title": "报道：美国和以色列对伊朗发动大规模打击",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytck8890915.shtml",
-     "rrf": 0.02957,
-     "bm25_rank": 13,
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzp9373544.shtml",
+     "rrf": 0.02996,
+     "bm25_rank": 11,
      "vec_rank": 3
     },
     {
-     "n": 7,
-     "title": "1月1日隔夜要闻：美股以四连跌结束2026年交易 油价大涨 国债收益率创新高",
+     "n": 6,
+     "title": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4524933.shtml",
-     "rrf": 0.02929,
+     "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9978373.shtml",
+     "rrf": 0.02986,
+     "bm25_rank": 8,
+     "vec_rank": 6
+    },
+    {
+     "n": 7,
+     "title": "国际油价暗盘持续飙升 WTI原油一度涨超8%",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202701023969948030.html",
+     "rrf": 0.02879,
      "bm25_rank": 2,
-     "vec_rank": 16
+     "vec_rank": 19
     },
     {
      "n": 8,
-     "title": "2026年美股收官，存储芯片巨头全年涨超138%",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawak8555853.shtml",
-     "rrf": 0.02924,
-     "bm25_rank": 6,
-     "vec_rank": 11
+     "title": "伊朗军方宣布对侵略者发动大规模无人机打击行动",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3224756",
+     "rrf": 0.02869,
+     "bm25_rank": 3,
+     "vec_rank": 18
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026",
+    "query": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30",
     "bm25_only": 2,
     "vec_only": 2,
     "both": 4,
@@ -290,190 +102,378 @@
    "elapsed": 0.0
   },
   {
-   "key": "f82550f7e6737620",
-   "label": "A股2026年收官！688485，年度涨幅第一，创业板指年跌超30%，全市场超4000只个股收跌",
+   "key": "7e2b7c303f395742",
+   "label": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报",
    "cached": false,
    "sections": {
-    "事件概述": "「A股2026年收官！688485，年度涨幅第一，创业板指年跌超30%，全市场超4000只个股收跌」由 11 篇报道聚合而成，覆盖 2 家媒体，热度 0.647（爆点），所属板块类目：金融市场。",
-    "关键信息": "A股2026年收官！688485，年度涨幅第一，创业板指年跌超30%，全市场超4；300017，强势20%涨停！A股2026年最后一个交易日，超4700只个股上涨；A股2026年收官：创业板指累计跌超30%，明年行情怎么走？",
+    "事件概述": "「冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报」由 13 篇报道聚合而成，覆盖 3 家媒体，热度 0.735（爆点），所属板块类目：综合。",
+    "关键信息": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报；伊朗向以色列发射超30枚弹道导弹；美国和以色列再度空袭伊朗 中东局势升级威胁全球经济",
     "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
     "关注要点": "建议人工复核该事件的后续进展与板块联动。"
    },
    "citations": [
     {
      "n": 1,
-     "title": "A股2026年收官！688485，年度涨幅第一，创业板指年跌超30%，全市场超4000只个股收跌",
+     "title": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzizk0975442.shtml",
+     "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9978373.shtml",
      "rrf": 0.03279,
      "bm25_rank": 1,
      "vec_rank": 1
     },
     {
      "n": 2,
-     "title": "300017，强势20%涨停！A股2026年最后一个交易日，超4700只个股上涨",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzizk0969566.shtml",
-     "rrf": 0.0315,
-     "bm25_rank": 3,
-     "vec_rank": 4
-    },
-    {
-     "n": 3,
-     "title": "A股2026年收官：创业板指累计跌超30%，明年行情怎么走？",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfzure0854556.shtml",
-     "rrf": 0.03083,
-     "bm25_rank": 8,
-     "vec_rank": 2
-    },
-    {
-     "n": 4,
-     "title": "A股2026年十大牛股出炉：榜首全年累计大涨近260%｜快讯",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfzure0855154.shtml",
-     "rrf": 0.03037,
-     "bm25_rank": 9,
-     "vec_rank": 3
-    },
-    {
-     "n": 5,
-     "title": "2026年A股收官：40股翻倍，九州一轨成“涨幅王”，贵州茅台仍是唯一千元股",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2027-01-01/doc-inkhchsi9924658.shtml",
-     "rrf": 0.02788,
-     "bm25_rank": 20,
-     "vec_rank": 5
-    },
-    {
-     "n": 6,
-     "title": "深成指涨超1%，沪指涨0.23%，创业板指涨0.73%，网络安全、华为算力、AI",
+     "title": "伊朗向以色列发射超30枚弹道导弹",
      "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3223892",
-     "rrf": 0.0276,
-     "bm25_rank": 14,
-     "vec_rank": 11
-    },
-    {
-     "n": 7,
-     "title": "43只A股筹码大换手（12月31日）",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-31/doc-inkfzuqw8865848.shtml",
-     "rrf": 0.02742,
-     "bm25_rank": 11,
-     "vec_rank": 15
-    },
-    {
-     "n": 8,
-     "title": "2026年港股牛熊榜出炉：年度涨幅冠军浦江中国加速布局Token经济",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/enterprise/hk/2027-01-01/doc-inkhchsh4303381.shtml",
-     "rrf": 0.02735,
-     "bm25_rank": 6,
-     "vec_rank": 22
-    }
-   ],
-   "degraded": 1,
-   "retrieval": {
-    "query": "A股2026年收官！688485，年度涨幅第一，创业板指年跌超30%，全市场超4",
-    "bm25_only": 1,
-    "vec_only": 2,
-    "both": 3,
-    "neither_topk": 2
-   },
-   "elapsed": 0.0
-  },
-  {
-   "key": "e80ccf80539e1083",
-   "label": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与违约风险",
-   "cached": false,
-   "sections": {
-    "事件概述": "「金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与违约风险」由 7 篇报道聚合而成，覆盖 2 家媒体，热度 0.636（爆点），所属板块类目：国际市场。",
-    "关键信息": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与；黄金2026年答卷：年内跌逾18%，料创2013年以来最大年度跌幅；受战争与加息冲击，金价或迎来2013年以来最差年度表现",
-    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
-    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
-   },
-   "citations": [
-    {
-     "n": 1,
-     "title": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与违约风险",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyxmn0390663.shtml",
-     "rrf": 0.03279,
-     "bm25_rank": 1,
-     "vec_rank": 1
-    },
-    {
-     "n": 2,
-     "title": "黄金2026年答卷：年内跌逾18%，料创2013年以来最大年度跌幅",
-     "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-31/doc-inkfyxmq1018816.shtml",
+     "url": "https://wallstreetcn.com/livenews/3224738",
      "rrf": 0.032,
      "bm25_rank": 2,
      "vec_rank": 3
     },
     {
      "n": 3,
-     "title": "受战争与加息冲击，金价或迎来2013年以来最差年度表现",
+     "title": "美国和以色列再度空袭伊朗 中东局势升级威胁全球经济",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfytcs0965135.shtml",
+     "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzr9980613.shtml",
      "rrf": 0.032,
      "bm25_rank": 3,
      "vec_rank": 2
     },
     {
      "n": 4,
-     "title": "金价势创2013年以来最差年度表现 地缘冲突及加息带来双重打击",
+     "title": "一觉醒来，美以伊最新局势：特朗普宣布对伊朗发动新一轮军事打击 以色列试图刺杀伊朗最高领袖",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzctk0396859.shtml",
-     "rrf": 0.03101,
-     "bm25_rank": 5,
-     "vec_rank": 4
+     "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzt5044855.shtml",
+     "rrf": 0.02991,
+     "bm25_rank": 4,
+     "vec_rank": 10
     },
     {
      "n": 5,
-     "title": "黄金料录得2013年以来最差年度表现 地缘冲突与加息拖累行情",
+     "title": "刚刚，美伊战事升级！国际油价大幅飙升",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/world/2026-12-31/doc-inkfzize4773768.shtml",
-     "rrf": 0.03054,
-     "bm25_rank": 6,
-     "vec_rank": 5
+     "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzn3769189.shtml",
+     "rrf": 0.02963,
+     "bm25_rank": 8,
+     "vec_rank": 7
     },
     {
      "n": 6,
-     "title": "印度Yes Bank股价重挫6.9% 创近11周最大跌幅",
+     "title": "突发！原油暗盘，直线拉升！特朗普下令，对伊朗发动新一轮大规模空袭，伊朗多地传出爆炸声",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyxmh8945001.shtml",
-     "rrf": 0.03033,
-     "bm25_rank": 4,
-     "vec_rank": 8
+     "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkheyzn3762888.shtml",
+     "rrf": 0.02942,
+     "bm25_rank": 7,
+     "vec_rank": 9
     },
     {
      "n": 7,
-     "title": "白银创历史最差年度表现",
-     "media": "华尔街见闻",
-     "url": "https://wallstreetcn.com/livenews/3224488",
-     "rrf": 0.02944,
-     "bm25_rank": 10,
-     "vec_rank": 6
+     "title": "报道：特朗普下令对伊朗发动新一轮打击，战事持续10个月后再度升级",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzt5007158.shtml",
+     "rrf": 0.02924,
+     "bm25_rank": 6,
+     "vec_rank": 11
     },
     {
      "n": 8,
-     "title": "黄金交易提醒：美联储鹰派纪要砸盘，金价刷新五周低点，2027年还能涨回来吗？",
+     "title": "报道称特朗普正考虑对伊朗和古巴发动更多打击",
      "media": "新浪财经",
-     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-31/doc-inkfynvu1047584.shtml",
-     "rrf": 0.02826,
-     "bm25_rank": 7,
-     "vec_rank": 15
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkheyzr9946930.shtml",
+     "rrf": 0.02854,
+     "bm25_rank": 5,
+     "vec_rank": 16
     }
    ],
    "degraded": 1,
    "retrieval": {
-    "query": "金价创2013年以来最大年度跌幅，印度2240亿美元黄金贷款行业陷入抵押品缩水与",
+    "query": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报",
+    "bm25_only": 4,
+    "vec_only": 0,
+    "both": 4,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "92662afd7169c7ef",
+   "label": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适当行动",
+   "cached": false,
+   "sections": {
+    "事件概述": "「加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适当行动」由 9 篇报道聚合而成，覆盖 2 家媒体，热度 0.613（爆点），所属板块类目：国际市场。",
+    "关键信息": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适；加拿大总理回应美加征汽车关税：毫无正当理由；加拿大总理卡尼：关税措施完全没有道理。 关税将损害北美汽车产业。 加拿大正在认真",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适当行动",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4337023.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "加拿大总理回应美加征汽车关税：毫无正当理由",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/world/gjcj/2027-01-01/doc-inkhawap9997958.shtml",
+     "rrf": 0.032,
+     "bm25_rank": 3,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "加拿大总理卡尼：关税措施完全没有道理。 关税将损害北美汽车产业。 加拿大正在认真",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3224550",
+     "rrf": 0.03128,
+     "bm25_rank": 2,
+     "vec_rank": 6
+    },
+    {
+     "n": 4,
+     "title": "特朗普提高汽车关税，卡尼面临新的贸易困境",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhekcy0198319.shtml",
+     "rrf": 0.0308,
+     "bm25_rank": 7,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "特朗普宣布将加拿大汽车关税提高至35%，加拿大政府警告将采取反制措施",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9816728.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "加拿大总理卡尼称美国新关税措施“完全毫无道理”",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawas0544770.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 4,
+     "vec_rank": 7
+    },
+    {
+     "n": 7,
+     "title": "特朗普计划将加拿大汽车及零部件关税提高至35%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkharus0054219.shtml",
+     "rrf": 0.03033,
+     "bm25_rank": 8,
+     "vec_rank": 4
+    },
+    {
+     "n": 8,
+     "title": "美加汽车贸易战为何再起？王瑞彬：美方此举是希望在加大谈判筹码和延缓产业冲击之间寻求平衡",
+     "media": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3224626",
+     "rrf": 0.02964,
+     "bm25_rank": 6,
+     "vec_rank": 9
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适",
     "bm25_only": 1,
+    "vec_only": 0,
+    "both": 7,
+    "neither_topk": 0
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "741e0870678c95cc",
+   "label": "特朗普祭出15%精炼铜关税且2028年将翻倍，国际铜价创2025年7月以来最大单日涨幅",
+   "cached": false,
+   "sections": {
+    "事件概述": "「特朗普祭出15%精炼铜关税且2028年将翻倍，国际铜价创2025年7月以来最大单日涨幅」由 10 篇报道聚合而成，覆盖 2 家媒体，热度 0.612（爆点），所属板块类目：国际市场。",
+    "关键信息": "特朗普祭出15%精炼铜关税且2028年将翻倍，国际铜价创2025年7月以来最大单；精炼铜突遭15%关税、2028年翻倍至30%！期铜盘中创历史最大涨幅；特朗普对精炼铜进口征收15%关税",
+    "市场影响": "关联板块代码：本簇未携带板块标签。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "特朗普祭出15%精炼铜关税且2028年将翻倍，国际铜价创2025年7月以来最大单日涨幅",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0561526.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "精炼铜突遭15%关税、2028年翻倍至30%！期铜盘中创历史最大涨幅",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9988905.shtml",
+     "rrf": 0.03226,
+     "bm25_rank": 2,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "特朗普对精炼铜进口征收15%关税",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqw8810998.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 3,
+     "vec_rank": 4
+    },
+    {
+     "n": 4,
+     "title": "特朗普宣布铜关税后，矿业股大涨",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqw8814464.shtml",
+     "rrf": 0.0315,
+     "bm25_rank": 4,
+     "vec_rank": 3
+    },
+    {
+     "n": 5,
+     "title": "美国明年起将对进口精炼铜征收15%关税 2028年税率升至30%",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyxmk4805633.shtml",
+     "rrf": 0.03077,
+     "bm25_rank": 5,
+     "vec_rank": 5
+    },
+    {
+     "n": 6,
+     "title": "光大期货1231热点追踪：精炼铜关税落地，铜价大涨是反转行情吗？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfzctn0940669.shtml",
+     "rrf": 0.02985,
+     "bm25_rank": 7,
+     "vec_rank": 7
+    },
+    {
+     "n": 7,
+     "title": "华泰期货：精炼铜关税落地，沪铜大幅拉涨，后市怎么看？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfyxmq1022671.shtml",
+     "rrf": 0.02822,
+     "bm25_rank": 14,
+     "vec_rank": 8
+    },
+    {
+     "n": 8,
+     "title": "国泰君安期货：美国铜关税落地，铜价的上涨能持续吗？",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-31/doc-inkfzcth4753398.shtml",
+     "rrf": 0.02798,
+     "bm25_rank": 10,
+     "vec_rank": 13
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "特朗普祭出15%精炼铜关税且2028年将翻倍，国际铜价创2025年7月以来最大单",
+    "bm25_only": 0,
     "vec_only": 1,
     "both": 6,
-    "neither_topk": 0
+    "neither_topk": 1
+   },
+   "elapsed": 0.0
+  },
+  {
+   "key": "e462b1701efd1ed2",
+   "label": "荆州迎十年一次“三农”大体检——第四次全国农业普查入户登记全面启动",
+   "cached": false,
+   "sections": {
+    "事件概述": "「荆州迎十年一次“三农”大体检——第四次全国农业普查入户登记全面启动」由 15 篇报道聚合而成，覆盖 2 家媒体，热度 0.607（爆点），所属板块类目：综合。",
+    "关键信息": "荆州迎十年一次“三农”大体检——第四次全国农业普查入户登记全面启动；荆州“四农普”最新公告；第四次全国农业普查全面启动 万宁上千名普查人员佩戴工作证入户登记",
+    "市场影响": "关联板块代码：BK0433、BK000026。（LLM 不可用，未生成研判，以上为检索与统计事实）",
+    "关注要点": "建议人工复核该事件的后续进展与板块联动。"
+   },
+   "citations": [
+    {
+     "n": 1,
+     "title": "荆州迎十年一次“三农”大体检——第四次全国农业普查入户登记全面启动",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhchsh4245585.shtml",
+     "rrf": 0.03279,
+     "bm25_rank": 1,
+     "vec_rank": 1
+    },
+    {
+     "n": 2,
+     "title": "荆州“四农普”最新公告",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhchsp5507010.shtml",
+     "rrf": 0.03128,
+     "bm25_rank": 6,
+     "vec_rank": 2
+    },
+    {
+     "n": 3,
+     "title": "第四次全国农业普查全面启动 万宁上千名普查人员佩戴工作证入户登记",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecwc5312378.shtml",
+     "rrf": 0.03078,
+     "bm25_rank": 4,
+     "vec_rank": 6
+    },
+    {
+     "n": 4,
+     "title": "我县正式启动第四次全国农业普查入户登记工作",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2027-01-02/doc-inkhffit0837869.shtml",
+     "rrf": 0.03055,
+     "bm25_rank": 7,
+     "vec_rank": 4
+    },
+    {
+     "n": 5,
+     "title": "摸清“三农”家底 第四次全国农业普查现场登记工作正式展开",
+     "media": "东方财富",
+     "url": "https://finance.eastmoney.com/a/202701013969816651.html",
+     "rrf": 0.03037,
+     "bm25_rank": 3,
+     "vec_rank": 9
+    },
+    {
+     "n": 6,
+     "title": "应县第四次全国农业普查首日正式登记全面启动",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecwa0246236.shtml",
+     "rrf": 0.02996,
+     "bm25_rank": 11,
+     "vec_rank": 3
+    },
+    {
+     "n": 7,
+     "title": "巧家县第四次全国农业普查入户登记全面启动",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecvw4027742.shtml",
+     "rrf": 0.02879,
+     "bm25_rank": 2,
+     "vec_rank": 19
+    },
+    {
+     "n": 8,
+     "title": "我县启动第四次全国农业普查入户登记 县领导深入一线指导工作",
+     "media": "新浪财经",
+     "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhchsh4246273.shtml",
+     "rrf": 0.02857,
+     "bm25_rank": 10,
+     "vec_rank": 10
+    }
+   ],
+   "degraded": 1,
+   "retrieval": {
+    "query": "荆州迎十年一次“三农”大体检——第四次全国农业普查入户登记全面启动",
+    "bm25_only": 2,
+    "vec_only": 1,
+    "both": 4,
+    "neither_topk": 1
    },
    "elapsed": 0.0
   }
